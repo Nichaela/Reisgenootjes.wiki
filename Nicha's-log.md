@@ -3,9 +3,11 @@ hihi
 ## Week 3
 ### GitHub opdracht
 **Gezamenlijk**
+
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet wordt laten zien op GitHub. .env file aangemaakt en daar mijn password in gedaan.
 
 **Review pull requests opdracht**
+
 Pull request: Samenwerking area waar een branch wordt reviewt voordat het gemerged kan worden met een andere branch. 
 Voor work in progress werk kan je een "draft pull request" maken.
 Bij compare selecteer je de branch die je zou willen mergen met de base branch. Je kan hier een titel en descriptie geven en een pull request aanmaken.
