@@ -4,7 +4,7 @@ hihi
 ### GitHub opdracht
 **Gezamenlijk**
 
-Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet wordt laten zien op GitHub. .env file aangemaakt en daar mijn password in gedaan.
+Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
 
 **Review pull requests opdracht**
 ![](https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67)
