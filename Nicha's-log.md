@@ -7,16 +7,21 @@ hihi
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet wordt laten zien op GitHub. .env file aangemaakt en daar mijn password in gedaan.
 
 **Review pull requests opdracht**
-
+![](https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67)
 Pull request: Samenwerking area waar een branch wordt reviewt voordat het gemerged kan worden met een andere branch. 
 Voor work in progress werk kan je een "draft pull request" maken.
 Bij compare selecteer je de branch die je zou willen mergen met de base branch. Je kan hier een titel en descriptie geven en een pull request aanmaken.
 Bij de pull request pagina kan je reviewen en goedkeuren of aanpassingen aanvragen.
 
-Resolve merge conflicts: Ontstaat wanneer er veranderingen zijn gemaakt in hetzelfde stukje van een file in verschillende branches.
+Resolve merge conflicts: Ontstaat wanneer er veranderingen zijn gemaakt in hetzelfde stukje van een file in verschillende branches. Resolved conflicten mergen niet automatisch, maar slaat de oplossing op als "reverse merge" commit.
+
+You typically have 3 options for managing a conflict:
+
+1. Accept the version from the base branch.
+2. Accept the version from the compare branch.
+3. Manually combined the changes from both branches.
 
 
-![](https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67)
 
 **Review ideas**
 * Identify potential issues, risks, and limitations.
