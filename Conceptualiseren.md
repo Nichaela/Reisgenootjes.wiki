@@ -1,6 +1,10 @@
 # Reisgenootjes
 
 ## Conceptontwikkeling
+
+Concept: solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
+Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
+
 Job stories:
  1. **Wanneer ik** alleen ga reizen, **Wil ik** iemand hebben om deze ervaring mee te delen, **Zodat ik** niet alleen hoef te reizen
  2. Wanneer ik opzoek ben naar een maatje, Wil ik meteen duidelijk hebben wat diegene zoekt, Zodat ik een duidelijk overzicht heb van de voorkeuren
@@ -18,3 +22,4 @@ Job stories:
  14. Wanneer ik een match heb, Wil ik direct kunnen chatten, Zodat we snel iets kunnen afspreken
  15. Wanneer ik met iemand op reis ben geweest, Wil ik deze persoon kunnen volgen, Zodat we contact kunnen houden
  16. Wanneer ik nieuwe plekken overweeg, Wil ik zien waar veel actieve reizigers zijn, Zodat ik mijn bestemming kan kiezen op basis van andere reizigers
+
