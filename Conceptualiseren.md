@@ -69,7 +69,4 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 <img width="778" height="632" alt="image" src="https://github.com/user-attachments/assets/f2b2ca5f-d1bb-455c-b12f-dea817717b6f" />
 
 ## Moodboard
-<img width="4619" height="5818" alt="Moodboard" src="https://github.com/user-attachments/assets/ce8b1c17-4e68-4a18-a7fb-c29d2ee20104" />
-<img width="4619" height="5818" alt="Moodboard" src="https://github.com/user-attachments/assets/ce8b1c17-4e68-4a18-a7fb-c29d2ee20104" />
-
-
+<img width="500" height="700" alt="Moodboard" src="https://github.com/user-attachments/assets/ce8b1c17-4e68-4a18-a7fb-c29d2ee20104" />
