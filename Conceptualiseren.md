@@ -62,5 +62,4 @@ We maken graag reizen en herkennen dat mensen tegen het probleem aanlopen dat ze
 <img width="500" height="600" alt="Moodboard" src="https://github.com/user-attachments/assets/ce8b1c17-4e68-4a18-a7fb-c29d2ee20104" />
 
 ## App voorstellen/ontwerpen
-<img width="1095" height="442" alt="scherm ideeen" src="https://github.com/user-attachments/assets/f0491f87-8107-475b-bf2f-f47c2de0b7b9" />
-
+<img width="1010" height="376" alt="scherm ideeen" src="https://github.com/user-attachments/assets/b88f6c30-0f0c-4507-a67b-c8d415937e3e" />
