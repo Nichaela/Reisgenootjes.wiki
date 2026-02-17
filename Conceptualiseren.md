@@ -65,6 +65,8 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 
 16. **Wanneer ik** nieuwe plekken overweeg, **Wil ik** zien waar veel actieve reizigers zijn, **Zodat ik** mijn bestemming kan kiezen op basis van andere reizigers
 
+## Programma van Eisen & MoSCoW
+<img width="778" height="632" alt="image" src="https://github.com/user-attachments/assets/f2b2ca5f-d1bb-455c-b12f-dea817717b6f" />
 
 ## Moodboard
 
@@ -74,7 +76,7 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 
 <img width="823" height="615" alt="Scherm­afbeelding 2026-02-17 om 12 51 29" src="https://github.com/user-attachments/assets/ceda3c3f-b5c6-43d7-88fd-e1b56c0d8c05" />
 
-<img width="778" height="632" alt="image" src="https://github.com/user-attachments/assets/f2b2ca5f-d1bb-455c-b12f-dea817717b6f" />
+
 
 
 
