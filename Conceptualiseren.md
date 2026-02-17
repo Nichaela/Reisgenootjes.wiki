@@ -2,13 +2,17 @@
 
 ## Concept
 
-### Concept: Solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
+### Concept
+Solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
 
-### Doelgroep: onze leeftijd.
+### Doelgroep 
+Onze leeftijd.
 
-### Device: mobiel.
+### Device 
+Mobiel.
 
-### Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
+### Waarom 
+We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
 
  ## Job stories
 
