@@ -1,10 +1,12 @@
 # Reisgenootjes
 
 ## Concept
+
 Solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
 Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
 
- ### Job stories:
+ ### Job stories
+
  1. **Wanneer ik** alleen ga reizen, **Wil ik** iemand hebben om deze ervaring mee te delen, **Zodat ik** niet alleen hoef te reizen
  2. Wanneer ik opzoek ben naar een maatje, Wil ik meteen duidelijk hebben wat diegene zoekt, Zodat ik een duidelijk overzicht heb van de voorkeuren
  3. Wanneer ik een account aanmaak, Wil ik mijn voorkeur zo duidelijk mogelijk aangeven, Zodat ik een betere match krijg voor het reizen
