@@ -1,25 +1,18 @@
-# Reisgenootjes
-
 ## Concept
 
-### Concept
+### Eerste concept
 Solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
 
 ### Doelgroep 
-Onze leeftijd.
+Jongvolwassenen 18 tot 30 die opzoek zijn naar een reisgenootje.
 
 ### Device 
-Mobiel.
+We gaan onze focus leggen op mobiel
 
 ### Waarom 
-We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
+We maken graag reizen en herkennen dat mensen tegen het probleem aanlopen dat ze iemand zoeken om mee op reis te gaan.
 
- ## Job stories
-
-Logisch gegroepeerde job stories:
-
-Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de originele zinopbouw.
-
+## Job stories
 ### Matchen & profiel voorkeuren
 
 1. **Wanneer ik** opzoek ben naar een maatje, **Wil ik** meteen duidelijk hebben wat diegene zoekt, **Zodat ik** een duidelijk overzicht heb van de voorkeuren
@@ -33,7 +26,6 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 5. **Wanneer ik** maar kort op een plek ben, **Wil ik** kunnen filteren op reizigers die ook kort blijven, **Zodat ik** mijn plannen kan halen
 
 6. **Wanneer ik** alleen reis als persoon, **Wil ik** kunnen filteren op gender of religie, **Zodat ik** daar op kan filteren
-
 
 ### Veiligheid/vertrouwen
 
@@ -51,7 +43,6 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 
 12. **Wanneer ik** met iemand op reis ben geweest, **Wil ik** deze persoon kunnen volgen, **Zodat we** contact kunnen houden
 
-
 ### Activiteiten
 
 13. **Wanneer ik** een activiteit wil doen, **Wil ik** een oproep kunnen plaatsen, **Zodat andere** kunnen aansluiten
@@ -60,13 +51,16 @@ Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de origin
 
 15. **Wanneer ik** een roadtrip plan, **Wil ik** medereizigers vinden met vergelijkbare route, **Zodat we** samen kunnen reizen of halverwege meeten
 
-
 ### Inspiratie
 
 16. **Wanneer ik** nieuwe plekken overweeg, **Wil ik** zien waar veel actieve reizigers zijn, **Zodat ik** mijn bestemming kan kiezen op basis van andere reizigers
 
 ## Programma van Eisen & MoSCoW
-<img width="778" height="632" alt="image" src="https://github.com/user-attachments/assets/f2b2ca5f-d1bb-455c-b12f-dea817717b6f" />
+<img width="600" height="550" alt="image" src="https://github.com/user-attachments/assets/f2b2ca5f-d1bb-455c-b12f-dea817717b6f" />
 
 ## Moodboard
 <img width="500" height="600" alt="Moodboard" src="https://github.com/user-attachments/assets/ce8b1c17-4e68-4a18-a7fb-c29d2ee20104" />
+
+## App voorstellen/ontwerpen
+<img width="1095" height="442" alt="scherm ideeen" src="https://github.com/user-attachments/assets/f0491f87-8107-475b-bf2f-f47c2de0b7b9" />
+
