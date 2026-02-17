@@ -7,13 +7,13 @@ Doelgroep: onze leeftijd.
 Device: mobiel.
 Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
 
- ### Job stories
+ ## Job stories
 
 Logisch gegroepeerde job stories:
 
 Hieronder zijn de jobstories ingedeeld in categorieën, met behoud van de originele zinopbouw.
 
-Matchen & profiel voorkeuren
+### Matchen & profiel voorkeuren
 
 1. **Wanneer ik** opzoek ben naar een maatje, **Wil ik** meteen duidelijk hebben wat diegene zoekt, **Zodat ik** een duidelijk overzicht heb van de voorkeuren
 
@@ -28,7 +28,7 @@ Matchen & profiel voorkeuren
 6. **Wanneer ik** alleen reis als persoon, **Wil ik** kunnen filteren op gender of religie, **Zodat ik** daar op kan filteren
 
 
-Veiligheid/vertrouwen
+### Veiligheid/vertrouwen
 
 7. **Wanneer ik** iemand ontmoet via de app, **Wil ik** kunnen zien dat die persoon geverifieerd, **Zodat ik** me veilig voel
 
@@ -36,7 +36,7 @@ Veiligheid/vertrouwen
 
 9. **Wanneer ik** geen reis heb gepland, **Wil ik** mijn profiel uit kunnen zetten, **Zodat ik** niet lastig gevallen word
 
-Communicatie
+### Communicatie
 
 10. **Wanneer ik** alleen ga reizen, **Wil ik** iemand hebben om deze ervaring mee te delen, **Zodat ik** niet alleen hoef te reizen
 
@@ -45,7 +45,7 @@ Communicatie
 12. **Wanneer ik** met iemand op reis ben geweest, **Wil ik** deze persoon kunnen volgen, **Zodat we** contact kunnen houden
 
 
-Activiteiten
+### Activiteiten
 
 13. **Wanneer ik** een activiteit wil doen, **Wil ik** een oproep kunnen plaatsen, **Zodat andere** kunnen aansluiten
 
@@ -54,12 +54,12 @@ Activiteiten
 15. **Wanneer ik** een roadtrip plan, **Wil ik** medereizigers vinden met vergelijkbare route, **Zodat we** samen kunnen reizen of halverwege meeten
 
 
-Inspiratie
+### Inspiratie
 
 16. **Wanneer ik** nieuwe plekken overweeg, **Wil ik** zien waar veel actieve reizigers zijn, **Zodat ik** mijn bestemming kan kiezen op basis van andere reizigers
 
 
-### Moodboard
+## Moodboard
 
 <img width="878" height="657" alt="Scherm­afbeelding 2026-02-17 om 12 50 30" src="https://github.com/user-attachments/assets/226b0c57-8c62-4b07-a516-358f2e425837" />
 
