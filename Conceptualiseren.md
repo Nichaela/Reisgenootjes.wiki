@@ -3,6 +3,8 @@
 ## Concept
 
 Solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
+Doelgroep: onze leeftijd.
+Device: mobiel.
 Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het bovenstaande probleem aan lopen.
 
  ### Job stories
@@ -22,5 +24,12 @@ Waarom: We gaan graag op reis en we weten dat er veel mensen zijn die tegen het 
  13. Wanneer ik een roadtrip plan, Wil ik medereizigers vinden met vergelijkbare route, Zodat we samen kunnen reizen of halverwege meeten
  14. Wanneer ik een match heb, Wil ik direct kunnen chatten, Zodat we snel iets kunnen afspreken
  15. Wanneer ik met iemand op reis ben geweest, Wil ik deze persoon kunnen volgen, Zodat we contact kunnen houden
- 16. Wanneer ik nieuwe plekken overweeg, Wil ik zien waar veel actieve reizigers zijn, Zodat ik mijn bestemming kan kiezen op basis van andere reizigers
+ 16. Wanneer ik nieuwe plekken overweeg, Wil ik zien waar veel actieve reizigers zijn, Zodat ik mijn bestemming kan kiezen op basis van andere reizigers.
 
+### Moodboard
+
+<img width="878" height="657" alt="Scherm­afbeelding 2026-02-17 om 12 50 30" src="https://github.com/user-attachments/assets/226b0c57-8c62-4b07-a516-358f2e425837" />
+
+<img width="8
+<img width="793" height="596" alt="Scherm­afbeelding 2026-02-17 om 12 52 05" src="https://github.com/user-attachments/assets/1f1652fe-1883-4a85-8a0f-8a9b568a6e79" />
+23" height="615" alt="Scherm­afbeelding 2026-02-17 om 12 51 29" src="https://github.com/user-attachments/assets/0afed11c-58c5-4cdd-9e71-6a9922ce439d" />
