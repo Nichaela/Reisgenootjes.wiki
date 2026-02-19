@@ -14,4 +14,4 @@ Vandaag heb ik het gekozen concept gepresenteerd aan de vakdocent. We hebben goe
 - onze andere ideeen in de wiki zetten (tot en met waarom).
 - ⁠we hebben heel veel ambities, houd het haalbaar.
 - ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen.
-Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen ons team.
+Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen ons team. Tenslotte is het eindelijk gelukt om een werkende inlogpagina te maken met de database.
