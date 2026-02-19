@@ -9,14 +9,14 @@
 
 ## Coding standards
 * Doen we alles Engels of Nederlands (variabelen en functies)
-* Namen van variabelen en functies
+* Namen van variabelen en functies met camel case
+* file namen met kebab case
 * Hoe doen we commentaar: eind regel, boven regel
 * arrow functions of als woord?
 * Wel of geen puntkomma's?
-* Hoe schrijven we de variabelen: speelAf of speelaf
-* Witregels?
-* Hoeveel reviews voor merging?
-* hoe gitmessages opstellen?
+* Witregels? 1
+* Hoeveel reviews voor merging? 2
+* hoe gitmessages opstellen? 
 * Hoe heten de branchnames?
-* Hoe gaan we classes noemen?
+* Hoe gaan we classes noemen? (camel case)
 * Linter extensie installeren wat je code controleert en leesbaarder maakt.
