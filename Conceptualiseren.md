@@ -4,14 +4,14 @@
 ## Idee 2: Game genootje zoeken
 
 ### Extra informatie
-- Voor tieners.
-- Ontwikkelen voor desktop.
+- Voor tieners;
+- Ontwikkelen voor desktop;
 - Om gamers die geen game vrienden samen te brengen.
 
 ## Idee 3: Gym buddy
 ### Extra informatie
-- Voor elke leeftijd.
-- Ontwikkelen mobiel.
+- Voor elke leeftijd;
+- Ontwikkelen mobiel;
 - Om de drempel te verlagen om naar de sportschool te gaan.
 
 ## Gekozen idee
@@ -74,6 +74,6 @@
 <img width="1010" height="376" alt="scherm ideeen" src="https://github.com/user-attachments/assets/b88f6c30-0f0c-4507-a67b-c8d415937e3e" />
 
 ## Ontvangen feedback 
-- onze andere ideeen in de wiki zetten (tot en met waarom)
-- ⁠we hebben heel veel ambities, houd het haalbaar.
-- ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen
+- Onze andere ideeen in de wiki zetten (tot en met waarom);
+- ⁠We hebben heel veel ambities, houd het haalbaar;
+- ⁠Op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen.
