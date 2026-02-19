@@ -72,3 +72,8 @@
 
 ## App voorstellen/ontwerpen
 <img width="1010" height="376" alt="scherm ideeen" src="https://github.com/user-attachments/assets/b88f6c30-0f0c-4507-a67b-c8d415937e3e" />
+
+## Ontvangen feedback 
+- onze andere ideeen in de wiki zetten (tot en met waarom)
+- ⁠we hebben heel veel ambities, houd het haalbaar.
+- ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen
