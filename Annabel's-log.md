@@ -6,4 +6,11 @@ Vandaag heb ik een account aangemaakt bij MongoDB, een cluster gemaakt en deze g
 
 ## Dinsdag
 
-Ik heb de wiki bijgewerkt vandaag. Roos en Stiene hebben een stijl bedacht voor het concept, en ik heb een moodboard gemaakt. 
+Ik heb de wiki bijgewerkt vandaag. Roos en Stiene hebben een stijl bedacht voor het concept, en ik heb een moodboard gemaakt. Verder heb ik geprobeerd mijn database van MongoDB te koppelen aan mijn repository, wat nog niet zo soepel ging. Uiteindelijk is het gelukt dankzij de hulp van Ivo. Het probleem lag aan een spelfoutje in mijn code en aan het IP-adres dat toegang had tot de database. 
+
+## Donderdag
+
+Vandaag heb ik het gekozen concept gepresenteerd aan de vakdocent. We hebben goede feedback gehad wat ik met het team heb gedeeld:
+- onze andere ideeen in de wiki zetten (tot en met waarom).
+- ⁠we hebben heel veel ambities, houd het haalbaar.
+- ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen.
