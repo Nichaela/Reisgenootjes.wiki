@@ -17,3 +17,6 @@
 * Witregels?
 * Hoeveel reviews voor merging?
 * hoe gitmessages opstellen?
+* Hoe heten de branchnames?
+* Hoe gaan we classes noemen?
+* Linter extensie installeren wat je code controleert en leesbaarder maakt.
