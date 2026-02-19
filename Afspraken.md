@@ -9,7 +9,8 @@
 
 ## Coding standards
 * Doen we alles Engels of Nederlands (variabelen en functies)
-* Namen van variabelen en functies met camel case
+* Namen van variabelen en functies camel case
+* CSS classes kebab case
 * file namen met kebab case
 * Hoe doen we commentaar: eind regel, boven regel
 * arrow functions of als woord?
@@ -18,5 +19,4 @@
 * Hoeveel reviews voor merging? 2
 * hoe gitmessages opstellen? 
 * Hoe heten de branchnames?
-* Hoe gaan we classes noemen? (camel case)
 * Linter extensie installeren wat je code controleert en leesbaarder maakt.
