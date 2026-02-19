@@ -16,9 +16,9 @@
 
 ## Gekozen idee
 ### Extra informatie
-- Voor solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger.
-- Gericht op jongvolwassenen 18 tot 30 die opzoek zijn naar een reisgenootje.
-- Het liefst leggen we onze focus op mobiel.
+- Voor solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger;
+- Gericht op jongvolwassenen 18 tot 30 die opzoek zijn naar een reisgenootje;
+- Het liefst leggen we onze focus op mobiel;
 - Omdat: we zelf graag reizen en herkennen dat mensen tegen het probleem aanlopen dat ze iemand zoeken om mee op reis te gaan.
 
 ## Job stories
