@@ -20,3 +20,5 @@
 * hoe gitmessages opstellen? 
 * Hoe heten de branchnames?
 * Linter extensie installeren wat je code controleert en leesbaarder maakt.
+
+https://getbem.com/naming/
