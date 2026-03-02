@@ -28,9 +28,7 @@
 2. npm install en alle andere dingen in terminal ("npm install nodenv", express, nodemon, ejs, mongodb, linter, listjs) 
 3. Maak een ".gitignore" file in root (project folder)
 4. plak dit erin: "
-node_modules/
-
-.env"
+node_modules/ .env"
 
 5. Maak een ".env" file in root (project folder)
 6. Plak dit in .env: "PORT=3000
@@ -41,4 +39,3 @@ DB_HOST=cluster0.8rilqqh.mongodb.net
 DB_NAME=sample_mflix
 DB_COLLECTION=users"
 
-https://getbem.com/naming/
