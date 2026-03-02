@@ -19,6 +19,34 @@
 * Minimaal 2 reviews voor merging
 * Hoe gitmessages opstellen? komt later
 * Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
-* Linter extensie installeren wat je code controleert en leesbaarder maakt.
+
+
+## Kleine forking tutorial
+
+0. "Git clone https://github.com/Nichaela/Reisgenootjes" in een lege folder
+1. Maak een branch 
+2. npm install en alle andere dingen in terminal ("npm install nodenv", express, nodemon, ejs, mongodb, linter, listjs) 
+3. Maak een ".gitignore" file in root (project folder)
+4. plak dit erin: "
+node_modules/
+
+.env
+
+# Build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db"
+
+5. Maak een ".env" file in root (project folder)
+6. Plak dit in .env: "PORT=3000
+
+DB_USERNAME=admin
+DB_PASSWORD=huilen
+DB_HOST=cluster0.8rilqqh.mongodb.net
+DB_NAME=sample_mflix
+DB_COLLECTION=users"
 
 https://getbem.com/naming/
