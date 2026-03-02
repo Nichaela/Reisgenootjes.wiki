@@ -20,6 +20,14 @@
 * Hoe gitmessages opstellen? komt later
 * Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
 
+server.js indeling
+1. IMPORTS (Packages)
+2. CONFIGURATIE & DATABASE
+3. MIDDLEWARE (Algemeen)
+4. ROUTES (GET - Pagina's bekijken)
+5. POST ROUTES (Data verwerken)
+6. ERROR HANDLING & SERVER START
+
 
 ## Kleine setup tutorial
 
