@@ -33,7 +33,7 @@ server.js indeling
 
 0. "Git clone https://github.com/Nichaela/Reisgenootjes" in een lege folder
 1. Maak een branch 
-2. npm install en alle andere dingen in terminal ("npm install nodenv", express, nodemon, ejs, mongodb, linter, listjs) 
+2. npm install en alle andere dingen in terminal ("npm install nodenv", express, nodemon, ejs, mongodb, eslint, listjs) 
 3. Maak een ".env" file in root (project folder)
 4. Plak dit in .env: "PORT=3000
 
