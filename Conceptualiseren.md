@@ -1,21 +1,17 @@
-# Ideeën 
-## Idee 1: Reisgenootje zoeken
+## Ideeën 
+### Idee 1: Reisgenootje zoeken
 
-## Idee 2: Game genootje zoeken
-
-### Extra informatie
+### Idee 2: Game genootje zoeken
 - Voor tieners;
 - Ontwikkelen voor desktop;
 - Om gamers die geen game vrienden samen te brengen.
 
-## Idee 3: Gym buddy
-### Extra informatie
+### Idee 3: Gym buddy
 - Voor elke leeftijd;
 - Ontwikkelen mobiel;
 - Om de drempel te verlagen om naar de sportschool te gaan.
 
-## Gekozen idee
-### Extra informatie
+### Gekozen idee - Reisgenootje zoeken
 - Voor solo reizigers die op zoek zijn naar een reismaatje, koppelen aan een andere solo reiziger;
 - Gericht op jongvolwassenen 18 tot 30 die opzoek zijn naar een reisgenootje;
 - Het liefst leggen we onze focus op mobiel;
