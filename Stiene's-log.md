@@ -6,7 +6,7 @@ In deze lessen heb ik de opdrachten over pull requests en merge conflicts gemaak
 **een pull request:**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
 
-## Een pull request doe je als volgt:
+## Een pull request uitvoeren
 1. Je maakt een branch in VScode: Open je project in VS Code
 - Linksonder zie je je huidige branch staan (bijv. main), klik daarop
 - Klik op Create new branch
@@ -56,6 +56,7 @@ Of bij git pull in VScode GitHub laat het ook zien met een melding:
 Dan moet je het bestand aanpassen en opnieuw committen.
 
 **MongoDB**
+Deze week heb ik ook gewerkt met MongoDB Dit is een javascript achtige database die werkt met collecties. De database is opgebouwd uit:
 
 
 **Concept**
