@@ -35,7 +35,7 @@ node_modules/ .env"
 
 DB_USERNAME=
 DB_PASSWORD=
-DB_HOST=cluster0.8rilqqh.mongodb.net
+DB_HOST= blabla.blalba.mongodb.net
 DB_NAME=sample_mflix
 DB_COLLECTION=users"
 
