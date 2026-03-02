@@ -21,7 +21,7 @@
 * Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
 
 
-## Kleine branching tutorial
+## Kleine setup tutorial
 
 0. "Git clone https://github.com/Nichaela/Reisgenootjes" in een lege folder
 1. Maak een branch 
