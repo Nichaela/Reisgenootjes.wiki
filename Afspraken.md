@@ -33,8 +33,8 @@ node_modules/ .env"
 5. Maak een ".env" file in root (project folder)
 6. Plak dit in .env: "PORT=3000
 
-DB_USERNAME=admin
-DB_PASSWORD=huilen
+DB_USERNAME=
+DB_PASSWORD=
 DB_HOST=cluster0.8rilqqh.mongodb.net
 DB_NAME=sample_mflix
 DB_COLLECTION=users"
