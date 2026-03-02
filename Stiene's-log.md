@@ -6,7 +6,7 @@ In deze lessen heb ik de opdrachten over pull requests en merge conflicts gemaak
 **een pull request:**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
 
-Een pull request doe je als volgt:
+## Een pull request doe je als volgt:
 1. Je maakt een branch in VScode: Open je project in VS Code
 - Linksonder zie je je huidige branch staan (bijv. main), klik daarop
 - Klik op Create new branch
