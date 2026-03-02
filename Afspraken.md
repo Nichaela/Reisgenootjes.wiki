@@ -8,13 +8,13 @@
 * Projects tab bijhouden
 
 ## Coding standards
-* Doen we alles Engels of Nederlands (variabelen en functies)
-* Namen van variabelen en functies camel case
-* CSS classes kebab case
-* file namen met kebab case
-* Hoe doen we commentaar: eind regel, boven regel
+* Doen we alles Engels of Nederlands (variabelen en functies) (engels?)
+* Namen van variabelen en functies camel case - ditIsCamelCase
+* CSS classes kebab case - dit-is-kebab-case
+* file namen met kebab case - dit-is-kebab-case
+* Hoe doen we commentaar: eind regel, boven regel (boven?)
 * arrow functions of als woord?
-* Wel of geen puntkomma's?
+* Wel of geen puntkomma's? (geen?)
 * Witregels? 1
 * Hoeveel reviews voor merging? 2
 * hoe gitmessages opstellen? 
