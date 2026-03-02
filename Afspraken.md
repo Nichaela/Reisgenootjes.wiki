@@ -21,7 +21,7 @@
 * Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
 
 
-## Kleine forking tutorial
+## Kleine branching tutorial
 
 0. "Git clone https://github.com/Nichaela/Reisgenootjes" in een lege folder
 1. Maak een branch 
@@ -30,15 +30,7 @@
 4. plak dit erin: "
 node_modules/
 
-.env
-
-# Build folders
-dist/
-build/
-
-# OS files
-.DS_Store
-Thumbs.db"
+.env"
 
 5. Maak een ".env" file in root (project folder)
 6. Plak dit in .env: "PORT=3000
