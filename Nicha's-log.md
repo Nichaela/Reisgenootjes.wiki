@@ -35,4 +35,18 @@ You typically have 3 options for managing a conflict:
 
 <img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
 
+Huisstijl toegevoegd aan de CSS.
+Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
+
+## Week 4
+Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te krijgen, met behulp van order -1 in flex lukte wat ik wilde.
+
+Beetje geleerd hoe git werkt samen.
+
+###Listjs
+Heel fijne oefeningen aangezien m'n js erg verroest is.
+Snapte echter niet zo goed wat er van me verwacht werd.
+Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
+
+
 
