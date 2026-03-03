@@ -64,3 +64,8 @@ Of bij git pull in VScode GitHub laat het ook zien met een melding:
 Dan moet je het bestand aanpassen en opnieuw committen.
 
 
+## Week 5
+
+**Listjs**
+**Taakverdeling**
+**Competenties**
