@@ -1,7 +1,7 @@
 hihi
 
-## Week 3
-### GitHub opdracht
+# Week 3
+## GitHub opdracht
 **Gezamenlijk**
 
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
@@ -38,15 +38,16 @@ You typically have 3 options for managing a conflict:
 Huisstijl toegevoegd aan de CSS.
 Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
 
-## Week 4
+# Week 4
 Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te krijgen, met behulp van order -1 in flex lukte wat ik wilde.
 
 Beetje geleerd hoe git werkt samen.
 
-###Listjs
+##Listjs
 Heel fijne oefeningen aangezien m'n js erg verroest is.
 Snapte echter niet zo goed wat er van me verwacht werd.
 Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
 
-
+##Multer
+Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
