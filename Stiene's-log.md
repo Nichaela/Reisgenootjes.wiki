@@ -60,6 +60,6 @@ Deze week heb ik ook gewerkt met MongoDB Dit is een javascript achtige database 
 
 
 **Concept**
-
+Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd. Verder hebben Roos en ik alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
