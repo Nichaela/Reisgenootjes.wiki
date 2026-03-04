@@ -51,3 +51,7 @@ Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe b
 ##Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
+## Chatroom setup
+Voordat ik verder ga werken wil ik de branch up to date hebben. Ik moet dan chatroom als base instellen bij pull request. Ik kreeg toen de alert `Can’t automatically merge.` Dit betekent dat er conflicts zijn die ik handmatig moet afhandelen.
+Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om het te mergen naar chatroom, ondanks chatroom je base is. Dat is verwarrend. 
+
