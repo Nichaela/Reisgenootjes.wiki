@@ -1,6 +1,11 @@
 # Over dit project
 Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar heb me ook gefocust op back-end. Iedereen week leerden ik nieuwe termen, begrippen en workflows en maakten deze eigen. De voortgang hiervan vind je terug in deze wiki. De ontwikkelingen en bewijslast staan per competentie beschreven en de bronnen die ik heb gebruikt staan onderaan. 
 
+
+
+
+
+
 # 1. Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
@@ -20,18 +25,26 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 - hoe gebruik ik libaries
 
 
+
+
+
 # 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
 Week 4:
 Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
 
+
+
+
+
 # 3. Prototypen & uitwerken
 Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
 
 Week 3:
-Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd.
-Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
+Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met kleur, fonts en al sommige components zodat we snel aan de slag konden met de frond-end en zo kunnen we met z'n vijven goed één lijn aanhouden. Het stijlbord heeft Annabel donderdag gepresenteerd.
+
+Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Roos en ik hebben samen veel ontwerp ervaring dus kunnen we met zijn tweeën goed de stijl bewaren en blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
 - huisstijl
@@ -39,11 +52,19 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 - schermen in ejs
 - Readme aandeel?
 
+
+
+
+
 # 4. Evalueren
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
 
 -Verslag van gestructureerde **evaluatiemethode?**
  - Feedback donderdag 5 maart?
+
+
+
+
 
 # 5. Samen ontwerpen
 **Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen**. 
@@ -57,11 +78,17 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 - Presentatie feedbacksessies en eindpresentatie
 
 
+
+
+
 # 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
 
 - Projectplanning in GitHub (kanban)
 - Verslaglegging in GitHub (wiki)
+
+
+
 
 # 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
