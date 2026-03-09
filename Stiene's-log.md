@@ -31,8 +31,6 @@ Werkt concepten uit door content, beeld en code te combineren tot een samenhange
 
 Week 3:
 Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd.
-
-Week 3:
 Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
