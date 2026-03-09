@@ -1,20 +1,80 @@
-## Week 3
-
-**Github opdracht**
-In deze lessen heb ik de opdrachten over pull requests en merge conflicts gemaakt. Het is nog vrij nieuw en lastig om alle technieken te onthouden, het voelt nog vrij abstract want het is nog . Dus ik hoop dat ik daar met de tijd beter in word:)
+# 1. Oriënteren en begrijpen
+**Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
 **een pull request:**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
 
 **MongoDB**
-Deze week heb ik ook gewerkt met MongoDB Dit is een javascript achtige database die werkt met collecties. De database is opgebouwd uit:
 
+
+- Notes in die ik heb gemaakt
+- bronnen die ik heb geraadpleegd
+- onderzoekjes naar (libraries, ES6, API, MongoDB, etc)
+- stappenplan van github
+- stappenplan mongodb
+- stappenplan api
+- stappenplan templates en nodejs
+- hoe gebruik ik libaries
+
+
+# 2. Conceptualiseren & verbeelden
+**Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
+- Concepten 
+
+# 3. Prototypen & uitwerken
+Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
 
 **Concept**
 Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd. Verder hebben Roos en ik alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
-## Een pull request uitvoeren
+- huisstijl
+- schermen in figma
+- schermen in ejs
+- Readme aandeel?
+
+# 4. Evalueren
+**Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
+
+-Verslag van gestructureerde **evaluatiemethode?**
+ - Feedback donderdag 5 maart?
+
+# 5. Samen ontwerpen
+**Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen**. 
+**Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
+
+- Zelfreflectie in wiki
+ - kleine oefen opdrachten
+
+- Quotes/verslag van feedbacksessies
+- Hulp vragen aan teamleden
+- Presentatie feedbacksessies en eindpresentatie
+
+
+# 6. Professioneel en georganiseerd ontwerpen
+**Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
+
+- Projectplanning in GitHub (kanban)
+- Verslaglegging in GitHub (wiki)
+
+# 7. Vakkundig en onderzoekend ontwerpen
+**Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
+
+- standaarden
+- performance
+- security
+- toegankelijkheid
+- coding standards, linters, 
+- visuele hiërarchie en consistentie,
+- user interface principes
+
+
+
+
+
+
+
+### Een pull request uitvoeren
 1. Je maakt een branch in VScode: Open je project in VS Code
 - Linksonder zie je je huidige branch staan (bijv. main), klik daarop
 - Klik op Create new branch
