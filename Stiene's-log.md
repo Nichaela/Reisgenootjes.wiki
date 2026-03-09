@@ -45,7 +45,7 @@ Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze
 
 - Zelfreflectie in wiki
  - kleine oefen opdrachten
-
+- Taakverdeling
 - Quotes/verslag van feedbacksessies
 - Hulp vragen aan teamleden
 - Presentatie feedbacksessies en eindpresentatie
@@ -122,10 +122,3 @@ Meestal bij het pull request mergen in GitHub
 Of bij git pull in VScode GitHub laat het ook zien met een melding:
 "This branch has conflicts that must be resolved"
 Dan moet je het bestand aanpassen en opnieuw committen.
-
-
-## Week 5
-
-**Listjs**
-**Taakverdeling**
-**Competenties**
