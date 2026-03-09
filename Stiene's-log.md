@@ -22,13 +22,18 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 
 # 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
-- Concepten 
+
+Week 4:
+Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
 
 # 3. Prototypen & uitwerken
 Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
 
-**Concept**
-Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd. Verder hebben Roos en ik alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
+Week 3:
+Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt. Deze heeft Annabel gepresenteerd.
+
+Week 3:
+Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Hierdoor blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
 - huisstijl
