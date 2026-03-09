@@ -34,8 +34,8 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 Week 4:
 Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
 
-
-
+- keuzes onderbouwen in het ontwerp
+- Validatie (testen???)
 
 
 # 3. Prototypen & uitwerken
@@ -43,12 +43,15 @@ Werkt concepten uit door content, beeld en code te combineren tot een samenhange
 
 Week 3:
 Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met kleur, fonts en al sommige components zodat we snel aan de slag konden met de frond-end en zo kunnen we met z'n vijven goed één lijn aanhouden. Het stijlbord heeft Annabel donderdag gepresenteerd.
+<img width="612" height="774" alt="Moodboard" src="https://github.com/user-attachments/assets/2618a26d-5a3e-414e-81d7-29df3634e548" />
+
 
 Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Roos en ik hebben samen veel ontwerp ervaring dus kunnen we met zijn tweeën goed de stijl bewaren en blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
+
 - huisstijl
-- schermen in figma
+- schermen in figma (iets meer onderbouwen)
 - schermen in ejs
 - Readme aandeel?
 
