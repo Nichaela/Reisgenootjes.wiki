@@ -1,3 +1,6 @@
+# Over dit project
+Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar heb me ook gefocust op back-end. Iedereen week leerden ik nieuwe termen, begrippen en workflows en maakten deze eigen. De voortgang hiervan vind je terug in deze wiki. De ontwikkelingen en bewijslast staan per competentie beschreven en de bronnen die ik heb gebruikt staan onderaan. 
+
 # 1. Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
