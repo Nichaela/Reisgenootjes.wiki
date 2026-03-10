@@ -80,11 +80,8 @@ Ik heb vandaag ook tijd gestoken in het volledig begrijpen van wat er in mijn ja
 Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de linker afbeelding is de inspiratie van Figma en de rechter afbeelding is wat ik heb gemaakt:
 
 
-<img width="100" height="180" alt="Scherm­afbeelding 2026-03-10 om 17 59 10" src="https://github.com/user-attachments/assets/4f898bce-9e4f-4539-a5a3-98d0e2942256" />
+<img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" />
 
-
-
-<img width="100" height="180" alt="Scherm­afbeelding 2026-03-10 om 17 59 10" src="https://github.com/user-attachments/assets/b4eea586-1e13-4109-99f7-54dcf5089a26" />
-
+<img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />
 
 
