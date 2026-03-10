@@ -34,7 +34,7 @@ In de les hebben we een kort gesprek gehad met Ivo, om onze voortgang te laten z
 
 ### Vrijdag
 
-Vandaag heb ik thuis een begin gemaakt aan mijn code. Ik ben begonnen met een menu die open slide en waar je kan filteren op mensen en dieren, overgenomen vanuit de oefening. Dit kostte al best veel tijd dus hier heb ik het bij gelaten dit weekend.
+Vandaag heb ik thuis een begin gemaakt aan mijn code. Ik ben begonnen met een menu die open slide en waar je kan filteren op mensen en dieren (ul in html), overgenomen vanuit de oefening. Dit kostte al best veel tijd dus hier heb ik het bij gelaten dit weekend.
 
 
 ## Week 5
