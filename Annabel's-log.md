@@ -60,7 +60,7 @@ Ik heb de hele dag besteed aan: gender filter functie afmaken, code begrijpen en
 
 
 <img width="339" height="751" alt="Scherm­afbeelding 2026-03-10 om 12 45 05" src="https://github.com/user-attachments/assets/682acba6-a995-491f-8491-da777006d405" />
-
+<img width="49" height="90" alt="Scherm­afbeelding 2026-03-10 om 17 
 
 
 En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er zo uit:
@@ -79,9 +79,11 @@ Ik heb vandaag ook tijd gestoken in het volledig begrijpen van wat er in mijn ja
 
 Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de linker afbeelding is de inspiratie van Figma en de rechter afbeelding is wat ik heb gemaakt:
 
-<img width="351" height="724" alt="Scherm­afbeelding 2026-03-10 om 17 59 10" src="https://github.com/user-attachments/assets/10a9110f-1d3e-4bf5-a123-79f082410896" />
 
-<img width="291" height="620" alt="Scherm­afbeelding 2026-03-10 om 17 58 47" src="https://github.com/user-attachments/assets/bad67544-5aa9-425e-9043-3e7700ec4fd0" />
+59 10" src="https://github.com/user-attachments/assets/f013e069-c6a7-47b9-a25f-c949dd943136" />
+
+
+<img width="49" height="90" alt="Scherm­afbeelding 2026-03-10 om 17 59 10" src="https://github.com/user-attachments/assets/b4eea586-1e13-4109-99f7-54dcf5089a26" />
 
 
 
