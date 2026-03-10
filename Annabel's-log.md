@@ -35,13 +35,14 @@ In de les hebben we een kort gesprek gehad met Ivo, om onze voortgang te laten z
 |  <img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />      | 
 
 
-<img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />
-
 ### Vrijdag
 
 Vandaag heb ik thuis een begin gemaakt aan mijn code. Ik ben begonnen met een menu die open slide en waar je kan filteren op mensen en dieren (ul in html), overgenomen vanuit de oefening. In de afbeelding hieronder zie je mijn eerste code en waar ik het naar heb veranderd later op de dag.
 
-<img width="1285" height="426" alt="Scherm­afbeelding 2026-03-10 om 12 32 55" src="https://github.com/user-attachments/assets/e69d461c-a852-4340-a908-182321d32e0d" />
+| Eerste code         | 
+|---------------------|
+|   <img width="1285" height="426" alt="Scherm­afbeelding 2026-03-10 om 12 32 55" src="https://github.com/user-attachments/assets/e69d461c-a852-4340-a908-182321d32e0d" />     | 
+
 
 Opsomming van wat ik heb veranderd: 
 * Het filtermenu uitgebreid;
@@ -56,25 +57,32 @@ Opsomming van wat ik heb veranderd:
 Deze les was ik niet aanwezig, wel heb ik thuis verder gewerkt aan een filterfunctie. Op donderdag had ik personen in de database gezet en deze wilde ik gaan gebruiken tijdens het filteren. Ik heb de ul weggehaald uit de html en de mijn javascript flink uitgebreid. In de afbeelding hieronder zie je hoe weinig code ik had. 
 
 
-<img width="1470" height="956" alt="Scherm­afbeelding 2026-03-10 om 12 42 37" src="https://github.com/user-attachments/assets/175f9416-4785-4311-adf1-5d579a171450" />
+| Voor het uitbreiden van js code        | 
+|---------------------|
+|<img width="1470" height="956" alt="Scherm­afbeelding 2026-03-10 om 12 42 37" src="https://github.com/user-attachments/assets/175f9416-4785-4311-adf1-5d579a171450" />      | 
 
 
 
 Ik heb de hele dag besteed aan: gender filter functie afmaken, code begrijpen en een filter voor datum van vertrek en aantal dagen toevoegen. Nu ziet mijn code er zo uit: 
 
+|Uitbreiding code         | 
+|---------------------|
+| <img width="339" height="751" alt="Scherm­afbeelding 2026-03-10 om 12 45 05" src="https://github.com/user-attachments/assets/682acba6-a995-491f-8491-da777006d405" />
+<img width="49" height="90" alt="Scherm­afbeelding 2026-03-10 om 17     | 
 
-
-<img width="339" height="751" alt="Scherm­afbeelding 2026-03-10 om 12 45 05" src="https://github.com/user-attachments/assets/682acba6-a995-491f-8491-da777006d405" />
-<img width="49" height="90" alt="Scherm­afbeelding 2026-03-10 om 17 
+ 
 
 
 En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er zo uit:
 
+| Menu dicht | menu open | 
+|---------|---------|---------|
+| <img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" /> | 
+<img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />  |
 
 
-<img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" />
 
-<img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />
+
 
 ### Dinsdag 
 
