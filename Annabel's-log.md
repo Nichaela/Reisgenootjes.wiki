@@ -75,12 +75,14 @@ Ik heb de hele dag besteed aan: gender filter functie afmaken, code begrijpen en
 
 En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er zo uit:
 
-| Menu dicht | menu open | 
-|---------|---------|
+| Menu dicht |
+|---------|
 | <img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" /> | 
-<img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />  |
+  
 
-
+| Menu open |
+|---------|
+| <img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" /> |
 
 
 
@@ -90,11 +92,17 @@ Vandaag heb ik de meeste vooruitgang geboekt, ik heb mijn filter functie namelij
 
 Ik heb vandaag ook tijd gestoken in het volledig begrijpen van wat er in mijn javascript staat. Ik heb aantekeningen ernaast staan voor als ik het weer vergeet. 
 
-Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de linker afbeelding is de inspiratie van Figma en de rechter afbeelding is wat ik heb gemaakt:
+Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de eerste afbeelding is de inspiratie van Figma en de tweede afbeelding is wat ik heb gemaakt:
+
+| Inspiratie |
+|---------|
+| <img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" /> | 
+  
+
+| Mijn werk |
+|---------|
+| <img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />|
 
 
-<img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" />
-
-<img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />
 
 
