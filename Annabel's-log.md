@@ -24,7 +24,17 @@ Vandaag hebben we de afspraken vastgesteld en alvast een paar taken verdeeld. Ik
 
 ### Dinsdag
 
-Vandaag heb ik een begin gemaakt aan mijn taak. Ik heb de opdracht erbij gepakt die ik gister heb gedaan, alleen ik merkte dat als ik dit overnam, ik een lijst met gebruikers in mijn html moest hebben. Het doel was juist om gebruikers uit de database te halen, dus daar moest ik iets op bedenken. Ik heb op advies van Ivo handmatig twee documenten toegevoegd aan de database. Ik heb ze ook een owner gegeven, daarmee kan ik ze makkelijk vinden in de database. Bekijk de afbeelding hieronder:
+Vandaag heb ik een begin gemaakt aan mijn taak. Ik heb de opdracht erbij gepakt die ik gister heb gedaan, alleen ik merkte dat als ik dit overnam, ik een lijst met gebruikers in mijn html moest hebben. Het doel was juist om gebruikers uit de database te halen, dus daar moest ik iets op bedenken. 
+
+### Donderdag
+
+In de les hebben we een kort gesprek gehad met Ivo, om onze voortgang te laten zien. We hebben allemaal wat feedback gehad, mijn feedback was bijvoorbeeld dat ik dus handmatig de database kan aanvullen, zodat ik niet op anderen hoef te wachten. Ik ben hier deze les meteen mee begonnen. Ik heb twee documenten toegevoegd aan de database. Ik heb ze ook een owner gegeven, daarmee kan ik ze makkelijk vinden in de database. Bekijk de afbeelding hieronder:
 
 <img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />
+
+## Week 5
+
+### Maandag 
+
+Deze les was ik niet aanwezig, wel heb ik thuis gewerkt aan een filterfunctie.
 
