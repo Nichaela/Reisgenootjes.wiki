@@ -21,3 +21,10 @@ Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen on
 ### Maandag
 
 Vandaag hebben we de afspraken vastgesteld en alvast een paar taken verdeeld. Ik had al een branch gemaakt dus hier ga ik aan de slag met het filteren en zoeken (front-end). Hier heb ik al mee geoefend in de les met een oefening, dus dit moet goed komen.
+
+### Dinsdag
+
+Vandaag heb ik een begin gemaakt aan mijn taak. Ik heb de opdracht erbij gepakt die ik gister heb gedaan, alleen ik merkte dat als ik dit overnam, ik een lijst met gebruikers in mijn html moest hebben. Het doel was juist om gebruikers uit de database te halen, dus daar moest ik iets op bedenken. Ik heb op advies van Ivo handmatig twee documenten toegevoegd aan de database. Ik heb ze ook een owner gegeven, daarmee kan ik ze makkelijk vinden in de database. Bekijk de afbeelding hieronder:
+
+<img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />
+
