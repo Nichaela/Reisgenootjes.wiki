@@ -32,9 +32,21 @@ In de les hebben we een kort gesprek gehad met Ivo, om onze voortgang te laten z
 
 <img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />
 
+### Vrijdag
+
+Vandaag heb ik thuis een begin gemaakt aan mijn code. Ik ben begonnen met een menu die open slide en waar je kan filteren op mensen en dieren, overgenomen vanuit de oefening. Dit kostte al best veel tijd dus hier heb ik het bij gelaten dit weekend.
+
+
 ## Week 5
 
 ### Maandag 
 
-Deze les was ik niet aanwezig, wel heb ik thuis gewerkt aan een filterfunctie.
+Deze les was ik niet aanwezig, wel heb ik thuis verder gewerkt aan een filterfunctie. In de afbeelding hieronder zie je mijn eerste code (van vrijdag) en waar ik het naar heb veranderd.
 
+<img width="1285" height="426" alt="Scherm­afbeelding 2026-03-10 om 12 32 55" src="https://github.com/user-attachments/assets/e69d461c-a852-4340-a908-182321d32e0d" />
+
+Opsomming van wat ik heb veranderd: 
+* Het filtermenu uitgebreid;
+* De filter aangepast naar gender;
+* Een sluitknop toegevoegd;
+* Extra filters toegevoegd (datum en dagen).
