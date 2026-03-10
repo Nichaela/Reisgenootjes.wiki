@@ -71,3 +71,17 @@ En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er z
 
 <img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />
 
+### Dinsdag 
+
+Vandaag heb ik de meeste vooruitgang geboekt, ik heb mijn filter functie namelijk bijna af. Ik heb het mijzelf ook moeilijk gemaakt door een 'alle' knop toe te voegen terwijl dit helemaal niet nodig is, wanneer je niks geselecteerd hebt worden alle items namelijk al laten zien. Deze filterknop heb ik dus verwijderd en dat scheelt een hele hoop moeilijke code die ik eigenlijk ook niet begreep.
+
+Ik heb vandaag ook tijd gestoken in het volledig begrijpen van wat er in mijn javascript staat. Ik heb aantekeningen ernaast staan voor als ik het weer vergeet. 
+
+Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de linker afbeelding is de inspiratie van Figma en de rechter afbeelding is wat ik heb gemaakt:
+
+<img width="351" height="724" alt="Scherm­afbeelding 2026-03-10 om 17 59 10" src="https://github.com/user-attachments/assets/10a9110f-1d3e-4bf5-a123-79f082410896" />
+
+<img width="291" height="620" alt="Scherm­afbeelding 2026-03-10 om 17 58 47" src="https://github.com/user-attachments/assets/bad67544-5aa9-425e-9043-3e7700ec4fd0" />
+
+
+
