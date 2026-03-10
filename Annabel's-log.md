@@ -75,15 +75,9 @@ Ik heb de hele dag besteed aan: gender filter functie afmaken, code begrijpen en
 
 En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er zo uit:
 
-| Menu dicht |
-|---------|
-| <img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" /> | 
-  
-
-| Menu open |
-|---------|
-| <img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" /> |
-
+| Menu dicht | Menu open|
+|---------|---------|
+| <img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" /> | <img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />|
 
 
 ### Dinsdag 
