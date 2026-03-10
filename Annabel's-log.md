@@ -94,7 +94,7 @@ Ik heb vandaag ook tijd gestoken in het volledig begrijpen van wat er in mijn ja
 
 Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled. Bekijk de afbeelding hieronder, de eerste afbeelding is de inspiratie van Figma en de tweede afbeelding is wat ik heb gemaakt:
 
-| Inspiratie || Mijn werk |
+| Inspiratie | Mijn werk |
 |---------|---------|
 | <img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" /> | <img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />|
 
