@@ -30,6 +30,11 @@ Vandaag heb ik een begin gemaakt aan mijn taak. Ik heb de opdracht erbij gepakt 
 
 In de les hebben we een kort gesprek gehad met Ivo, om onze voortgang te laten zien. We hebben allemaal wat feedback gehad, mijn feedback was bijvoorbeeld dat ik dus handmatig de database kan aanvullen, zodat ik niet op anderen hoef te wachten. Ik ben hier deze les meteen mee begonnen. Ik heb twee documenten toegevoegd aan de database. Ik heb ze ook een owner gegeven, daarmee kan ik ze makkelijk vinden in de database. Bekijk de afbeelding hieronder:
 
+| Database documenten | 
+|---------------------|
+|  <img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />      | 
+
+
 <img width="501" height="452" alt="handmatigedocumenten" src="https://github.com/user-attachments/assets/e254f8a8-1ba7-4803-9e6b-632ac5e33a48" />
 
 ### Vrijdag
