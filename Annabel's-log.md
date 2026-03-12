@@ -16,6 +16,10 @@ Vandaag heb ik het gekozen concept gepresenteerd aan de vakdocent. We hebben goe
 - ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen.
 Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen ons team. Tenslotte is het eindelijk gelukt om een werkende inlogpagina te maken met de database.
 
+### Competentie van de week
+
+
+
 ## Week 4
 
 ### Maandag
