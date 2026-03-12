@@ -41,7 +41,7 @@ De labels die Roos heeft in de onboarding heb ik weer in mijn matchingpagina.
 We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoals titels of knoppen meer op te laten vallen door grootte, kleur en/of positie. En we zorgen voor genoeg witruimte tussen de verschillende elementen en components.
 <img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
 <img width="698" height="252" alt="Scherm­afbeelding 2026-03-12 om 10 07 22" src="https://github.com/user-attachments/assets/c1d42349-3937-4119-a1e7-b21b02ead99a" />
-<img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09" height=300px/>
+<img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
 
 
 - Validatie (testen???)
@@ -111,7 +111,7 @@ Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord 
 Week 4:
 De volgende stap in ons project was het verdelen van de schermen onder de teamleden. Hiervoor hebben we een Kanban bord aangemaakt in github waar we samen alle belangrijkste schermen op hebben aangemaakt als issue. Iedereen koos welke ze wilden coderen. Het is fijn dat we dit in Github kunnen doen want dat houdt het overzichtelijk en iedereen weet ook waar ze aan toe is en waar andere mee bezig zijn.
 
-<img width="1505" height="878" alt="Scherm­afbeelding 2026-03-12 om 10 51 34" src="https://github.com/user-attachments/assets/9bd52aa0-8128-4b72-ba52-77194ca4aa89" />
+<img height="878" alt="kanban bord" src="https://github.com/user-attachments/assets/9bd52aa0-8128-4b72-ba52-77194ca4aa89" />
 
 
 
