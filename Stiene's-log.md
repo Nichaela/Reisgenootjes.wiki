@@ -85,12 +85,11 @@ Nadat het design in Figma zo goed als af was hebben we de schermen onder het tea
 ## Feedback Ivo
 
 **Week 4**
+Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord laten zien en vertelt waar iedereen mee bezig was. Ik was toen nog bezig met de details voor de errorstate. Ivo zei dat niet zo belangrijk nog was dus ben ik gelijk begonnen aan de matching pagina die ik ook moest maken. Verder was de taakverdeling duidelijk en wist iedereen in het team waar we aan toe waren.
 
 **Week 5**
 
-- Zelfreflectie in wiki
-- kleine oefen opdrachten
-- Taakverdeling
+
 - Hulp vragen aan teamleden
 - Presentatie feedbacksessies en eindpresentatie
 
@@ -101,8 +100,10 @@ Nadat het design in Figma zo goed als af was hebben we de schermen onder het tea
 # 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
 
-- Projectplanning in GitHub (kanban)
-- Verslaglegging in GitHub (wiki)
+Week 4:
+De volgende stap in ons project was het verdelen van de schermen onder de teamleden. Hiervoor hebben we een Kanban bord aangemaakt in github waar we samen alle belangrijkste schermen op hebben aangemaakt als issue. Iedereen koos welke ze wilden coderen. Het is fijn dat we dit in Github kunnen doen want dat houdt het overzichtelijk en iedereen weet ook waar ze aan toe is en waar andere mee bezig zijn.
+
+- Foto kanban
 
 
 
