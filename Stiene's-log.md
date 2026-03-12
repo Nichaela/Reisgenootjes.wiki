@@ -9,7 +9,7 @@ Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar he
 # 1. Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
-*Github**
+**Github**
 
 **een pull request:**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
@@ -31,11 +31,17 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 # 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
-Week 4:
+**Week 4:**
 Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
 
-- keuzes onderbouwen in het ontwerp
+**Week 5 (onderbouwing schermen)**
+De user interface principes in het ontwerp wat we hebben gemaakt zijn terug te vinden in 
+- schermen in figma (iets meer onderbouwen)
+
 - Validatie (testen???)
+
+
+
 
 
 # 3. Prototypen & uitwerken
@@ -49,14 +55,15 @@ Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met k
 Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Roos en ik hebben samen veel ontwerp ervaring dus kunnen we met zijn tweeën goed de stijl bewaren en blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
-Week 4:
-De user interface principes in het ontwerp wat we hebben gemaakt zijn terug te vinden in 
+**Week 4:**
+We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo hebben. Dat kan natuurlijk niet dus heb ik in de trein een toepasselijk logo gemaakt. Hier wilden ik niet te veel tijd mee kwijt zijn maar heb toch wel wat versies gemaakt en geëxperimenteerd waar we de leukste hebben gekozen. 
 
-- huisstijl
-- schermen in figma (iets meer onderbouwen)
+
+**Week 5:**
+Nadat het design in Figma zo goed als af was hebben we de schermen onder het team verdeelt. Ik gin aan de slag met de errorstate en loading state en omdat dat wel weinig was heb ik ook het match scherm erbij genomen. Ik had bedacht dat het slim was om eerst het scherm te bouwen in simpele HTML/CSS met evt al wat JS en hem daarna om te bouwen naar template model. Dit was ook de enige optie omdat heel veel info nog niet op te halen was vanuit te database. 
+
 - schermen in ejs
 - Readme aandeel?
-
 
 
 
@@ -75,10 +82,15 @@ De user interface principes in het ontwerp wat we hebben gemaakt zijn terug te v
 **Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen**. 
 **Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
 
+## Feedback Ivo
+
+**Week 4**
+
+**Week 5**
+
 - Zelfreflectie in wiki
 - kleine oefen opdrachten
 - Taakverdeling
-- Quotes/verslag van feedbacksessies
 - Hulp vragen aan teamleden
 - Presentatie feedbacksessies en eindpresentatie
 
@@ -162,3 +174,7 @@ Meestal bij het pull request mergen in GitHub
 Of bij git pull in VScode GitHub laat het ook zien met een melding:
 "This branch has conflicts that must be resolved"
 Dan moet je het bestand aanpassen en opnieuw committen.
+
+# Bronnen
+
+https://stackoverflow.com/questions/65744362/how-to-align-icon-to-left-and-text-to-the-right-of-it
