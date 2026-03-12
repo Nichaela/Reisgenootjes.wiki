@@ -22,6 +22,8 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 
 **Libraries**
 
+**License**
+
 
 
 
@@ -96,8 +98,9 @@ Nadat het design in Figma zo goed als af was hebben we de schermen onder het tea
 Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord laten zien en vertelt waar iedereen mee bezig was. Ik was toen nog bezig met de details voor de errorstate. Ivo zei dat niet zo belangrijk nog was dus ben ik gelijk begonnen aan de matching pagina die ik ook moest maken. Verder was de taakverdeling duidelijk en wist iedereen in het team waar we aan toe waren.
 
 **Week 5**
-Package.json aanvullen
-choose a license
+Het gaat erg goed met het project en met de samenwerking. We overleggen veel ook buiten de lessen om. We vragen vaak hulp aan elkaar en als we iets nodig hebben van een ander teamlid kijken we er samen naar. Als we een pull request doen handelen we die eigenlijk altijd zelf af. Dat is lekker snel en als er iets is vragen we het mondeling aan elkaar. Als tip kregen we mee dat we onze commit-message wat kunnen verduidelijken en een beschrijving toevoegen in Github. Dat kunnen we dan mooi als onderbouwing gebruiken voor de competenties.
+Verder gaan we nog de Package.json aanvullen met een beschrijving, titel en een license. Dat laatste ga ik verder onderzoeken voor ons team. Verder gaat Nicha bezig met de beveiliging en Annabel met Lintjs.
+-> choose a license
 
 
 
