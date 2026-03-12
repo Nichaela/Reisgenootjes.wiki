@@ -11,7 +11,7 @@ Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar he
 
 **Github**
 
-**een pull request:**
+**een pull request**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
 
 **API**
@@ -35,8 +35,14 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
 
 **Week 5 (onderbouwing schermen)**
-De user interface principes in het ontwerp wat we hebben gemaakt zijn terug te vinden in 
-- schermen in figma (iets meer onderbouwen)
+De user interface principes in het kunnen je terug zien in de consistentie natuurlijk dus overal de zelfde titels, kleuren en knoppen. 
+De labels die Roos heeft in de onboarding heb ik weer in mijn matchingpagina.
+
+We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoals titels of knoppen meer op te laten vallen door grootte, kleur en/of positie. En we zorgen voor genoeg witruimte tussen de verschillende elementen en components.
+<img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
+<img width="698" height="252" alt="Scherm­afbeelding 2026-03-12 om 10 07 22" src="https://github.com/user-attachments/assets/c1d42349-3937-4119-a1e7-b21b02ead99a" />
+<img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09" />
+
 
 - Validatie (testen???)
 
@@ -57,6 +63,8 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 
 **Week 4:**
 We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo hebben. Dat kan natuurlijk niet dus heb ik in de trein een toepasselijk logo gemaakt. Hier wilden ik niet te veel tijd mee kwijt zijn maar heb toch wel wat versies gemaakt en geëxperimenteerd waar we de leukste hebben gekozen. 
+<img width="755" height="198" alt="LogoOntwerp" src="https://github.com/user-attachments/assets/8142a73c-f250-4db6-a461-76934c9f1ded" />
+
 
 
 **Week 5:**
