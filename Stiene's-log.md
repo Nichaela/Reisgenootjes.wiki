@@ -9,20 +9,20 @@ Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar he
 # 1. Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
+*Github**
+
 **een pull request:**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
 
+**API**
+
+**NodeJS en Templates**
+
 **MongoDB**
 
+**Libraries**
 
-- Notes in die ik heb gemaakt
-- bronnen die ik heb geraadpleegd
-- onderzoekjes naar (libraries, ES6, API, MongoDB, etc)
-- stappenplan van github
-- stappenplan mongodb
-- stappenplan api
-- stappenplan templates en nodejs
-- hoe gebruik ik libaries
+
 
 
 
@@ -49,6 +49,8 @@ Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met k
 Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Roos en ik hebben samen veel ontwerp ervaring dus kunnen we met zijn tweeën goed de stijl bewaren en blijft het ontwerp goed consistent.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
+Week 4:
+De user interface principes in het ontwerp wat we hebben gemaakt zijn terug te vinden in 
 
 - huisstijl
 - schermen in figma (iets meer onderbouwen)
@@ -74,7 +76,7 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 **Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
 
 - Zelfreflectie in wiki
- - kleine oefen opdrachten
+- kleine oefen opdrachten
 - Taakverdeling
 - Quotes/verslag van feedbacksessies
 - Hulp vragen aan teamleden
@@ -96,13 +98,15 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 # 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
-- standaarden
-- performance
-- security
-- toegankelijkheid
-- coding standards, linters, 
-- visuele hiërarchie en consistentie,
-- user interface principes
+**standaarden en linters**
+
+**performance**
+
+**Security**
+
+**toegankelijkheid**
+
+
 
 
 
