@@ -96,6 +96,9 @@ Nadat het design in Figma zo goed als af was hebben we de schermen onder het tea
 Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord laten zien en vertelt waar iedereen mee bezig was. Ik was toen nog bezig met de details voor de errorstate. Ivo zei dat niet zo belangrijk nog was dus ben ik gelijk begonnen aan de matching pagina die ik ook moest maken. Verder was de taakverdeling duidelijk en wist iedereen in het team waar we aan toe waren.
 
 **Week 5**
+Package.json aanvullen
+choose a license
+
 
 
 - Hulp vragen aan teamleden
