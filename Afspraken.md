@@ -3,7 +3,7 @@
 * Per component/persoon een branch
 * Commit regelmatig, geef duidelijke namen (feature, bug, styling)
 * Merge 1 of 2 keer per dag
-* Pas mergen na min. 2 reviews
+* Pas mergen na een review
 * Conflicten oplossen in Issues tab
 * Projects tab bijhouden
 
