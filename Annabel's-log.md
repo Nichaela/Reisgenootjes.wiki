@@ -1,3 +1,20 @@
+
+# Welkom op Annabel's log
+
+In dit logboek lees je wat ik elke week geleerd heb en gedaan heb. 
+
+## Week 1 & 2
+
+In week 1 & 2 lag de focus vooral op nieuwe back-end stof leren, en heb ik nog weinig aandacht besteed aan mijn wiki. Pas vanaf week 3 begon ik met het bijhouden van de wiki. Ik heb deze weken dingen geleerd als: server opzet, JSON, Node en Express, CLI en templating. 
+
+### Competentie van de week
+
+**Oriënteren en begrijpen**
+
+Samen met Roos en Nicha heb ik de belangen opgesteld. We hebben nagedacht over de behoeften van de gebruiker, de behoeften vanuit de ontwerper (wij) en de technische belangen. Om het nog overzichtelijker te maken hebben we deze belangen in een programma van eisen gezet en ze opgedeeld op basis van de MoSCoW methode. Door dit te doen hadden we meteen een scherp beeld van wat we moesten maken, wat we wilden maken en wat we beter niet konden maken. Wanneer we klaar zijn met wat we 'moeten' maken, kunnen we namelijk verder met de 'wants'.
+
+Daarnaast heb ik mij verdiept in welke API's er van belang kunnen zijn, we hebben bijvoorbeeld nagedacht over een API om het weer te tonen op onze website. Dit is meer een 'want', dus als we tijd over hebben willen we hier graag aandacht aan geven. Ook dachten we na over het gebruiken van de locatie van users. Hier heb ik mij snel in verdiept, dit kan bijvoorbeeld door gebruik van een Geolocation API. Dit is een grote uitdaging maar we kunnen het altijd proberen, mits hier tijd voor over is.
+
 ## Week 3
 
 ### Maandag
@@ -18,7 +35,9 @@ Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen on
 
 ### Competentie van de week
 
+**Conceptualiseren & verbeelden**
 
+In week 3 hebben we teams gemaakt en mochten we eindelijk beginnen met het bedenken van een concept. We hebben meerdere dingen bedacht die je terug kan vinden in onze wiki, onder conceptualiseren. We zijn verder gegaan met ons idee: Reisgenootjes. Stiene en Roos hebben zich vooral bezig gehouden met de stijl en ik heb me gericht op de job stories, waar we er lekker vel van hadden (16). Omdat we zoveel job stories hadden moesten we wel echt gaan kiezen waar we ons op wilden focussen, aangezien we niet alles konden doen. Uiteindelijk heb ik het concept aan het einde van de week gepresenteerd. 
 
 ## Week 4
 
@@ -97,5 +116,7 @@ Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled.
 | <img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" /> | <img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />|
 
 
+### Competentie van de week
 
+**Conceptualiseren & verbeelden**
 
