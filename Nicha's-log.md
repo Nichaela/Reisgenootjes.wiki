@@ -93,5 +93,5 @@ io.to(room).emit(...) = naar een specifieke room
 ## Plan 
 1. Inventariseren waar ik was gebleven
 2. Users dynamisch maken 
-2. 
+2. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
 
