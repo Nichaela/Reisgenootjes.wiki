@@ -101,3 +101,5 @@ socket.broadcast.emit() stuurt naar iedereen verbonden met socket.
 socket.to(roomName).emit() stuurt naar een specifieke room.
 
 ## Broadcast naar iedereen
+## Berichten opslaan in database
+async en await samen gebruiken. Als de functie geen async heeft kan await niet gebruikt worden. Dit moet gebeuren onder het error handlen.
