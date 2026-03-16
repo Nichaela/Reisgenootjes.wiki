@@ -93,5 +93,11 @@ io.to(room).emit(...) = naar een specifieke room
 ## Plan 
 1. Inventariseren waar ik was gebleven
 2. Users dynamisch maken 
-2. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
+3. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
 
+## Berichten sturen niet
+Volgens chat als ik een bericht stuur naar een andere user wordt het prive bericht alleen naar de ontvanger verstuurt. Door een bool te maken kan ik nakijken of een bericht van die persoon zelf is zodat ik die nog zie.
+socket.broadcast.emit() stuurt naar iedereen verbonden met socket.
+socket.to(roomName).emit() stuurt naar een specifieke room.
+
+## Broadcast naar iedereen
