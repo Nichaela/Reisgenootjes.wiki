@@ -55,5 +55,33 @@ Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogel
 Voordat ik verder ga werken wil ik de branch up to date hebben. Ik moet dan chatroom als base instellen bij pull request. Ik kreeg toen de alert `Can’t automatically merge.` Dit betekent dat er conflicts zijn die ik handmatig moet afhandelen.
 Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om het te mergen naar chatroom, ondanks chatroom je base is. Dat is verwarrend. 
 
-wat wil ik toevoegen, wat heb ik nu gedaan?
+## Plan
+1. eerst login laten werken
+2. session laten werken
+3. Socket.IO koppelen
+4. room per user
+5. testbericht
+6. privé rooms maken
+7. dynamisch maken via klik op een gebruiker
+
+## Geleerd
+- frontend noem je ook wel client-side code.
+- Geleerd over wat session precies is. Na inloggen wordt deze gebruiken opgeslagen in de req.session.user waardoor de server weet wie dit is bij volgende requests.
+- Door middel van session middleware en io.engine.use(sessionMiddleware) koppel je express aan socket.io waardoor een socket verbinding ontstaat bij de sessies.
+- socket.join(user._id.toString()) zet een ingelogde gebruiker in zijn eigen room
+- client stuurt een event naar de server > server ontvangt dat event > server stuurt het door naar de room van de andere gebruiker > de client van de ontvanger luistert op dat event en toont het bericht
+
+socket.emit(...) = naar 1 socket
+
+io.emit(...) = naar iedereen
+
+io.to(room).emit(...) = naar een specifieke room
+
+
+
+# Week 5
+## Wat ik deze week op moet pakken
+users dynamisch maken
+
+
 
