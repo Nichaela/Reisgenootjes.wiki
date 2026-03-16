@@ -1,6 +1,11 @@
 hihi
 
 # Week 3
+## Plan
+1. Server klaar zetten voor team
+2. Hoe branch je
+3. Branch setup tutorial maken voor team
+
 ## GitHub opdracht
 **Gezamenlijk**
 
@@ -21,9 +26,7 @@ You typically have 3 options for managing a conflict:
 2. Accept the version from the compare branch.
 3. Manually combined the changes from both branches.
 
-
-
-**Review ideas**
+**Review ideas** (Chatgpt)
 * Identify potential issues, risks, and limitations.
 * Suggest changes and improvements.
 * Share awareness of upcoming changes that the pull request doesn't account for.
@@ -39,6 +42,14 @@ Huisstijl toegevoegd aan de CSS.
 Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
 
 # Week 4
+## Plan
+
+1. Waar moet de bottom nav komen
+2.. Navigatie met lijst maken 
+3. Iconen toevoegen
+4. Display veranderen
+
+
 Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te krijgen, met behulp van order -1 in flex lukte wat ik wilde.
 
 Beetje geleerd hoe git werkt samen.
@@ -53,8 +64,9 @@ Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogel
 
 ## Chatroom setup
 Voordat ik verder ga werken wil ik de branch up to date hebben. Ik moet dan chatroom als base instellen bij pull request. Ik kreeg toen de alert `Can’t automatically merge.` Dit betekent dat er conflicts zijn die ik handmatig moet afhandelen.
-Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om het te mergen naar chatroom, ondanks chatroom je base is. Dat is verwarrend. 
+Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om het te mergen naar chatroom, ondanks chatroom je base is. Dat is verwarrend.
 
+# Week 5
 ## Plan
 1. eerst login laten werken
 2. session laten werken
@@ -77,11 +89,9 @@ io.emit(...) = naar iedereen
 
 io.to(room).emit(...) = naar een specifieke room
 
-
-
-# Week 5
-## Wat ik deze week op moet pakken
-users dynamisch maken
-
-
+#Week 6
+## Plan 
+1. Inventariseren waar ik was gebleven
+2. Users dynamisch maken 
+2. 
 
