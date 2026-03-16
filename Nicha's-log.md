@@ -54,12 +54,12 @@ Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te
 
 Beetje geleerd hoe git werkt samen.
 
-##Listjs
+## Listjs
 Heel fijne oefeningen aangezien m'n js erg verroest is.
 Snapte echter niet zo goed wat er van me verwacht werd.
 Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
 
-##Multer
+## Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
 ## Chatroom setup
@@ -89,7 +89,7 @@ io.emit(...) = naar iedereen
 
 io.to(room).emit(...) = naar een specifieke room
 
-#Week 6
+# Week 6
 ## Plan 
 1. Inventariseren waar ik was gebleven
 2. Users dynamisch maken 
