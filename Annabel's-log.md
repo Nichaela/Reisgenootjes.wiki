@@ -145,7 +145,6 @@ Vandaag heb ik de uitleg van de docent er weer bijgehaald en is het eindelijk ge
 
 | Server code | EJS code |
 |---------|---------|
-| <img width="462" height="659" alt="Scherm­afbeelding 2026-03-17 om 13 59 28" src="https://github.com/user-attachments/assets/d9692cb6-a9cf-4eb4-8234-1cc4b4b63e41" />
- | <img width="396" height="275" alt="Scherm­afbeelding 2026-03-17 om 14 00 21" src="https://github.com/user-attachments/assets/170433a9-7d91-4da5-87fb-46c9dbe9662d" />|
+| <img width="462" height="659" alt="Scherm­afbeelding 2026-03-17 om 13 59 28" src="https://github.com/user-attachments/assets/d9692cb6-a9cf-4eb4-8234-1cc4b4b63e41" />|<img width="396" height="275" alt="Scherm­afbeelding 2026-03-17 om 14 00 21" src="https://github.com/user-attachments/assets/170433a9-7d91-4da5-87fb-46c9dbe9662d" /> |
 
 
