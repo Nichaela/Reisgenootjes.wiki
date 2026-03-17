@@ -2,6 +2,7 @@ hihi
 # Competenties
 ## 1. Oriënteren en Begrijpen
 Requirement list
+
 MoSCoW methode
 Lijst van gebruikersbelangen
 **Technische analyse**
