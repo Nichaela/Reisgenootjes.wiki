@@ -103,6 +103,7 @@ En wanneer ik de browser open heb ik een werkende filterfunctie en ziet het er z
 | <img width="299" height="587" alt="Scherm­afbeelding 2026-03-10 om 12 46 14" src="https://github.com/user-attachments/assets/4eab694e-a905-45ef-8328-b997dc45b0a5" /> | <img width="311" height="616" alt="Scherm­afbeelding 2026-03-10 om 12 46 43" src="https://github.com/user-attachments/assets/7c67a04b-2d5e-4fbf-98ce-76e425d1a93b" />|
 
 
+
 ### Dinsdag 
 
 Vandaag heb ik de meeste vooruitgang geboekt, ik heb mijn filter functie namelijk bijna af. Ik heb het mijzelf ook moeilijk gemaakt door een 'alle' knop toe te voegen terwijl dit helemaal niet nodig is, wanneer je niks geselecteerd hebt worden alle items namelijk al laten zien. Deze filterknop heb ik dus verwijderd en dat scheelt een hele hoop moeilijke code die ik eigenlijk ook niet begreep.
@@ -114,6 +115,16 @@ Ik heb nu ook continent filterknoppen toegevoegd en de pagina helemaal gestyled.
 | Inspiratie | Mijn werk |
 |---------|---------|
 | <img width="319" height="627" alt="Scherm­afbeelding 2026-03-10 om 19 24 53" src="https://github.com/user-attachments/assets/9cbde1f6-1ab9-489a-b5de-981f4072889a" /> | <img width="300" height="676" alt="Scherm­afbeelding 2026-03-10 om 19 25 35" src="https://github.com/user-attachments/assets/f5c11120-3573-4628-94c8-3ba429ed9245" />|
+
+### Donderdag 
+
+Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed als af was, maar dit was totaal niet zo. Ja, hij deed het en de pagina zag er mooi uit, alleen de code die ik had geschreven is vooral front-end en het is gebaseerd op data uit de users Collection, terwijl ik ook data nodig heb uit een andere Collection. Dus vandaag was het de bedoeling dat ik ging uitzoeken hoe ik de data uit die andere Collection ging halen, geen idee hoe dat werkte. Hier ben ik de hele dag mee bezig geweest maar ik heb geen vooruitgang gemaakt. Ook heb ik besloten om bepaalde filters weg te halen zoals de 'aantal dagen' filter, en het gewoon te laten bij datum van vertrek. Een lichtpuntje van deze dag was dat ik wel een leeftijd slider heb gemaakt die real time reageert. Bekijk de afbeelding hieronder.
+
+
+| Leeftijdslider | 
+|---------|
+| <img width="324" height="548" alt="leeftijdslider" src="https://github.com/user-attachments/assets/0590277d-18f8-4664-a9af-c27f78ff55a6" /> | 
+
 
 
 ### Competentie van de week
