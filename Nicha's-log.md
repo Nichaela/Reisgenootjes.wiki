@@ -1,4 +1,35 @@
 hihi
+# Competenties
+## 1. Oriënteren en Begrijpen
+Requirement list
+MoSCoW methode
+Lijst van gebruikersbelangen
+**Technische analyse**
+* Git/GitHub voor samenwerking
+* Express session voor ingelogde gebruiker onthouden
+* Socket.IO voor realtime berichten
+* MongoDB voor gebruikers en berichten opslaan
+* Multer voor bestandsuploads
+* EJS/CSS voor interface en navigatie
+
+
+## 2. Conceptualiseren & Verbeelden
+3 keuzes, gekozen voor reisgenootjes
+Job stories
+
+vertalen van ontwerp naar werkende interactie.
+Wanneer een bericht wordt verstuurd, wil ik dat deze direct zichtbaar is, zodat het aanvoelt als een echt gesprek.
+
+## 3. Prototypen & Uitwerken
+Wireframe
+Ontwerp
+Wiki
+CSS/stijlblad
+
+## 4. Evalueren
+Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
+Standup op 19 Maart voor feedback en evalueren.
+
 
 # Week 3
 ## Plan
@@ -103,3 +134,44 @@ socket.to(roomName).emit() stuurt naar een specifieke room.
 ## Broadcast naar iedereen
 ## Berichten opslaan in database
 async en await samen gebruiken. Als de functie geen async heeft kan await niet gebruikt worden. Dit moet gebeuren onder het error handlen.
+
+
+
+Competentie 1. Oriënteren en begrijpen
+Welke producteisen heb je onderzocht? 
+In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
+Welke oplossingen kun je gebruiken in het product?
+Welke is het meest geschikt en waarom?
+
+
+
+Competentie 2. Verbeelden en conceptualiseren
+Welke belangen van de eindgebruiker heb je verwerkt in het concept?
+Hoe heb je ze gevalideerd?
+Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
+Competentie 3. Prototypen en uitwerken
+Hoe heb je de gekozen oplossingen verwerkt in het prototype? Welke code heb je daarvoor geschreven? Welk onderzoek heb je daarvoor gedaan?
+Welke teamafspraken, technieken, methoden en activiteiten (best-practices) heb je hierbij toegepast?
+Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te verbeteren?
+Welke methoden en technologieën heb je gebruikt om de kwaliteit van de code te verbeteren? 
+Competentie 4. Evalueren
+Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie)
+Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
+Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
+Competentie 5. Samen ontwerpen
+Tijdens de feedbacksessie
+
+Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
+Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
+Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
+Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
+Competentie 6. Professioneel & georganiseerd ontwerpen
+Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
+Wordt deze planning door elk teamlid bijgewerkt en nageleefd?
+Is er een zorgvuldig gedocumenteerd verslag van de fasen van het ontwerpproces? 
+Zijn de belangrijkste opbrengsten en beslissingen vastgelegd?
+Competentie 7. Onderzoekend en vakkundig ontwerpen
+Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
+Worden input velden opgeschoond alvorens ze worden verwerkt?
+Gebruikt het team linters om de codekwaliteit te waarborgen?
+Is de website consistent en gebruiksvriendelijk vormgegeven?
