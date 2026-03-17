@@ -131,3 +131,10 @@ Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed 
 
 **Conceptualiseren & verbeelden**
 
+
+## Week 6
+
+### Maandag
+
+Ik dacht dat het vorige week fout ging, maar vandaag was nog erger. Van 10 tot 15 uur ben ik bezig geweest met het proberen om ervoor te zorgen dat er data uit een andere Collection gehaald kan worden. Wat dit vakgebied leuk maakt is als het een keer lukt en je super blij bent, maar om dit de hele dag geen enkele keer te ervaren is echt niet leuk. Ik heb daarom aan de docent gevraagd wat ik moest doen omdat ik er echt niet uit kwam en wat ik fout deed. De uitleg leek eerst erg ingewikkeld en ik begreep het niet goed. Ik heb het uiteindelijk nog op papier gekregen wat ik moet doen. Blijkbaar was ik alleen maar bezig met front-end, terwijl dit een back-end ding was. Ik heb na 5 uur constant proberen even opgegeven en besloten dat ik morgen verder ga.
+
