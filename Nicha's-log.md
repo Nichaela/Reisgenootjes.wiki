@@ -1,10 +1,8 @@
 hihi
 # Competenties
 ## 1. Oriënteren en Begrijpen
-Requirement list
+Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 
-MoSCoW methode
-Lijst van gebruikersbelangen
 **Technische analyse**
 * Git/GitHub voor samenwerking
 * Express session voor ingelogde gebruiker onthouden
