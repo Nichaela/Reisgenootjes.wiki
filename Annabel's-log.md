@@ -138,3 +138,14 @@ Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed 
 
 Ik dacht dat het vorige week fout ging, maar vandaag was nog erger. Van 10 tot 15 uur ben ik bezig geweest met het proberen om ervoor te zorgen dat er data uit een andere Collection gehaald kan worden. Wat dit vakgebied leuk maakt is als het een keer lukt en je super blij bent, maar om dit de hele dag geen enkele keer te ervaren is echt niet leuk. Ik heb daarom aan de docent gevraagd wat ik moest doen omdat ik er echt niet uit kwam en wat ik fout deed. De uitleg leek eerst erg ingewikkeld en ik begreep het niet goed. Ik heb het uiteindelijk nog op papier gekregen wat ik moet doen. Blijkbaar was ik alleen maar bezig met front-end, terwijl dit een back-end ding was. Ik heb na 5 uur constant proberen even opgegeven en besloten dat ik morgen verder ga.
 
+## Dinsdag
+
+Vandaag heb ik de uitleg van de docent er weer bijgehaald en is het eindelijk gelukt. Ik heb een heel nieuw stuk code in de server gezet die ervoor zorgt dat de gebruiker informatie uit de users Collection wordt gehaald, en de reis informatie uit de discover Collection wordt gehaald. Uiteindelijk hoefde ik nog maar een klein beetje aan te passen in de EJS en verder had ik de javascript al. En na een uurtje was het al gelukt. Ik heb er dus gewoon verkeerd naar gekeken gisteren, dat komt ook omdat ik een beetje geïntimideerd was door de server en ik back-end een beetje spannend vind, maar dit valt reuze mee. Wat ook erg hielp was het gebruiken van het loggen in de terminal, daardoor zag ik meteen of iets werkte. Nu is de enige uitdaging nog: hoe krijg ik die filter op een andere pagina en hoe pas ik daar mijn code op aan. Kijk hieronder naar de uitleg de die ik heb gekregen en naar de code die ik heb toegevoegd.
+
+
+| Server code | EJS code |
+|---------|---------|
+| <img width="462" height="659" alt="Scherm­afbeelding 2026-03-17 om 13 59 28" src="https://github.com/user-attachments/assets/d9692cb6-a9cf-4eb4-8234-1cc4b4b63e41" />
+ | <img width="396" height="275" alt="Scherm­afbeelding 2026-03-17 om 14 00 21" src="https://github.com/user-attachments/assets/170433a9-7d91-4da5-87fb-46c9dbe9662d" />|
+
+
