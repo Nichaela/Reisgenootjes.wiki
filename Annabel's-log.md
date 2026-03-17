@@ -147,4 +147,4 @@ Vandaag heb ik de uitleg van de docent er weer bijgehaald en is het eindelijk ge
 |---------|---------|
 | <img width="462" height="659" alt="Scherm­afbeelding 2026-03-17 om 13 59 28" src="https://github.com/user-attachments/assets/d9692cb6-a9cf-4eb4-8234-1cc4b4b63e41" />|<img width="396" height="275" alt="Scherm­afbeelding 2026-03-17 om 14 00 21" src="https://github.com/user-attachments/assets/170433a9-7d91-4da5-87fb-46c9dbe9662d" /> |
 
-
+Zoals je kan zien heb ik de van de Collections variabelen gemaakt, een array gemaakt van de discover Collection, een lege array gemaakt, voor elke reis in de lijst reizen de bijbehorende user opgehaald, data in de lege array gepusht en uiteindelijk bij het renderen van de /filter pagina de reizen array opgehaald en daarvan de resultaten die ik nodig heb voor het filteren (de reis en de user). Deze heb ik in de EJS opgehaald door data attributen te gebruiken.
