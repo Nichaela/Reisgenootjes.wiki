@@ -77,7 +77,11 @@ Opsomming van wat ik heb veranderd:
 * Een sluitknop toegevoegd;
 * Extra filters toegevoegd (datum en dagen).
 
+### Competentie van de week 
 
+*Prototypen & uitwerken*
+
+Deze week ben ik echt begonnen aan het bouwen van onze website. Mijn taak was de filterfunctie bouwen voor meerdere pagina's (matchen en ontdekpagina). In Figma hebben Roos en Stiene schermen gemaakt dus deze blijf ik aanhouden. De functie is alleen nog lang niet af, dus volgende week ga ik weer verder. 
 
 ## Week 5
 
