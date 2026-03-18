@@ -20,4 +20,8 @@ We konden in week drie verder gaan met ons concept, en ook tegelijkertijd nog me
 
 ## Week 4 
 
+In week vier begonnen we langzaam met code schrijven, sommigen al wat eerder dan anderen. De ene maakte een set-up voor de server en de ander was bezig met het uitvogelen hoe de database werkte. Iedereen was aan het einde van de week druk bezig met hun eigen taak, zoals: het registreer en inlogsysteem, de matchingpagina, de chatroom, de ontdekpagina en de filters.
+
+## Week 5
+
 
