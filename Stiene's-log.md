@@ -14,6 +14,9 @@ GitHub is de plek waar je je code opslaat en samenwerkt met je team. Je werkt ni
 * Maak een repository aan of clone een bestaande met git clone 
 * Werk lokaal, sla op met git add, git commit -m 'beschrijving' en dan git push
 
+
+
+
 **een pull request**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen. Jijzelf of je team genoten kunnen er dan naar kijken en evt handmatig mergen als er merg conflicten ontstaan. Hier in moet je goed opletten en is het belangrijk dat je goed overlegd met je team. Wat we tijdens het project merkten is dat als je overal veilig 'keep both changes' doet je bestand heel snel rommelig wordt dus het is goed om te kijken wel stuk code nieuwer is, die van jouw(Accept Current Change) of die al bestond(Accept Incoming Change)
 * Maak een nieuwe branch aan in VScode
@@ -21,20 +24,36 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 * Ga op GitHub naar jouw branch en klik op "New pull request"
 * Schrijf een korte beschrijving van wat je hebt gedaan
 
-**API**
-Een API, application programming interface is een soort koppeling tussen twee systemen zodat ze kunnen communiceren. jouw gemaakte site vraagt gegevens op bij een andere website of dienst. 
+
+
+**API en asynchrone functies**
+Een API, application programming interface is een soort koppeling tussen twee systemen zodat ze kunnen communiceren. jouw gemaakte site vraagt gegevens op bij een andere website of dienst. Met 'fetch' kan je een online web-API aanroepen. Het ophalen van de data is een beetje traag en je de Javascript gaat hier niet op wachten en hiervoor gebruik je een asynchrone functie. Dan kan je programma ondertussen gewoon door met andere dingen laden. Met Await geven we aan dat we op het resultaat wachten en dit werkt alleen binnen een asynchrone functie.
+
+
+
+**HTTP requests**
+Http word gebruikt voor het uitwisselen van bestanden tussen browsers(clients) en webservers. De browser doet voor elk bestand een request en de server antwoord weer met een response.
+De HTTP methods:
+Get - voor het opvragen van data uit de server
+Post - om formulier data naar de server te sturen
+Put - aanmaken data op de server
+Patch - updaten van data
+Delete - verwijderen van data
+Hieronder heb ik dit toegepast in het project
+<img width="609" height="493" alt="Scherm­afbeelding 2026-03-18 om 15 13 16" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" />
+
+
 
 **NodeJS en Templates**
 
 **MongoDB**
 
-**Libraries**
-
-**License**
+**Libraries en ListJS**
 
 **Multer**
 
-**Linter**
+
+
 
 
 
@@ -156,7 +175,6 @@ De volgende stap in ons project was het verdelen van de schermen onder de teamle
 
 
 
-
 ### Een pull request uitvoeren
 1. Je maakt een branch in VScode: Open je project in VS Code
 - Linksonder zie je je huidige branch staan (bijv. main), klik daarop
@@ -200,7 +218,7 @@ Goedkeuren
 - Ga terug naar main: Klik linksonder op branch naam → kies main
 
 **Merge conflicts**
-En waar ontstaan merge conflicts?
+Waar ontstaan merge conflicts?
 Meestal bij het pull request mergen in GitHub
 Of bij git pull in VScode GitHub laat het ook zien met een melding:
 "This branch has conflicts that must be resolved"
