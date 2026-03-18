@@ -9,7 +9,7 @@ In week 1 & 2 lag de focus vooral op nieuwe back-end stof leren, en heb ik nog w
 
 ### Competentie van de week
 
-**Oriënteren en begrijpen**
+*Oriënteren en begrijpen*
 
 Samen met Roos en Nicha heb ik de belangen opgesteld. We hebben nagedacht over de behoeften van de gebruiker, de behoeften vanuit de ontwerper (wij) en de technische belangen. Om het nog overzichtelijker te maken hebben we deze belangen in een programma van eisen gezet en ze opgedeeld op basis van de MoSCoW methode. Door dit te doen hadden we meteen een scherp beeld van wat we moesten maken, wat we wilden maken en wat we beter niet konden maken. Wanneer we klaar zijn met wat we 'moeten' maken, kunnen we namelijk verder met de 'wants'.
 
@@ -35,11 +35,11 @@ Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen on
 
 ### Competentie van de week
 
-**Conceptualiseren & verbeelden**
+*Conceptualiseren & verbeelden*
 
 In week 3 hebben we teams gemaakt en mochten we eindelijk beginnen met het bedenken van een concept. We hebben meerdere dingen bedacht die je terug kan vinden in onze wiki, onder conceptualiseren. We zijn verder gegaan met ons idee: Reisgenootjes. Stiene en Roos hebben zich vooral bezig gehouden met de stijl en ik heb me gericht op de job stories, waar we er lekker vel van hadden (16). Omdat we zoveel job stories hadden moesten we wel echt gaan kiezen waar we ons op wilden focussen, aangezien we niet alles konden doen. Uiteindelijk heb ik het concept aan het einde van de week gepresenteerd. 
 
-**Samen ontwerpen**
+*Samen ontwerpen*
 
 Ook deze competentie kwam deze week aan bod. Ik heb op donderdag ons concept gepresenteerd en feedback ontvangen voor de groep. Deze feedback heb ik verwerkt in onze gezamenlijke wiki en ik heb alvast wat dingen gewijzigd waar nodig en mogelijk.
 
@@ -139,7 +139,7 @@ Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed 
 
 ### Competentie van de week
 
-**Samen ontwerpen**
+*Samen ontwerpen*
 
 Eigenlijk houd ik bijna elke week goed mijn wiki bij, maar deze week heb ik wat meer aandacht gestoken in de afbeeldingen die op mijn wiki staan, zoals kleine stukjes code en dingen waar ik trots op ben. Ook zit ik al op 38 revisions in week 5 dus dat zegt ook al dat ik veel bezig ben met de wiki. 
 
