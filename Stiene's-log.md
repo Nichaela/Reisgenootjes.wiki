@@ -10,11 +10,19 @@ Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar he
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
 
 **Github**
+GitHub is de plek waar je je code opslaat en samenwerkt met je team. Je werkt niet direct in de hoofdcode(main), maar in een soort eigen kopie van het project. Zo is alles redelijk overzichtelijk en kun je fouten maken zonder dat het de rest kapotmaakt.
+* Maak een repository aan of clone een bestaande met git clone 
+* Werk lokaal, sla op met git add, git commit -m 'beschrijving' en dan git push
 
 **een pull request**
-Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen.
+Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen. Jijzelf of je team genoten kunnen er dan naar kijken en evt handmatig mergen als er merg conflicten ontstaan. Hier in moet je goed opletten en is het belangrijk dat je goed overlegd met je team. Wat we tijdens het project merkten is dat als je overal veilig 'keep both changes' doet je bestand heel snel rommelig wordt dus het is goed om te kijken wel stuk code nieuwer is, die van jouw(Accept Current Change) of die al bestond(Accept Incoming Change)
+* Maak een nieuwe branch aan in VScode
+* Werk je feature uit en push de branch naar GitHub
+* Ga op GitHub naar jouw branch en klik op "New pull request"
+* Schrijf een korte beschrijving van wat je hebt gedaan
 
 **API**
+Een API, application programming interface is een soort koppeling tussen twee systemen zodat ze kunnen communiceren. jouw gemaakte site vraagt gegevens op bij een andere website of dienst. 
 
 **NodeJS en Templates**
 
@@ -23,6 +31,10 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 **Libraries**
 
 **License**
+
+**Multer**
+
+**Linter**
 
 
 
@@ -72,7 +84,11 @@ We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo h
 **Week 5:**
 Nadat het design in Figma zo goed als af was hebben we de schermen onder het team verdeelt. Ik gin aan de slag met de errorstate en loading state en omdat dat wel weinig was heb ik ook het match scherm erbij genomen. Ik had bedacht dat het slim was om eerst het scherm te bouwen in simpele HTML/CSS met evt al wat JS en hem daarna om te bouwen naar template model. Dit was ook de enige optie omdat heel veel info nog niet op te halen was vanuit te database. 
 
-- schermen in ejs
+**Week 6:**
+Deze week heb ik me vooral bezig gehouden met het verbouwen van mijn simpele html pagina's naar echte EJS templates. Het was echt leuk om te zien dat dingen gingen werken zoals wij het hadden bedacht. Soms was het even lastig met hoe ik nou precies iets moest laten werken in de server. Het was ook een beetje een rommeltje omdat we bij merge conflicten soms beide stukken hielden om errors te voorkomen. Deze heeft Roos gelukkig opgeruimd en we weten nu dat we daar op moeten letten.
+<img width="765" height="241" alt="Scherm­afbeelding 2026-03-18 om 14 22 12" src="https://github.com/user-attachments/assets/1fea20a5-a82d-46f3-b87d-fc75e940c948" />
+De matchroute moet gegevens van andere personen uit de database halen om te laten zien aan de gebruiker. Ook het stukje code dat de geboortedatum omrekent naar een leeftijd staat erin. Eerst werkten dit niet omdat het alleen in een js bestandje stond. EJS wordt server-side uitgevoerd, op het moment dat de pagina wordt opgebouwd. Een los JavaScript bestand wordt pas client-side uitgevoerd, in de browser, nadat de pagina al geladen is. De leeftijdsberekening moest daarom verplaatst worden naar de server-side route in server.js. Toen we daar achter kwamen hebben we het dus zo opgelost.
+
 - Readme aandeel?
 
 
