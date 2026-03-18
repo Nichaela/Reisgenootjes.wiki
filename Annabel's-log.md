@@ -73,6 +73,8 @@ Opsomming van wat ik heb veranderd:
 * Een sluitknop toegevoegd;
 * Extra filters toegevoegd (datum en dagen).
 
+
+
 ## Week 5
 
 ### Maandag 
@@ -129,7 +131,9 @@ Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed 
 
 ### Competentie van de week
 
-**Conceptualiseren & verbeelden**
+**Samen ontwerpen**
+
+Eigenlijk houd ik bijna elke week goed mijn wiki bij, maar deze week heb ik extra 
 
 
 ## Week 6
