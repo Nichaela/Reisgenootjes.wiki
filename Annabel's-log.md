@@ -148,3 +148,31 @@ Vandaag heb ik de uitleg van de docent er weer bijgehaald en is het eindelijk ge
 | <img width="462" height="659" alt="Scherm­afbeelding 2026-03-17 om 13 59 28" src="https://github.com/user-attachments/assets/d9692cb6-a9cf-4eb4-8234-1cc4b4b63e41" />|<img width="396" height="275" alt="Scherm­afbeelding 2026-03-17 om 14 00 21" src="https://github.com/user-attachments/assets/170433a9-7d91-4da5-87fb-46c9dbe9662d" /> |
 
 Zoals je kan zien heb ik de van de Collections variabelen gemaakt, een array gemaakt van de discover Collection, een lege array gemaakt, voor elke reis in de lijst reizen de bijbehorende user opgehaald, data in de lege array gepusht en uiteindelijk bij het renderen van de /filter pagina de reizen array opgehaald en daarvan de resultaten die ik nodig heb voor het filteren (de reis en de user). Deze heb ik in de EJS opgehaald door data attributen te gebruiken.
+
+## Woensdag
+
+Ik heb even geleden de taak op mij genomen om ESlint te managen in mijn team, dus dat heb ik vandaag gedaan. Dit is wat ik heb gedaan:
+1. Deze zin in mijn terminal gezet om ESlint te installeren: npm install eslint --save-dev. Door de --save-dev zou hij ook meteen in de package Jason moeten staan bij dev dependencies.
+2. Om ESlint te initialiseren heb ik dit erachteraan gestuurd: npx eslint --init. Hierbij kreeg ik een lijst en koos ik voor het volgende: * gebruiken voor Javascript;
+* Syntaxs errors & problemen vinden;
+* CommonJS;
+* geen framework;
+* geen typescript;
+* runt in node;
+* installen met npm.
+3. eslint configuration file is aangemaakt, hieraan toegevoegd: globals: globals.browser. Zodat browser code begrepen wordt en er niet ineens allemaal dingen undefined zijn, zoals 'document' in Javascript.
+4. Tenslotte schrijf ik in de terminal: 'npx eslint .'. Dit controleert alle bestanden in het project. Hieruit kwam dit bericht: 
+/Users/annabelclay/Documents/Reisgenootjes/public/javascript/filter.js
+  12:7  error  'daysFilter' is assigned a value but never used  no-unused-vars
+
+/Users/annabelclay/Documents/Reisgenootjes/public/js/chat-channel.js
+  1:16  error  'io' is not defined  no-undef
+
+/Users/annabelclay/Documents/Reisgenootjes/server.js
+  15:7  error  'crypto' is assigned a value but never used      no-unused-vars
+  16:7  error  'nodemailer' is assigned a value but never used  no-unused-vars
+  19:9  error  'error' is assigned a value but never used       no-unused-vars
+
+✖ 5 problems (5 errors, 0 warnings)
+
+Nu heb ik ESlint gebruikt om errors en problemen op te zoeken, deze errors kan ik nu delen met mijn team.
