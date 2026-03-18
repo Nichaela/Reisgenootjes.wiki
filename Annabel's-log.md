@@ -39,6 +39,10 @@ Ook heb ik een begin gemaakt aan de afspraken die we moeten vastleggen binnen on
 
 In week 3 hebben we teams gemaakt en mochten we eindelijk beginnen met het bedenken van een concept. We hebben meerdere dingen bedacht die je terug kan vinden in onze wiki, onder conceptualiseren. We zijn verder gegaan met ons idee: Reisgenootjes. Stiene en Roos hebben zich vooral bezig gehouden met de stijl en ik heb me gericht op de job stories, waar we er lekker vel van hadden (16). Omdat we zoveel job stories hadden moesten we wel echt gaan kiezen waar we ons op wilden focussen, aangezien we niet alles konden doen. Uiteindelijk heb ik het concept aan het einde van de week gepresenteerd. 
 
+**Samen ontwerpen**
+
+Ook deze competentie kwam deze week aan bod. Ik heb op donderdag ons concept gepresenteerd en feedback ontvangen voor de groep. Deze feedback heb ik verwerkt in onze gezamenlijke wiki en ik heb alvast wat dingen gewijzigd waar nodig en mogelijk.
+
 ## Week 4
 
 ### Maandag
@@ -133,7 +137,7 @@ Vandaag liep alles een beetje in de soep. Ik dacht dat mijn filter menu zo goed 
 
 **Samen ontwerpen**
 
-Eigenlijk houd ik bijna elke week goed mijn wiki bij, maar deze week heb ik extra 
+Eigenlijk houd ik bijna elke week goed mijn wiki bij, maar deze week heb ik wat meer aandacht gestoken in de afbeeldingen die op mijn wiki staan, zoals kleine stukjes code en dingen waar ik trots op ben. Ook zit ik al op 38 revisions in week 5 dus dat zegt ook al dat ik veel bezig ben met de wiki. 
 
 
 ## Week 6
@@ -180,3 +184,13 @@ Ik heb even geleden de taak op mij genomen om ESlint te managen in mijn team, du
 ✖ 5 problems (5 errors, 0 warnings)
 
 Nu heb ik ESlint gebruikt om errors en problemen op te zoeken, deze errors kan ik nu delen met mijn team.
+
+## Donderdag
+
+### Competentie van de week
+
+*Vakkundig en onderzoekend ontwerpen*
+
+In ons groepje hebben we samen bepaald wie zich gaat bezighouden met welke taken. Nicha en ik hebben de standaarden opgesteld en hier hebben we met ons groepje de uiteindelijke beslissingen over genomen, Nicha wilde zich gaan richten op security, Stiene op de liscense van dit project en ik op het toepassen van ESlint. Ik kan niet voor de anderen spreken maar ik ben deze week bezig geweest met het installeren en gebruiken van ESlint. Dit leek erg intimiderend maar het was eigenlijk best simpel en heel erg handig.
+
+
