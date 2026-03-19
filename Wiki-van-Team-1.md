@@ -36,6 +36,6 @@ In week vier begonnen we langzaam met code schrijven, sommigen al wat eerder dan
 
 Voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
 * Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
-
 * Op het einde duiken in o.a. coding standards toegankelijkheid etc. op basis van competentie 7.
-* 
+* Bv. professioneel ontwerpen competentie moet je in de wiki laten zien dat je samen bent gekomen, bv de issues in projects
+* Voortaan elkaars pull requests reviewen!
