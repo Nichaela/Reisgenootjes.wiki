@@ -63,11 +63,35 @@ Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benami
 
 Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
 
+# 5. Samen ontwerpen
+Tijdens de feedbacksessie
+
+* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
+* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
+* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
+* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
+
+### Feedback Ivo, 
+
+### Feedback Ivo, 19 maart
+
 ### Standup, 19 Maart 
 * Annabel
 * Laura
 * Roos
 * Stiene
+
+# 6. Professioneel & georganiseerd ontwerpen
+* Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
+* Wordt deze planning door elk teamlid bijgewerkt en nageleefd?
+* Is er een zorgvuldig gedocumenteerd verslag van de fasen van het ontwerpproces? 
+* Zijn de belangrijkste opbrengsten en beslissingen vastgelegd?
+
+# 7. Onderzoekend en vakkundig ontwerpen
+* Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
+* Worden input velden opgeschoond alvorens ze worden verwerkt?
+* Gebruikt het team linters om de codekwaliteit te waarborgen?
+* Is de website consistent en gebruiksvriendelijk vormgegeven?
 
 
 # Week 3
