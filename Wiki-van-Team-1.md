@@ -32,7 +32,10 @@ In week vier begonnen we langzaam met code schrijven, sommigen al wat eerder dan
 * Wiki ziet er goed uit
 * Ziet dat het bijgehouden wordt.
 * Met screenshots werken om bewijslast te tonen.
-* Meer onderbouwen.
-* "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
+* Meer onderbouwen, voor een hoger cijfer meer technische analyse.
+
+Voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
 * Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
-* Voor een hoger cijfer meer technische analyse
+
+* Op het einde duiken in o.a. coding standards toegankelijkheid etc. op basis van competentie 7.
+* 
