@@ -74,6 +74,13 @@ Tijdens de feedbacksessie
 ### Feedback Ivo, 
 
 ### Feedback Ivo, 19 maart
+* Wiki ziet er goed uit
+* Ziet dat het bijgehouden wordt.
+* Met screenshots werken om bewijslast te tonen.
+* Meer onderbouwen.
+* "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
+* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
+* Voor een hoger cijfer meer technische analyse
 
 ### Standup, 19 Maart 
 * Annabel
@@ -172,12 +179,4 @@ async en await samen gebruiken. Als de functie geen async heeft kan await niet g
 
 Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98307299cc148b") }. Omdat het zonder "new ObjectId" een string is.
 
-Feedbacksessie 2 met Ivo
-* Wiki ziet er goed uit
-* Ziet dat het bijgehouden wordt.
-* Met screenshots werken om bewijslast te tonen.
-* Meer onderbouwen.
-* "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
-* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
-* Voor een hoger cijfer meer technische analyse
 
