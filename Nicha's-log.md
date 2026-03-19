@@ -168,3 +168,6 @@ socket.to(roomName).emit() stuurt naar een specifieke room.
 ## Berichten opslaan in database
 async en await samen gebruiken. Als de functie geen async heeft kan await niet gebruikt worden. Dit moet gebeuren onder het error handlen.
 
+
+
+Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98307299cc148b") }. Omdat het zonder "new ObjectId" een string is.
