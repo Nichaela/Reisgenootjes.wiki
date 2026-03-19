@@ -11,6 +11,39 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
+## GitHub opdracht
+**Gezamenlijk**
+
+Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
+
+**Review pull requests opdracht**
+
+Pull request: Samenwerking area waar een branch wordt reviewt voordat het gemerged kan worden met een andere branch. 
+Voor work in progress werk kan je een "draft pull request" maken.
+Bij compare selecteer je de branch die je zou willen mergen met de base branch. Je kan hier een titel en descriptie geven en een pull request aanmaken.
+Bij de pull request pagina kan je reviewen en goedkeuren of aanpassingen aanvragen.
+
+Resolve merge conflicts: Ontstaat wanneer er veranderingen zijn gemaakt in hetzelfde stukje van een file in verschillende branches. Resolved conflicten mergen niet automatisch, maar slaat de oplossing op als "reverse merge" commit.
+
+You typically have 3 options for managing a conflict:
+
+1. Accept the version from the base branch.
+2. Accept the version from the compare branch.
+3. Manually combined the changes from both branches.
+
+**Review ideas** (Chatgpt)
+* Identify potential issues, risks, and limitations.
+* Suggest changes and improvements.
+* Share awareness of upcoming changes that the pull request doesn't account for.
+* Ask questions to verify shared understanding.
+* Highlight what the author did well and what they should keep doing.
+* Prioritize the most important feedback.
+* Be concise and provide meaningful detail.
+* Treat the pull request author with kindness and empathy.
+
+<img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
+
+
 
 ## 2. Conceptualiseren & Verbeelden
 3 keuzes, gekozen voor reisgenootjes
@@ -43,37 +76,7 @@ Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb 
 2. Hoe branch je
 3. Branch setup tutorial maken voor team
 
-## GitHub opdracht
-**Gezamenlijk**
 
-Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
-
-**Review pull requests opdracht**
-
-Pull request: Samenwerking area waar een branch wordt reviewt voordat het gemerged kan worden met een andere branch. 
-Voor work in progress werk kan je een "draft pull request" maken.
-Bij compare selecteer je de branch die je zou willen mergen met de base branch. Je kan hier een titel en descriptie geven en een pull request aanmaken.
-Bij de pull request pagina kan je reviewen en goedkeuren of aanpassingen aanvragen.
-
-Resolve merge conflicts: Ontstaat wanneer er veranderingen zijn gemaakt in hetzelfde stukje van een file in verschillende branches. Resolved conflicten mergen niet automatisch, maar slaat de oplossing op als "reverse merge" commit.
-
-You typically have 3 options for managing a conflict:
-
-1. Accept the version from the base branch.
-2. Accept the version from the compare branch.
-3. Manually combined the changes from both branches.
-
-**Review ideas** (Chatgpt)
-* Identify potential issues, risks, and limitations.
-* Suggest changes and improvements.
-* Share awareness of upcoming changes that the pull request doesn't account for.
-* Ask questions to verify shared understanding.
-* Highlight what the author did well and what they should keep doing.
-* Prioritize the most important feedback.
-* Be concise and provide meaningful detail.
-* Treat the pull request author with kindness and empathy.
-
-<img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
 
 Huisstijl toegevoegd aan de CSS.
 Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
