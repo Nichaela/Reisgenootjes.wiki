@@ -28,7 +28,7 @@ In week vier begonnen we langzaam met code schrijven, sommigen al wat eerder dan
 
 ## Week 6
 
-### Feedbacksessie 2 met Ivo
+### Feedbacksessie 2 met Ivo 19/03/2026
 * Wiki ziet er goed uit
 * Ziet dat het bijgehouden wordt.
 * Met screenshots werken om bewijslast te tonen.
