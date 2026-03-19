@@ -15,9 +15,21 @@ Het maken van branches met een specifieke naam om aan een bepaald onderdeel te w
 **API**
 
 
-**Mulder**
+**Multer**
 2 belangrijke dingen die je moet toevoegen aan je form waarin je een img wilt uploaden zijn: enctype="multipart/form-data" en type="file"
 In de server sla een file op met upload.single('naam') & multer vult in req.file(filename). In de database sla je alleen de bestandsnaam op. 
+
+In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier
+
+upload.single() + req.file
+- const profileImg = req.file ? req.file.filename : null
+  Alle variabelen krijgen dan hetzelfde bestand
+
+upload.array() / upload.fields() + req.files
+- const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
+  Elk veld heeft zijn eigen bestand.
+
+
 
 **Templates**
 **Libraries**
