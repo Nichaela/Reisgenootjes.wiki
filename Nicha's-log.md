@@ -11,7 +11,7 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
-### GitHub opdracht
+### Week 3
 **Gezamenlijk**
 
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
