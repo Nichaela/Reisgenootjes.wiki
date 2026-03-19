@@ -178,6 +178,6 @@ Feedbacksessie 2 met Ivo
 * Met screenshots werken om bewijslast te tonen.
 * Meer onderbouwen.
 * "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
-* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover.
-
+* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
+* Voor een hoger cijfer meer technische analyse
 
