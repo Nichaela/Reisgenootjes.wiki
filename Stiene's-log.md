@@ -137,6 +137,12 @@ Het gaat erg goed met het project en met de samenwerking. We overleggen veel ook
 Verder gaan we nog de Package.json aanvullen met een beschrijving, titel en een license. Dat laatste ga ik verder onderzoeken voor ons team. Verder gaat Nicha bezig met de beveiliging en Annabel met Lintjs.
 -> choose a license
 
+**Week 6**
+Voor het werkend maken van de match pagina heb ik Sonja om hulp gevraagd omdat ik een beetje vastliep in de logica ervan dus heb ik het samen met haar even uitgetekend. Nu ga ik daar even wat mee proberen.
+
+Vragen voor ivo
+-Wat verwacht je van die onderzoeken??
+
 
 
 - Hulp vragen aan teamleden
