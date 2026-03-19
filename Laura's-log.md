@@ -1,10 +1,10 @@
 # Reisgenootjes 
 
-##1. Oriënteren en begrijpen
+## 1. Oriënteren en begrijpen
 ### Producteisen & Oplossingen
 Week 4: Samen met het team hebben we nog een keer gekeken naar het programma van eisen omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken. Iedereen heeft 1 van de must-haves feature gekozen om te gaan uitwerken en de rest hebben we 
 
-###Technische analyse 
+### Technische analyse 
 **Pull Requests:** Een samenwerkingsomgeving waar je aanpassingen in van branch kan beoordelen.  
 Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
 **Branches**
@@ -23,10 +23,10 @@ In de server sla een file op met upload.single('naam') & multer vult in req.file
 **Libraries**
 **License**
 
-##2. Conceptualiseren & verbeelden
+## 2. Conceptualiseren & verbeelden
 Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
 
-##3. Prototypen & uitwerken
+## 3. Prototypen & uitwerken
 Mijn taak voor ons project is het uitwerken van de discovery pagina. 
 **Reis aanmaken**
 Hier kan een user een reis toevoegen als die ingelogd is, deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was.
@@ -37,25 +37,25 @@ Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de po
 **Reis bewerken**
 Nadat de maker een reis heeft aangemaakt is deze zichtbaar op hun profiel. Als je de eigenaar van de post bent kan je op de bewerk knop klikken en dan kan je nog wat info aanpassen. 
 
-##4. Evalueren
+## 4. Evalueren
 ### Zelfreflectie
 ### Feedbacksessies & Vragen
 
 
-##5. Samen ontwerpen
+## 5. Samen ontwerpen
 Samen werken aan een opdracht is ingewikkeld en dat merk je heel erg als je je code wil mergen. Hier heb ik wel een aantal keer een frustratie van gekregen, maar als je hier samen even naar kijkt dan is alles best snel opgelost.
 Pull requests: Dit is een handige manier om gezamelijk aan een project te werken, de code in de main is de complete goedgekeurde code door iedereen. Hierdoor voorkom je fouten of slechte stukken code in de main.  
 
 Samen hebben we natuurlijk veel overlegd over de ontwerpkeuzes waardoor iedereens mening erin verwerkt is. Roos en Stiene hebben de visuele stijl van de main schermen uitgewerkt. Hierdoor is de huisstijl mooi en consistent overgebracht. Zelf heb ik hier en daar nog wat dingetjes aangepast als ik dacht dat het beter uitgewerkt kon worden of als ik later nog een toegevoegde functie had. Bijvoorbeeld de profiel van de maker ook tonen bij de reis post
 
 
-##6. Professioneel en georganiseerd ontwerpen
+## 6. Professioneel en georganiseerd ontwerpen
 We hebben samen de wiki ingevuld met regels waar we ons aan willen houden tijdens het uitwerken, denk hierbij aan de namen die we gebruiken voor branches, pagina's, classes, Id's enz. Dit was in de werkelijkheid toch iets lastiger om aan te houden dan we dachten. Hierdoor kwamen in de code wel nog foutjes omdat we de ene keer nederlandse titels gebruikt hadden en de andere keer weer engels. Dit is een les voor de volgende keer om hier onszelf strakker aan te houden zodat het toch overzichtelijker blijft en soepeler werkt.
 
 **Backlog planner**
 Ook hebben we een planner in github aangemaakt om een duidelijk to-do lijstje voor onszelf bij te houden met de functies die er gemaakt moeten worden en wat de status hiervan is. Dit vind ik zelf wel heel handig omdat ik dan mijn deel in kleine stukjes kan opdelen en hierin kan zetten, zo kan ik zien als ik elke keer een functie binnen mijn deel af heb. Dit geeft me een motiverender gevoel waardoor het project niet zo groot en ingewikkeld lijkt.
 
-##7. Vakkundig en onderzoekend ontwerpen
+## 7. Vakkundig en onderzoekend ontwerpen
 standaarden, performance, security, toegankelijkheid, coding standards, linters, , visuele hiërarchie en consistentie,, user interface principes
 
 
