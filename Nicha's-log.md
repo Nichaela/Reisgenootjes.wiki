@@ -82,11 +82,15 @@ Tijdens de feedbacksessie
 * Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
 * Voor een hoger cijfer meer technische analyse
 
-### Standup, 19 Maart 
-* Annabel
-* Laura
-* Roos
-* Stiene
+### Standup, 23 Maart 
+**Punten:**
+* Algemene styling naar style.css, denk aan main en side margins
+* Dubbele styling?
+* Alle javascript in 1 map
+* Word er nog ergens pixels gebruikt?
+* Werken alle componenten nog zoals voor de foute server merge?
+* 
+
 
 # 6. Professioneel & georganiseerd ontwerpen
 * Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
@@ -179,4 +183,19 @@ async en await samen gebruiken. Als de functie geen async heeft kan await niet g
 
 Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98307299cc148b") }. Omdat het zonder "new ObjectId" een string is.
 
+## Server side fout verhelpen
+
+- Duplicate log out
+- Some variables were declared twice (postUser), resultaat van een foute merge.
+- app.get('/post/:id' was broken, now repaired
+- new ObjectId overbodig in post/:id ( verbeterd: const postUser = await users.findOne({ _id: post.userId }) van : const postUser = await users.findOne({ _id: new ObjectId(post.userId) }))
+- middleware socket was kapoet
+
+Waar de groep voortaan op moet letten wanneer ze merge requests reviewen:
+- Niet een merge request aanmaken als er een fout in je code zit
+- Niet comitten zonder review
+- Dat er geen puntkomma's gebruikt worden
+- Goede formatting 
+- Geen dubbele posts en gets
+-  Juiste closing
 
