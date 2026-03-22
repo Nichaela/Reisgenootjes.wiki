@@ -12,29 +12,87 @@ Ik heb een nieuwe branch aangemaakt zodat ik daar mijn eigen aanpassingen in kan
 ***
 
 ## 1.Oriënteren en begrijpen
-**Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerpkeuzes.**
+**Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerp keuzes.**
 
-### eigen bijdragen
+### Eigen bijdragen
 
-### bewijslast
+### Eigen ontwikkeling
+
+### Bewijslast
+* Lijst van gebruikersbelangen
+* Technische analyse (libraries, ES6, API, MongoDB, etc)
 
 ## 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
-### eigen bijdragen
+### Eigen bijdragen
+**Concepten:**
 
-### bewijslast
+**Job stories:** Deze hebben ik, Annebel en Laura samen gemaakt. Uiteindelijk ook met goedkeuren van de andere 2 leden van het groepje. We hebben zo veel mogelijk job stories bedacht zodat we keuzes hebben voor het 
+
+**Programma van Eisen:**
+
+### Eigen ontwikkeling
+
+### Bewijslast
+* Concepten
+* Job stories
 
 ## 3. Prototypen & uitwerken
+**Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.**
 
+### Eigen bijdragen
+
+### Eigen ontwikkeling
+
+### Bewijslast
+* Schermschetsen
+* Stijlblad
+* Wireframes
+* Werkend prototype
+* Readme
 
 ## 4. Evalueren
+**Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
+
+### Eigen bijdragen
+
+### Eigen ontwikkeling
+
+### Bewijslast
+* Verslag van gestructureerde evaluatiemethode
 
 ## 5. Samen ontwerpen
+**Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen.**
+
+
+**Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
+
+### Eigen bijdragen
+
+### Eigen ontwikkeling
+
+### Bewijslast
+* Zelfreflectie in wiki
+* Quotes/verslag
+* Feedbacksessies
+* Hulp vragen aan teamleden
+* Presentatie feedbacksessies en eindpresentatie
 
 ## 6. Professioneel en georganiseerd ontwerpen
+**Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
+
+### Eigen bijdragen
+
+### Eigen ontwikkeling
+
+### Bewijslast
+* Projectplanning in GitHub
+* Verslaglegging in GitHub
 
 ## 7. Vakkundig en onderzoekend ontwerpen
+**Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
+
 ### Github 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b90c4152-81fa-4406-8b30-340dec646f6f" />
 
