@@ -14,9 +14,6 @@ GitHub is de plek waar je je code opslaat en samenwerkt met je team. Je werkt ni
 * Maak een repository aan of clone een bestaande met git clone 
 * Werk lokaal, sla op met git add, git commit -m 'beschrijving' en dan git push
 
-
-
-
 **een pull request**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen. Jijzelf of je team genoten kunnen er dan naar kijken en evt handmatig mergen als er merg conflicten ontstaan. Hier in moet je goed opletten en is het belangrijk dat je goed overlegd met je team. Wat we tijdens het project merkten is dat als je overal veilig 'keep both changes' doet je bestand heel snel rommelig wordt dus het is goed om te kijken wel stuk code nieuwer is, die van jouw(Accept Current Change) of die al bestond(Accept Incoming Change)
 * Maak een nieuwe branch aan in VScode
@@ -24,12 +21,8 @@ Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt.
 * Ga op GitHub naar jouw branch en klik op "New pull request"
 * Schrijf een korte beschrijving van wat je hebt gedaan
 
-
-
 **API en asynchrone functies**
 Een API, application programming interface is een soort koppeling tussen twee systemen zodat ze kunnen communiceren. jouw gemaakte site vraagt gegevens op bij een andere website of dienst. Met 'fetch' kan je een online web-API aanroepen. Het ophalen van de data is een beetje traag en je de Javascript gaat hier niet op wachten en hiervoor gebruik je een asynchrone functie. Dan kan je programma ondertussen gewoon door met andere dingen laden. Met Await geven we aan dat we op het resultaat wachten en dit werkt alleen binnen een asynchrone functie.
-
-
 
 **HTTP requests**
 Http word gebruikt voor het uitwisselen van bestanden tussen browsers(clients) en webservers. De browser doet voor elk bestand een request en de server antwoord weer met een response.
@@ -41,8 +34,6 @@ Patch - updaten van data
 Delete - verwijderen van data
 Hieronder heb ik dit toegepast in het project
 <img width="609" height="493" alt="Scherm­afbeelding 2026-03-18 om 15 13 16" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" />
-
-
 
 **NodeJS en Templates**
 
@@ -77,11 +68,12 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 <img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
 
 
-- Validatie (testen???)
-
-
-
-
+**Week 6:**
+We gaan onze 'app' valideren aan de hand van de volgende CMD methods:
+-
+-
+-
+De test personen die ik heb ondervraagd zijn collega's van werk.
 
 # 3. Prototypen & uitwerken
 Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
@@ -139,17 +131,12 @@ Verder gaan we nog de Package.json aanvullen met een beschrijving, titel en een 
 
 **Week 6**
 Voor het werkend maken van de match pagina heb ik Sonja om hulp gevraagd omdat ik een beetje vastliep in de logica ervan dus heb ik het samen met haar even uitgetekend. Nu ga ik daar even wat mee proberen.
-
-Vragen voor ivo
--Wat verwacht je van die onderzoeken??
-
+In het gesprek met Ivo kwam deze week naar voren dat we in onze wiki's de onderzoeken en keuzes nog iets beter kunnen onderbouwen.
+Verder gaan we volgende week wat meer proberen pull requests van andere teamgenoten uit te voeren en te checken zodat het beter zichtbaar is van wat we doen.
 
 
 - Hulp vragen aan teamleden
 - Presentatie feedbacksessies en eindpresentatie
-
-
-
 
 
 # 6. Professioneel en georganiseerd ontwerpen
@@ -174,6 +161,13 @@ De volgende stap in ons project was het verdelen van de schermen onder de teamle
 
 **toegankelijkheid**
 
+**License**
+In het groepje was ik verantwoordelijk voor de juiste license. Ik heb eerst onderzocht welke licenses er zijn en wat voor ons relevant is.
+Aangezien het een schoolproject is en dus niet heel groot, is een kleine license prima. Een uitgebreide license zoals de GPL (GNU General Public License) zou een beetje overbodig zijn. GPL is bedoeld voor grote projecten waarbij je wil afdwingen dat iedereen die jouw code gebruikt, zijn eigen code ook open source moet maken. Zoals dat bijvoorbeeld bij Linux het geval is. Die bescherming is voor een lokaal schoolproject niet nodig.
+
+Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekend dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
+
+Ik heb gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
 
 
 
