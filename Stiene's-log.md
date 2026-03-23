@@ -70,9 +70,8 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 
 **Week 6:**
 We gaan onze 'app' valideren aan de hand van de volgende CMD methods:
--
--
--
+-Thinking out loud
+-Usability test
 De test personen die ik heb ondervraagd zijn collega's van werk.
 
 # 3. Prototypen & uitwerken
