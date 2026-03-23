@@ -22,12 +22,12 @@
 
 ## Bij reviewen van merge requests:
 
-Niet een merge request aanmaken als er een fout in je code zit
-Niet comitten zonder review
-Dat er geen puntkomma's gebruikt worden
-Goede formatting
-Geen dubbele posts en gets
-Juiste closing
+* Niet een merge request aanmaken als er een fout in je code zit
+* Niet comitten zonder review
+* Dat er geen puntkomma's gebruikt worden
+* Goede formatting
+* Geen dubbele posts en gets
+* Juiste closing
 
 server.js indeling
 1. IMPORTS (Packages)
