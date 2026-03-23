@@ -220,7 +220,7 @@ Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die
 - Juiste closing
 
 Fout:
-Nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen page. Dit kwam omdat de logica zo was geschreven dat de route posts ophaald en als dat niet gebeurd dan bestaat het niet.
+We wilden graag een schone lij en verwijderde een aantal users en posts, maar nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen page. Dit kwam omdat de logica zo was geschreven dat de route posts ophaald en als dat niet gebeurd dan bestaat het niet.
 123m,atchen gaat nu op posts en niet via de user. dus dat heb ik gefixt met behulp van chat en meedenk support van Roos.
 
 Fout 2:
