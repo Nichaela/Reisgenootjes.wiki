@@ -207,5 +207,13 @@ Ik was vergeten te vertellen aan mn team dat ik de server heb gemaakt. Door die 
 - Geen dubbele posts en gets
 -  Juiste closing
 
+Foutje:
+123m,atchen gaat nu op posts en niet via de user. dus dat heb ik gefixt met behulp van chat.
+Probleem:
 
+Logica van chatroom en bestaande matches:
+1. Het moment dat iemand een match heeft geliked wordt die opgeslagen in de database onder die user.
+1. Zodra user B ook user A heeft geliked, dan ontstaat er een match.
+1. Dan haalt de chatroom alle matches op. Deze komen dan bovenaan te staan.
+1. Wanneer er al een bericht is gestuurd dan worden deze chats bij recente gesprekken gezet.
 
