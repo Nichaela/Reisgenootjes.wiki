@@ -11,6 +11,14 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
+## Listjs
+Heel fijne oefeningen aangezien m'n js erg verroest is.
+Snapte echter niet zo goed wat er van me verwacht werd.
+Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
+
+## Multer
+Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
+
 ### Week 3
 **Gezamenlijk**
 
@@ -198,7 +206,7 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
 2. Styling van chatroom
 
-Ik was vergeten te vertellen aan mn team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
+Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
 
 - Niet een merge request aanmaken als er een fout in je code zit
 - Niet comitten zonder review
@@ -207,13 +215,27 @@ Ik was vergeten te vertellen aan mn team dat ik de server heb gemaakt. Door die 
 - Geen dubbele posts en gets
 -  Juiste closing
 
-Foutje:
-123m,atchen gaat nu op posts en niet via de user. dus dat heb ik gefixt met behulp van chat.
-Probleem:
+Fout:
+Nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen page. Dit kwam omdat de logica zo was geschreven dat de route posts ophaald en als dat niet gebeurd dan bestaat het niet.
+123m,atchen gaat nu op posts en niet via de user. dus dat heb ik gefixt met behulp van chat en meedenk support van Roos.
 
-Logica van chatroom en bestaande matches:
+Fout 2:
+In matchen.ejs werd er gezocht naar een string, niet naar een array. Voor het verhelpen van de vorige fout was dit al fout maar het veroorzaakt nu pas een crash. Dit is opgelost door 
+
+
+**Logica van chatroom en bestaande matches:**
 1. Het moment dat user A  user B een like heeft gegeven, wordt die opgeslagen in de database onder die user.
-1. Zodra user B ook user A heeft geliked, dan ontstaat er een match.
-1. De chatroom pagina haalt alle matches op. Deze komen dan bovenaan de pagina te staan.
-1. Wanneer er al een bericht is gestuurd dan worden deze chats bij recente gesprekken gezet.
+2. Zodra user B ook user A heeft geliked, dan ontstaat er een match.
+3. De chatroom pagina haalt alle matches op. Deze komen dan bovenaan de pagina te staan.
+4. Wanneer er al een bericht is gestuurd dan worden deze chats bij recente gesprekken gezet.
+
+Om nu verder te gaan moet ik weten hoe matchen en liken werkt.
+
+
+**Notes:**
+- "new ObjectId(req.session.user._id)" wordt 6 keer gebruikt, kan dit in een globale variabele?
+-  if (!req.session.user) return res.redirect('/login') in 1 functie
+
+
+
 
