@@ -212,8 +212,8 @@ Foutje:
 Probleem:
 
 Logica van chatroom en bestaande matches:
-1. Het moment dat iemand een match heeft geliked wordt die opgeslagen in de database onder die user.
+1. Het moment dat user A  user B een like heeft gegeven, wordt die opgeslagen in de database onder die user.
 1. Zodra user B ook user A heeft geliked, dan ontstaat er een match.
-1. Dan haalt de chatroom alle matches op. Deze komen dan bovenaan te staan.
+1. De chatroom pagina haalt alle matches op. Deze komen dan bovenaan de pagina te staan.
 1. Wanneer er al een bericht is gestuurd dan worden deze chats bij recente gesprekken gezet.
 
