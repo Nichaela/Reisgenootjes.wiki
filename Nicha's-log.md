@@ -11,12 +11,12 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
-## Listjs
+### Listjs
 Heel fijne oefeningen aangezien m'n js erg verroest is.
 Snapte echter niet zo goed wat er van me verwacht werd.
 Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
 
-## Multer
+### Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
 ### Week 3
