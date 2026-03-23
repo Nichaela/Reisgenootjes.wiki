@@ -19,8 +19,7 @@ Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe b
 ### Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
-### Week 3
-**Gezamenlijk**
+### Setup
 
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
 
