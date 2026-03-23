@@ -13,6 +13,10 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 
 ### Socket.io
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
+Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
+
+Socket pusht messages naar alle connected clients.
+
 
 
 
