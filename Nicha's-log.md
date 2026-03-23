@@ -191,11 +191,20 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 - new ObjectId overbodig in post/:id ( verbeterd: const postUser = await users.findOne({ _id: post.userId }) van : const postUser = await users.findOne({ _id: new ObjectId(post.userId) }))
 - middleware socket was kapoet
 
-Waar de groep voortaan op moet letten wanneer ze merge requests reviewen:
+
+# Week 6
+
+## Plan 
+1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
+2. Styling van chatroom
+
+Ik was vergeten te vertellen aan mn team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
+
 - Niet een merge request aanmaken als er een fout in je code zit
 - Niet comitten zonder review
 - Dat er geen puntkomma's gebruikt worden
 - Goede formatting 
 - Geen dubbele posts en gets
 -  Juiste closing
+
 
