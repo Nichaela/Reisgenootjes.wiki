@@ -20,6 +20,15 @@
 * Hoe gitmessages opstellen? komt later
 * Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
 
+## Bij reviewen van merge requests:
+
+Niet een merge request aanmaken als er een fout in je code zit
+Niet comitten zonder review
+Dat er geen puntkomma's gebruikt worden
+Goede formatting
+Geen dubbele posts en gets
+Juiste closing
+
 server.js indeling
 1. IMPORTS (Packages)
 2. CONFIGURATIE & DATABASE
