@@ -22,7 +22,7 @@
 
 ## Bij reviewen van merge requests:
 
-* Niet een merge request aanmaken als er een fout in je code zit
+* Niet een merge request aanmaken (branch naar main) als er een fout in je code zit, liever main naar branch!!
 * Niet comitten zonder review
 * Dat er geen puntkomma's gebruikt worden
 * Goede formatting
