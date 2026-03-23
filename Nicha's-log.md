@@ -217,7 +217,7 @@ Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die
 - Dat er geen puntkomma's gebruikt worden
 - Goede formatting 
 - Geen dubbele posts en gets
--  Juiste closing
+- Juiste closing
 
 Fout:
 Nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen page. Dit kwam omdat de logica zo was geschreven dat de route posts ophaald en als dat niet gebeurd dan bestaat het niet.
@@ -225,6 +225,8 @@ Nadat alle posts verwijderd waren uit de database, werden profielen niet meer ge
 
 Fout 2:
 In matchen.ejs werd er gezocht naar een string, niet naar een array. Voor het verhelpen van de vorige fout was dit al fout maar het veroorzaakt nu pas een crash. Dit is opgelost door 
+
+Merge request met Roos nagekeken.
 
 
 **Logica van chatroom en bestaande matches:**
