@@ -11,6 +11,11 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
+### Socket.io
+Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
+
+
+
 ### Listjs
 Heel fijne oefeningen aangezien m'n js erg verroest is.
 Snapte echter niet zo goed wat er van me verwacht werd.
@@ -96,7 +101,7 @@ Tijdens de feedbacksessie
 * Alle javascript in 1 map
 * Word er nog ergens pixels gebruikt?
 * Werken alle componenten nog zoals voor de foute server merge?
-* 
+
 
 
 # 6. Professioneel & georganiseerd ontwerpen
@@ -177,12 +182,12 @@ io.to(room).emit(...) = naar een specifieke room
 2. Users dynamisch maken 
 3. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
 
-## Berichten sturen niet
+## Fout 1: Berichten sturen niet
 Volgens chat als ik een bericht stuur naar een andere user wordt het prive bericht alleen naar de ontvanger verstuurt. Door een bool te maken kan ik nakijken of een bericht van die persoon zelf is zodat ik die nog zie.
 socket.broadcast.emit() stuurt naar iedereen verbonden met socket.
 socket.to(roomName).emit() stuurt naar een specifieke room.
 
-## Broadcast naar iedereen
+## Fout 2: Broadcast naar iedereen
 ## Berichten opslaan in database
 async en await samen gebruiken. Als de functie geen async heeft kan await niet gebruikt worden. Dit moet gebeuren onder het error handlen.
 
@@ -199,7 +204,7 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 - middleware socket was kapoet
 
 
-# Week 6
+# Week 7
 
 ## Plan 
 1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
