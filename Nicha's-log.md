@@ -15,7 +15,7 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
 Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
 
-Socket pusht messages naar alle connected clients. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze moet je aanroepen bovenaan in de server side.
+Socket pusht messages naar alle connected clients. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze connectie begin je zo:
 <img width="393" height="88" alt="image" src="https://github.com/user-attachments/assets/61ce7d1e-ffb5-40b0-8145-0251ffb7968e" />
 
 Filmpje gekeken: https://www.youtube.com/watch?v=5u7X4F2H3NU
