@@ -64,5 +64,5 @@ Roos en Nicha door de code gaan om te evalueren wat er nog gedaan moet worden, k
 - **Register**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen, herhaal wachtwoord error voor niet hetzelfde wachtwoord, wachtwoord voorwaarden inzetten, bij tweede stap gaat die terug naar welkom i.p.v. vorige stap
 
 Gaan nu naar de code kijken :)
-- Alle css samenvoegen en kijken wat wie gebruikt wat in de main style kan
-- 
+- css samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle css in 1 bestand te hebben)
+- Hebben alle js bestanden in 1 mapje gezet ipv de 3 mapjes die bestonden
