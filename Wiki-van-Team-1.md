@@ -39,3 +39,10 @@ Voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kw
 * Op het einde duiken in o.a. coding standards toegankelijkheid etc. op basis van competentie 7.
 * Bv. professioneel ontwerpen competentie moet je in de wiki laten zien dat je samen bent gekomen, bv de issues in projects
 * Voortaan elkaars pull requests reviewen!
+
+## Week 7
+Standup 24 maart:
+| Annabel | Laura | Roos | Stiene | Nicha |To-do|
+|---------|-------|------|--------|-------|-----|
+|Filter van match pagina|De reis joinen optimaliseren --> meer naar de eisen kijken en afbeeldingen|Wachtwoorden moeten nog overeen komen|De afbeeldingen van de mensen erin zetten|Matches zie in je chatroom|Log-out knop toevoegen op profiel|
+| | |Style nog bijwerken|Knoppen uit elkaar halen|Styling van de chat| |
