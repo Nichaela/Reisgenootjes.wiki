@@ -13,10 +13,14 @@ Het maken van branches met een specifieke naam om aan een bepaald onderdeel te w
 **NodeJS**
 **MongoDB en .env**
 We hebben een MongoDB en een .env gemaakt. 
+MongoDB is een database waar je makkelijk gegevens kan opslaan. Dit word op deze manier ingevuld: { field: 'value' }
+We hebben dit gebruikt voor onze users en posts van de users.
 <img width="629" height="286" alt="image" src="https://github.com/user-attachments/assets/daa90ee8-b3b2-4bf9-9a7a-1146173289d6" />
 
-
- In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
+Als een gebruiker een post maakt word deze automatisch gekoppeld. Dit heb ik gedaan via de _id: user._id, . Deze word opgeslagen per user en toegevoegd aan de post met: userId: new ObjectId(req.session.user._id). Hierdoor kunnen we later weer de posts op de juiste profielen tonen en kunnen andere users zich aanmelden bij een post als die niet door hun gemaakt is!
+<img width="515" height="337" alt="image" src="https://github.com/user-attachments/assets/99f03f14-1065-46e8-867e-73527860d547" />
+ 
+In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
 
 **API**
 
