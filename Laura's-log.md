@@ -26,22 +26,31 @@ In het .env bestand staan alle gegevens in die nodig zijn om de database te late
 
 **API**
 Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
+async function --> maakt de functie asynchroon
+await fetch(...) --> wacht tot de API reageert
+await response.json() --> wacht tot de data is omgezet
 <img width="784" height="451" alt="image" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />
 
 
 **Multer**
 2 belangrijke dingen die je moet toevoegen aan je form waarin je een img wilt uploaden zijn: enctype="multipart/form-data" en type="file"
 In de server sla een file op met upload.single('naam') & multer vult in req.file(filename). In de database sla je alleen de bestandsnaam op. 
+Ik heb multer gekoppeld op deze manier. Ik probeerde het eerst met de code van de slides op dlo maar dit werkte niet, de bestanden werden opgeslagen als tekst en niet als een file. Dit heb ik opgelost met een simpele vraag aan ai hoe ik het wel goed kon koppelen. 
+<img width="369" height="194" alt="image" src="https://github.com/user-attachments/assets/c1cd3feb-968b-4f93-892d-79b477e16cd7" />
 
-In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier
 
+In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
 upload.single() + req.file
 - const profileImg = req.file ? req.file.filename : null
-  Alle variabelen krijgen dan hetzelfde bestand
+  Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.
+<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />
+
 
 upload.array() / upload.fields() + req.files
 - const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
-  Elk veld heeft zijn eigen bestand.
+  Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.
+<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />
+
 
 
 
