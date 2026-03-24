@@ -1,4 +1,4 @@
-# Reisgenootjes 
+![alt](url)# Reisgenootjes 
 
 ## 1. Oriënteren en begrijpen
 ### Producteisen & Oplossingen
@@ -69,18 +69,36 @@ Samen met ons hele team hebben we flink zitten brainstormen over wat voor concep
 ## 3. Prototypen & uitwerken
 Mijn taak voor ons project is het uitwerken van de discovery pagina. 
 **Reis aanmaken**
-Hier kan een user een reis toevoegen als die ingelogd is, deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was.
+Hier kan een user een reis toevoegen als die ingelogd is, deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word. y
 
 **Join reis**
-Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan.
+Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan. 
 
-**Reis bewerken**
-Nadat de maker een reis heeft aangemaakt is deze zichtbaar op hun profiel. Als je de eigenaar van de post bent kan je op de bewerk knop klikken en dan kan je nog wat info aanpassen. 
+
 
 ## 4. Evalueren
 ### Zelfreflectie
+Ik vind mijn deel uitwerken erg leuk omdat het een wat complexer deel is met veel verschillende stukjes. Ik heb dit ook onderverdeeld en ga per keer weer werken aan een nieuw stukje, dit werkt voor mij zodat de code overzichtelijk blijft en ik geen dingen opnieuw en door elkaar ga doen. Ik vind werken in een team af en toe nog wel lastig omdat ik hou van alles zelf doen. Ik vind het met code af en toe ook lastig te begrijpen wat de ander nou heeft gemaakt en hoe het werkt. Werken in een team kost dus wel extra moeite voor mij om het geheel van de code te snappen en hoe ver we in de functies van het project zijn. Maar gelukkig gaat dat met dit team wel goed, dit leg ik verder uit bij samen ontwerpen.
+
 ### Feedbacksessies & Vragen
 
+** Week 6 ** 
+Ik liep een beetje vast met het uitzoeken van Multer, Sonja heeft in de les nog een keer de theorie opnieuw uitgelegd en dat was wel fijn om weer even opnieuw te snappen hoe het werkt. Ik had eerst geprobeerd met de code van dlo maar hier kwamen problemen, dit heb ik opgelost met ai. Later in de les heb ik Sonja gevraagd of deze code wel kloppend was en ik kreeg een goedkeuring!
+
+In de wekelijkse feedback gesprekken met Ivo kwam deze week naar voren dat we in onze wiki's de onderzoeken en keuzes nog iets beter kunnen onderbouwen. Ook kwamen we erachter dat er ondertussen wel aan aantal aandachtspuntjes zijn over onze afspraken dus hebben we een aantal nieuwe gemaakt.
+
+****Nieuwe afspraken****
+Op het begin was het een beetje zelf nog kijken hoe alles werkt en maakte het nog niet heel erg uit als niet alles perfect volgens de afspraken verloopt. Maar richting het einde van het project kwamen hier wel problemen en irritaties bij kijken. Daarom hebben we een in een groepsoverleg nog een paar extra afspraken gemaakt waar we ons echt aan gaan houden. 
+1. Als je code nog niet klopt en/of je wilt iets testen maak dan een merge request aan om Main op te halen naar jouw branch, niet andersom. Anders komen er fouten. 
+2. Vraag iemand voor een review voordat je merged.
+Let op deze dingen als je reviewt:
+•⁠  ⁠Geen puntkomma's
+•⁠  ⁠Goede formatting
+•⁠  ⁠Geen dubbele posts en gets
+•⁠  ⁠Juiste closing
+•⁠  ⁠Andere afspraken
+
+Dit zijn nu wel goede afspraken omdat het project echt complex word met zo veel code van verschillende personen! 
 
 ## 5. Samen ontwerpen
 Samen werken aan een opdracht is ingewikkeld en dat merk je heel erg als je je code wil mergen. Hier heb ik wel een aantal keer een frustratie van gekregen, maar als je hier samen even naar kijkt dan is alles best snel opgelost.
