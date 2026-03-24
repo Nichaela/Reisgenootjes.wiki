@@ -11,6 +11,7 @@ Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
 Het maken van branches met een specifieke naam om aan een bepaald onderdeel te werken is erg belangrijk, zo raak je niet de weg kwijt als je bijvoorbeeld na het weekend weer terug komt naar je code. Ook is dit heel fijn voor je teamleden zodat ze goed kunnen zien wat er toegevoegd is aan de main. Op het begin heb ik wel nog even gestruggeld met de branches. Bijvoorbeeld na het mergen dat ik vergeet om weer een nieuwe te maken waardoor ik aanpassingen in de main aan het maken ben, dit is een aantal keer gebeurd maar gelukkig was er toen niks aan de hand omdat ik het al snel zag. Ook is het even wennen dat iedereen in een andere branche versie werkt, als een teamgenootje hulp nodig heeft met een ondedeel en in een oudere branche werkt dan jij dan heb je soms niet door dat je teamgenootje stukjes code mist waardoor het bijvoorbeeld niet werkt bij hun. 
 
 **NodeJS**
+
 UITLEGGEN ? ?
 
 **MongoDB en .env**
@@ -54,12 +55,16 @@ upload.array() / upload.fields() + req.files
 
 
 
+UITLEGGEN ? ?
+
 **Templates**
 **Libraries**
 **License**
 
 ## 2. Conceptualiseren & verbeelden
-Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
+Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. We hebben nagedacht over wat het doel is van de user en welke functies hiervoor nodig zijn om bij het doel te komen. Deze hebben we nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
+<img width="405" height="505" alt="image" src="https://github.com/user-attachments/assets/62f3021c-ca27-4ed8-8ce9-980a9ccdd1b2" />
+
 
 ## 3. Prototypen & uitwerken
 Mijn taak voor ons project is het uitwerken van de discovery pagina. 
