@@ -44,23 +44,17 @@ Hieronder heb ik dit toegepast in het project
 **Multer**
 
 
-
-
-
-
-
-
-
+Verder zijn dit wat aantekeningen die ik tijdens de les gemaakt heb weet niet of het duidelijk is maar het heeft me wel geholpen om de abstracte logica van dit vak eigen te maken en uiteindelijk mee te werken voor het project:
 
 # 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
 **Week 4:**
-Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken
+Ik heb samen met mijn team nog een keertje het programma van eisen kritisch doorgelopen. Wat kan nog concreter omschreven worden, wat heeft toch minder prioriteit. Dit leek me slim zodat we en allemaal beter begrepen wat de doelen waren en omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken.
 
 **Week 5 (onderbouwing schermen)**
 De user interface principes in het kunnen je terug zien in de consistentie natuurlijk dus overal de zelfde titels, kleuren en knoppen. 
-De labels die Roos heeft in de onboarding heb ik weer in mijn matchingpagina.
+De labels die Roos bijvoorbeeld heeft in de onboarding heb ik weer in mijn matchingpagina.
 
 We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoals titels of knoppen meer op te laten vallen door grootte, kleur en/of positie. En we zorgen voor genoeg witruimte tussen de verschillende elementen en components.
 <img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
@@ -72,13 +66,15 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 We gaan onze 'app' valideren aan de hand van de volgende CMD methods:
 -Thinking out loud
 -Usability test
-De test personen die ik heb ondervraagd zijn collega's van werk.
+De test personen die ik heb ondervraagd zijn mijn zusje, een collega en een vriend
+
 
 # 3. Prototypen & uitwerken
 Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.
 
-Week 3:
+**Week 3:**
 Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met kleur, fonts en al sommige components zodat we snel aan de slag konden met de frond-end en zo kunnen we met z'n vijven goed één lijn aanhouden. Het stijlbord heeft Annabel donderdag gepresenteerd.
+We hebben gekozen voor een simpele maar toch bijpassende stijl die zowel serieus aanvoelt als tijdloos. We hebben gekeken naar andere reis apps en websites en hebben daar onze eigen draai aangegeven zodat we er wel uitspringen en het uniek is.
 <img width="612" height="774" alt="Moodboard" src="https://github.com/user-attachments/assets/2618a26d-5a3e-414e-81d7-29df3634e548" />
 
 
@@ -86,16 +82,15 @@ Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma.
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
 **Week 4:**
-We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo hebben. Dat kan natuurlijk niet dus heb ik in de trein een toepasselijk logo gemaakt. Hier wilden ik niet te veel tijd mee kwijt zijn maar heb toch wel wat versies gemaakt en geëxperimenteerd waar we de leukste hebben gekozen. 
+We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo hebben. Dat kan natuurlijk niet dus heb ik in de trein een toepasselijk logo gemaakt. Hier wilden ik niet te veel tijd mee kwijt zijn maar heb toch wel wat versies gemaakt en geëxperimenteerd waar we de leukste hebben gekozen. Deze vonden we bij Reisgenootjes passen omdat de 2 personen in het font passen bij het zoeken naar mensen en samen zijn en het vliegtuigje slaat weer goed aan bij reizen. Die dashed lijn van het vliegtuigje komt ook terug in de illustraties waardoor het één geheel is.
 <img width="755" height="198" alt="LogoOntwerp" src="https://github.com/user-attachments/assets/8142a73c-f250-4db6-a461-76934c9f1ded" />
 
 
-
 **Week 5:**
-Nadat het design in Figma zo goed als af was hebben we de schermen onder het team verdeelt. Ik gin aan de slag met de errorstate en loading state en omdat dat wel weinig was heb ik ook het match scherm erbij genomen. Ik had bedacht dat het slim was om eerst het scherm te bouwen in simpele HTML/CSS met evt al wat JS en hem daarna om te bouwen naar template model. Dit was ook de enige optie omdat heel veel info nog niet op te halen was vanuit te database. 
+Nadat het design in Figma zo goed als af was hebben we de schermen onder het team verdeelt. Ik ging aan de slag met de errorstate state en loading state. De loading state was uiteindelijk niet nodig omdat we die helemaal niet gebruiken. Of dat is niet de bedoeling. omdat dat wel weinig was heb ik ook het match scherm erbij genomen. Ik had bedacht dat het slim was om eerst het scherm te bouwen in simpele HTML/CSS met evt al wat JS en hem daarna om te bouwen naar template model. Dit was ook de enige optie omdat heel veel info nog niet op te halen was vanuit te database. 
 
 **Week 6:**
-Deze week heb ik me vooral bezig gehouden met het verbouwen van mijn simpele html pagina's naar echte EJS templates. Het was echt leuk om te zien dat dingen gingen werken zoals wij het hadden bedacht. Soms was het even lastig met hoe ik nou precies iets moest laten werken in de server. Het was ook een beetje een rommeltje omdat we bij merge conflicten soms beide stukken hielden om errors te voorkomen. Deze heeft Roos gelukkig opgeruimd en we weten nu dat we daar op moeten letten.
+Deze week heb ik me vooral bezig gehouden met het verbouwen van mijn simpele html pagina's naar echte EJS templates. Het was echt leuk om te zien dat dingen gingen werken zoals wij het hadden bedacht. Soms was het even lastig met hoe ik nou precies iets moest laten werken in de server. Ik heb daarbij hulp gehad van Ivo, Claude(ai) en mijn teamgenoten. Het was ook een beetje een rommeltje omdat we bij merge conflicten soms beide stukken hielden om errors te voorkomen. Deze heeft Roos gelukkig opgeruimd en we weten nu dat we daar op moeten letten.
 <img width="765" height="241" alt="Scherm­afbeelding 2026-03-18 om 14 22 12" src="https://github.com/user-attachments/assets/1fea20a5-a82d-46f3-b87d-fc75e940c948" />
 De matchroute moet gegevens van andere personen uit de database halen om te laten zien aan de gebruiker. Ook het stukje code dat de geboortedatum omrekent naar een leeftijd staat erin. Eerst werkten dit niet omdat het alleen in een js bestandje stond. EJS wordt server-side uitgevoerd, op het moment dat de pagina wordt opgebouwd. Een los JavaScript bestand wordt pas client-side uitgevoerd, in de browser, nadat de pagina al geladen is. De leeftijdsberekening moest daarom verplaatst worden naar de server-side route in server.js. Toen we daar achter kwamen hebben we het dus zo opgelost.
 
@@ -108,7 +103,7 @@ De matchroute moet gegevens van andere personen uit de database halen om te late
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
 
 -Verslag van gestructureerde **evaluatiemethode?**
- - Feedback donderdag 5 maart?
+
 
 
 
@@ -117,8 +112,6 @@ De matchroute moet gegevens van andere personen uit de database halen om te late
 # 5. Samen ontwerpen
 **Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen**. 
 **Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
-
-## Feedback Ivo
 
 **Week 4**
 Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord laten zien en vertelt waar iedereen mee bezig was. Ik was toen nog bezig met de details voor de errorstate. Ivo zei dat niet zo belangrijk nog was dus ben ik gelijk begonnen aan de matching pagina die ik ook moest maken. Verder was de taakverdeling duidelijk en wist iedereen in het team waar we aan toe waren.
@@ -133,20 +126,27 @@ Voor het werkend maken van de match pagina heb ik Sonja om hulp gevraagd omdat i
 In het gesprek met Ivo kwam deze week naar voren dat we in onze wiki's de onderzoeken en keuzes nog iets beter kunnen onderbouwen.
 Verder gaan we volgende week wat meer proberen pull requests van andere teamgenoten uit te voeren en te checken zodat het beter zichtbaar is van wat we doen.
 
+Roos, Nicha en ik hebben op donderdag even de server doorgelopen om deze op te schonen. Annabel had van Sonja gehoord dat als je dingen uit comment in de server ze toch nog wel worden gelezen dus dat heb ik er van mijn kant ook even uitgehaald en opgeschoond.
 
-- Hulp vragen aan teamleden
-- Presentatie feedbacksessies en eindpresentatie
+
+**Week 7**
+We hebben als feedback gekregen dat we de pull requests meer met elkaar via Github moeten doen. Dus nu assign ik bij grote veranderingen een teamlid en kijken we er even goed samen naar maar is dat ook zichtbaar in Github en kunnen we het makkelijk terug vinden als er iets mis gaat. Dit blijkt ook handig omdat de server.js steeds langer en gecompliceerder aan het worden is.
+
+Ik ben niet de beste in mooie nette css schrijven. (Ik ben daar ongeduldig mee en ik wil gewoon dat het er mooi uit ziet) Dat weet ik van mezelf dus heb ik Nicha en Roos gevraagd of ze die even konden nalopen, omdat ik weet dat zij hier wel netjes en contentieus in zijn:)
+
 
 
 # 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
 
-Week 4:
+**Week 4:**
 De volgende stap in ons project was het verdelen van de schermen onder de teamleden. Hiervoor hebben we een Kanban bord aangemaakt in github waar we samen alle belangrijkste schermen op hebben aangemaakt als issue. Iedereen koos welke ze wilden coderen. Het is fijn dat we dit in Github kunnen doen want dat houdt het overzichtelijk en iedereen weet ook waar ze aan toe is en waar andere mee bezig zijn.
 
 <img height="878" alt="kanban bord" src="https://github.com/user-attachments/assets/9bd52aa0-8128-4b72-ba52-77194ca4aa89" />
 
-
+**Week 7**
+We hebben even samen gekeken naar waar iedereen mee bezig was, wat die heeft gedaan en wat we nog moeten doen. De deadline komt namelijk steeds dichterbij en het is goed om op tijd even een kleine inventarisatie te maken.
+Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de stijl en logo gemaakt, en de backend gekoppeld aan beide pagina's. Nu rest enkel nog even wat positioning van buttons en de foto's ophalen vanuit de database zodat die ook zichtbaar worden op de pagina. 
 
 
 # 7. Vakkundig en onderzoekend ontwerpen
@@ -155,8 +155,6 @@ De volgende stap in ons project was het verdelen van de schermen onder de teamle
 **standaarden en linters**
 
 **performance**
-
-**Security**
 
 **toegankelijkheid**
 
@@ -226,3 +224,4 @@ Dan moet je het bestand aanpassen en opnieuw committen.
 # Bronnen
 
 https://stackoverflow.com/questions/65744362/how-to-align-icon-to-left-and-text-to-the-right-of-it
+***
