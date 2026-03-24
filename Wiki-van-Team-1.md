@@ -66,3 +66,9 @@ Roos en Nicha door de code gaan om te evalueren wat er nog gedaan moet worden, k
 Gaan nu naar de code kijken :)
 - css samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle css in 1 bestand te hebben)
 - Hebben alle js bestanden in 1 mapje gezet ipv de 3 mapjes die bestonden
+- Pijltje terug naar de vorige stap in register
+- Nav-bar moet active states hebben
+- Header gemaakt zodat overal de h1 en eventuele knoppen het zelfde eruit zien
+- Standaard gap als rout gebruiken in de css overal!!
+- Voortaan in afspraken zetten of we alles in een css bestand zetten of per pagina -> word nu per pagina
+- Zijn erachter gekomen dat reisoproep css in de style.css moet omdat het op meerdere pagina's word gebruikt
