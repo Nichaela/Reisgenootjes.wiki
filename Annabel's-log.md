@@ -317,3 +317,11 @@ Wat ik hier doe is: de genderPreference wordt opgehaald, ik zelf en users die al
 
 Met deze code kan er nu gefilterd worden, via de back end. Het doel was eerst het filtermenu dat uitklapt te laten werken met behulp van de back end, maar dit was voor mij te ingewikkeld, ik heb het daarom dus versimpeld. Ik kan wel zeggen dat ik het heb geprobeerd en dat ik wel beter de back end kant begrijp. 
 
+Nu dat ik eindelijk klaar ben met deze filters, kan ik nu bezig gaan met de afronding. Dingen die ik nog moet doen zijn:
+* Zorgen dat mijn code voldoet aan de standaarden van het team (haakjes verwijderen, code in Engels);
+* Mijn code voorzichtig mergen met de main;
+* Mijn wiki dagelijks bijhouden;
+* Eslint toepassen op de main;
+* De design rationale opstarten;
+* De Readme bijwerken.
+
