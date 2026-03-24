@@ -81,13 +81,19 @@ Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de po
 Ik vind mijn deel uitwerken erg leuk omdat het een wat complexer deel is met veel verschillende stukjes. Ik heb dit ook onderverdeeld en ga per keer weer werken aan een nieuw stukje, dit werkt voor mij zodat de code overzichtelijk blijft en ik geen dingen opnieuw en door elkaar ga doen. Ik vind werken in een team af en toe nog wel lastig omdat ik hou van alles zelf doen. Ik vind het met code af en toe ook lastig te begrijpen wat de ander nou heeft gemaakt en hoe het werkt. Werken in een team kost dus wel extra moeite voor mij om het geheel van de code te snappen en hoe ver we in de functies van het project zijn. Maar gelukkig gaat dat met dit team wel goed, dit leg ik verder uit bij samen ontwerpen.
 
 ### Feedbacksessies & Vragen
+**Week 4** 
+Van Ivo kregen te horen dat we al lekker bezig waren. We hebben ons kanban bord laten zien en vertelt waar iedereen mee bezig was. 
+
+**Week 5** 
+Onze samenwerking verloopt goed, iedereen is lekker bezig met zijn eigen onderdeel en als er vragen zijn helpen we elkaar hierbij. 
+We kregen als tip van Ivo Dat we onze commit-message wat kunnen verduidelijken en een beschrijving toevoegen in Github, hierdoor blijft het overzichtelijk wat er bij elke push gedaan is. 
 
 ** Week 6 ** 
 Ik liep een beetje vast met het uitzoeken van Multer, Sonja heeft in de les nog een keer de theorie opnieuw uitgelegd en dat was wel fijn om weer even opnieuw te snappen hoe het werkt. Ik had eerst geprobeerd met de code van dlo maar hier kwamen problemen, dit heb ik opgelost met ai. Later in de les heb ik Sonja gevraagd of deze code wel kloppend was en ik kreeg een goedkeuring!
 
 In de wekelijkse feedback gesprekken met Ivo kwam deze week naar voren dat we in onze wiki's de onderzoeken en keuzes nog iets beter kunnen onderbouwen. Ook kwamen we erachter dat er ondertussen wel aan aantal aandachtspuntjes zijn over onze afspraken dus hebben we een aantal nieuwe gemaakt.
 
-****Nieuwe afspraken****
+_Nieuwe afspraken_
 Op het begin was het een beetje zelf nog kijken hoe alles werkt en maakte het nog niet heel erg uit als niet alles perfect volgens de afspraken verloopt. Maar richting het einde van het project kwamen hier wel problemen en irritaties bij kijken. Daarom hebben we een in een groepsoverleg nog een paar extra afspraken gemaakt waar we ons echt aan gaan houden. 
 1. Als je code nog niet klopt en/of je wilt iets testen maak dan een merge request aan om Main op te halen naar jouw branch, niet andersom. Anders komen er fouten. 
 2. Vraag iemand voor een review voordat je merged.
@@ -112,8 +118,16 @@ We hebben samen de wiki ingevuld met regels waar we ons aan willen houden tijden
 
 **Backlog planner**
 Ook hebben we een planner in github aangemaakt om een duidelijk to-do lijstje voor onszelf bij te houden met de functies die er gemaakt moeten worden en wat de status hiervan is. Dit vind ik zelf wel heel handig omdat ik dan mijn deel in kleine stukjes kan opdelen en hierin kan zetten, zo kan ik zien als ik elke keer een functie binnen mijn deel af heb. Dit geeft me een motiverender gevoel waardoor het project niet zo groot en ingewikkeld lijkt.
+<img width="1439" height="672" alt="image" src="https://github.com/user-attachments/assets/3fa075df-6d04-49ab-bb31-8eaee5f8974c" />
+
 
 ## 7. Vakkundig en onderzoekend ontwerpen
-standaarden, performance, security, toegankelijkheid, coding standards, linters, , visuele hiërarchie en consistentie,, user interface principes
+standaarden, performance, toegankelijkheid, coding standards , visuele hiërarchie en consistentie,, user interface principes
+
+**Security**
+Roos zorgt voor goede security bij de users.
+**Linters**
+Annabel heeft gebruik gemaakt van ES LINT in ons project. 
+
 
 
