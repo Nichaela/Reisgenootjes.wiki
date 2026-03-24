@@ -15,10 +15,14 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
 Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
 
-Socket pusht messages naar alle connected clients.
+Socket pusht messages naar alle connected clients. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze moet je aanroepen bovenaan in de server side.
+<img width="393" height="88" alt="image" src="https://github.com/user-attachments/assets/61ce7d1e-ffb5-40b0-8145-0251ffb7968e" />
 
-
-
+Filmpje gekeken: https://www.youtube.com/watch?v=5u7X4F2H3NU
+**Wat ik heb geleerd van deze video:** Het zijn niet alleen chat berichten die je kan versturen via socket.io, maar ook prices updates in stock markets die je live ziet verhogen en verlagen, of wanneer je samen tekent en je ziet elkaars tekening live.
+https://www.youtube.com/watch?v=ZKEqqIO7n-k
+**Wat ik heb geleerd van deze video:** Wat socket.io doet: Maakt een blijvende connectie tussen de client en server. Fetch > server > client, and repeat is niet meer nodig.
+Web socket hoeft maar 1 keer een connection te maken.
 
 ### ESLint
 Heel fijne oefeningen aangezien m'n js erg verroest is.
