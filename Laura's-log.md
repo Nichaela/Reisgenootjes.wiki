@@ -11,6 +11,8 @@ Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
 Het maken van branches met een specifieke naam om aan een bepaald onderdeel te werken is erg belangrijk, zo raak je niet de weg kwijt als je bijvoorbeeld na het weekend weer terug komt naar je code. Ook is dit heel fijn voor je teamleden zodat ze goed kunnen zien wat er toegevoegd is aan de main. Op het begin heb ik wel nog even gestruggeld met de branches. Bijvoorbeeld na het mergen dat ik vergeet om weer een nieuwe te maken waardoor ik aanpassingen in de main aan het maken ben, dit is een aantal keer gebeurd maar gelukkig was er toen niks aan de hand omdat ik het al snel zag. Ook is het even wennen dat iedereen in een andere branche versie werkt, als een teamgenootje hulp nodig heeft met een ondedeel en in een oudere branche werkt dan jij dan heb je soms niet door dat je teamgenootje stukjes code mist waardoor het bijvoorbeeld niet werkt bij hun. 
 
 **NodeJS**
+UITLEGGEN ? ?
+
 **MongoDB en .env**
 We hebben een MongoDB en een .env gemaakt. 
 MongoDB is een database waar je makkelijk gegevens kan opslaan. Dit word op deze manier ingevuld: { field: 'value' }
@@ -23,6 +25,8 @@ Als een gebruiker een post maakt word deze automatisch gekoppeld. Dit heb ik ged
 In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
 
 **API**
+Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
+<img width="784" height="451" alt="image" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />
 
 
 **Multer**
