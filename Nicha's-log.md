@@ -20,7 +20,7 @@ Socket pusht messages naar alle connected clients.
 
 
 
-### Listjs
+### ESLint
 Heel fijne oefeningen aangezien m'n js erg verroest is.
 Snapte echter niet zo goed wat er van me verwacht werd.
 Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
@@ -245,6 +245,10 @@ Om nu verder te gaan moet ik weten hoe matchen en liken werkt.
 **Notes:**
 - "new ObjectId(req.session.user._id)" wordt 6 keer gebruikt, kan dit in een globale variabele?
 -  if (!req.session.user) return res.redirect('/login') in 1 functie
+
+Samen een standup gedaan, geschreven in de main wiki wat we allemaal moeten doen en gedaan hebben.
+
+Even met Annabel het gehad over haar component en dat ze zich zorgen maakt om haar code. Maar ze doet het allemaal goed! Filter op de discovery page is helemaal perfect, op matchen lukte het niet zo goed. Maar had haar vertelt dat het gaat om wat je leert en niet wat je af maakt! <3
 
 
 
