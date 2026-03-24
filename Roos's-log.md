@@ -1,6 +1,14 @@
 ## 1.Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerp keuzes.**
 
+* Github
+* Mongo DB
+* .env
+* .gitignore
+* Eslint
+* EJS
+* Nodemailer
+
 ### Github 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b90c4152-81fa-4406-8b30-340dec646f6f" />
 
@@ -23,7 +31,7 @@ Ik heb vandaag de MongoDB geïnstalleerd en een .env bestand aangemaakt. Het .en
 
 ### Bewijslast
 * Lijst van gebruikersbelangen
-* Technische analyse (libraries, ES6, API, MongoDB, etc)
+* Technische analyse
 
 ## 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
@@ -54,6 +62,9 @@ Ik was al snel op onderzoek uit naar bijpassende kleuren, ik heb inspiratie opge
 **Schermschetsen & wireframes:**
 Wij vonden het erg belangrijk om een duidelijk overzicht te maken van de schermen die gecodeerd gaan worden. Zo kan iedereen zich aan de stijl houden en zitten er geen onduidelijkheden hoe de schermen eruit komen te zien. Uit eigen ervaring weet ik dat het ook makkelijker is om de frontend te coderen met een schermschets. Ook was het handig om te zien hoe de kleuren, typografie eruit zou komen in het ontwerp. Het was belangrijk dat er niet al te veel tijd in ging zitten, omdat de schermschetsen & wireframes natuurlijk niet de hoofd prioriteit hebben. Daarom hebben we er samen even snel een aantal gemaakt en aangevuld waar nodig.
 
+**Werkend prototype:**
+Hier komt alles over de code uitdagingen, wat ik heb gedaan en waar ik tegenaan liep
+
 ### Eigen ontwikkeling
 In het begin vond ik het wel lastig om niet uitgebreide schermschetsen te maken, het is toch iets wat ik snel al doe omdat het in mijn vakgebied ligt. Nu hebben we er samen ongeveer 3 dagen aan besteed en was dat de enige tijd die we hadden voordat we verder moesten met de lessen en coderen. Het heeft wel heel erg geholpen dat we er niet heel veel tijd voor hadden, omdat je dan ook niet eindeloos kan discussiëren of het ontwerp continu veranderen. Hierdoor zijn we snel en op tijd begonnen het coderen. 
 
@@ -66,8 +77,12 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 * Werkend prototype
 * Readme
 
+| Stijlblad      | Schermschetsen/wireframes |
+|----------------|---------------------------|
+|<img width="770" height="238" alt="Stijlblad" src="https://github.com/user-attachments/assets/49cf1bd7-99f0-44de-8daf-edaec474500d" />|<img width="410" height="238" alt="Wireframes" src="https://github.com/user-attachments/assets/97c3d5d7-ca2b-4a98-b502-1e09a274e63c" />|
+
 ## 4. Evalueren
-**Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
+**Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
 
 ### Eigen bijdragen
 
@@ -88,9 +103,9 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 
 ### Bewijslast
 * Zelfreflectie in wiki
-* Quotes/verslag feedbacksessies
+* Quotes/verslag feedback sessies
 * Hulp vragen aan teamleden
-* Presentatie feedbacksessies en eindpresentatie
+* Presentatie feedback sessies en eindpresentatie
 
 ## 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
@@ -105,7 +120,21 @@ We hebben goed gekeken naar wat haalbaar is voor ons idee en daarbij de taken ve
 * Projectplanning in GitHub
 * Verslaglegging in GitHub
 
+| Projectplanning      |
+|----------------------|
+| Afbeelding           |
+
+Standup 24 maart:
+| Annabel | Laura | Roos | Stiene | Nicha |To-do|
+|---------|-------|------|--------|-------|-----|
+|Filter van match pagina|De reis joinen optimaliseren --> meer naar de eisen kijken en afbeeldingen|Wachtwoorden moeten nog overeen komen|De afbeeldingen van de mensen erin zetten|Matches zie in je chatroom|Log-out knop toevoegen op profiel|
+| | |Style nog bijwerken|Knoppen uit elkaar halen|Styling van de chat| |
+
+
 ## 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
 ### Security
+* xss
+* bcryptjs
+* validator
