@@ -11,7 +11,13 @@ Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
 Het maken van branches met een specifieke naam om aan een bepaald onderdeel te werken is erg belangrijk, zo raak je niet de weg kwijt als je bijvoorbeeld na het weekend weer terug komt naar je code. Ook is dit heel fijn voor je teamleden zodat ze goed kunnen zien wat er toegevoegd is aan de main. Op het begin heb ik wel nog even gestruggeld met de branches. Bijvoorbeeld na het mergen dat ik vergeet om weer een nieuwe te maken waardoor ik aanpassingen in de main aan het maken ben, dit is een aantal keer gebeurd maar gelukkig was er toen niks aan de hand omdat ik het al snel zag. Ook is het even wennen dat iedereen in een andere branche versie werkt, als een teamgenootje hulp nodig heeft met een ondedeel en in een oudere branche werkt dan jij dan heb je soms niet door dat je teamgenootje stukjes code mist waardoor het bijvoorbeeld niet werkt bij hun. 
 
 **NodeJS**
-**MongoDB**
+**MongoDB en .env**
+We hebben een MongoDB en een .env gemaakt. 
+<img width="629" height="286" alt="image" src="https://github.com/user-attachments/assets/daa90ee8-b3b2-4bf9-9a7a-1146173289d6" />
+
+
+ In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
+
 **API**
 
 
