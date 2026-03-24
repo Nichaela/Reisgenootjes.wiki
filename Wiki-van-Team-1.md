@@ -25,8 +25,12 @@ We hebben ook een planning gemaakt in de planner van Github.
 In week vier begonnen we langzaam met code schrijven, sommigen al wat eerder dan anderen. De ene maakte een set-up voor de server en de ander was bezig met het uitvogelen hoe de database werkte. Iedereen was aan het einde van de week druk bezig met hun eigen taak, zoals: het registreer en inlogsysteem, de matchingpagina, de chatroom, de ontdekpagina en de filters.
 
 ## Week 5
-
+Wachwoord vergeten Roos
 ## Week 6
+Standup 16 maart:
+| Annabel | Laura | Roos | Stiene | Nicha |To-do|
+|---------|-------|------|--------|-------|-----|
+|Filter op Discover page|Aan kunnen melden bij een andere user's reis|Dingetjes fixen|Match functie server side|Users dynamisch maken en gebruikers klikbaar maken in chatroom|
 
 ### Feedbacksessie 2 met Ivo 19/03/2026
 * Wiki ziet er goed uit
@@ -46,3 +50,5 @@ Standup 24 maart:
 |---------|-------|------|--------|-------|-----|
 |Filter van match pagina|De reis joinen optimaliseren --> meer naar de eisen kijken en afbeeldingen|Wachtwoorden moeten nog overeen komen|De afbeeldingen van de mensen erin zetten|Matches zie in je chatroom|Log-out knop toevoegen op profiel|
 | | |Style nog bijwerken|Knoppen uit elkaar halen|Styling van de chat| |
+
+Samen met Roos door de code gegaan om te evalueren wat er nog gedaan moet worden, kleine puntjes die missen.
