@@ -191,10 +191,127 @@ Nu heb ik ESlint gebruikt om errors en problemen op te zoeken, deze errors kan i
 
 ## Donderdag
 
+Vandaag ben ik begonnen met het filter menu aan de matching pagina toe te voegen. Ik dacht dat dit net zo ging als bij de discover pagina maar dit was totaal niet zo. Wat zo fijn was aan de discover pagina is dat wat er op de pagina staat zo uit de database wordt geplukt (bekijk uitleg hierboven), en ik kon met die lijst mooi front end filteren. De matching pagina werkt anders, de data die hoor wordt laten zien is niet een lijst die wordt opgehaald, maar slechts 1 user. Steeds als je de like of dislike button gebruikt dan komt er een nieuwe user tevoorschijn. Wat hier het nadeel aan is, is dat ik niet simpelweg een hele lijst kan ophalen en daar front-end filters op kan toepassen. In plaats daarvan moet ik een manier bedenken om gebruikers te filteren voor ze op de pagina verschijnen. Dit maakt het dus veel complexer en vereist meer back end werk. Ik heb hier vandaag een beetje mee geëxperimenteerd, maar ik kon niet verder omdat mijn visual studio code dat niet toe liet. Ik had aan het einde van de dag allemaal errors en gedoe met rebasen. Ik snapte er helemaal niks meer van dus ik heb het even gelaten dit weekend. Maandag weer een dag.
+
 ### Competentie van de week
 
 *Vakkundig en onderzoekend ontwerpen*
 
 In ons groepje hebben we samen bepaald wie zich gaat bezighouden met welke taken. Nicha en ik hebben de standaarden opgesteld en hier hebben we met ons groepje de uiteindelijke beslissingen over genomen, Nicha wilde zich gaan richten op security, Stiene op de liscense van dit project en ik op het toepassen van ESlint. Ik kan niet voor de anderen spreken maar ik ben deze week bezig geweest met het installeren en gebruiken van ESlint. Dit leek erg intimiderend maar het was eigenlijk best simpel en heel erg handig.
 
+## Week 7
+
+## Maandag
+
+Vandaag was de dag dat ik weer verder moest met het uitpluizen en fixen van mijn code. Ik had heel veel merge conflicten en omdat ik een hele oude versie had van de server, kreeg ik onnodige errors. Ik heb vandaag een groot deel van de tijd gebruikt om dit op te lossen. Ik heb Roos haar server code overgenomen en we hebben langzaam elke error opgelost. Ook Nicha heeft geholpen door te kijken naar mijn pull request en naar code die ik wilde veranderen. Uiteindelijk was nog niet alles opgelost, maar kon ik wel verder met het bouwen van de filters op de matching pagina. 
+
+Zoals Ivo aanraadde ben ik begonnen met testen, ik heb in de form van de matching pagina een paar radio buttons geplaatst, zoals dit: 
+
+<input type="radio" id="man" name="genderPreference" value="man">
+        <label for="man">Man</label>
+      
+        <input type="radio" id="vrouw" name="genderPreference" value="vrouw">
+        <label for="vrouw">Vrouw</label>
+      
+        <input type="radio" id="anders" name="genderPreference" value="anders">
+        <label for="anders">Anders</label>
+
+Dit heb ik gedaan zodat wanneer de gebruiker op de like of dislike button zou klikken, de genderPreference kon worden gebruikt in de server. Aan de server heb ik de volgende code toegevoegd:
+
+    const genderPreference = req.body.genderPreference
+
+    if (genderPreference) {
+      req.session.genderPreference = genderPreference
+    }
+
+Wat hier staat is: een variabele gemaakt die uit de html een opgegeven gender voorkeur ophaalt, als er een genderPreference is opgegeven dan wordt deze opgeslagen in een session zodat dit later weer gebruikt kan worden. 
+
+Na deze kleine win, ben ik gestopt en ga ik morgen weer verder.
+
+## Dinsdag
+
+Vandaag begon niet zo goed, ik had weer allemaal fouten in mijn code nadat ik heb geprobeerd om code uit de main te pullen. Met hulp van Roos heb ik alles weer recht kunnen zetten en kon ik verder gaan. 
+
+Ik wilde vandaag graag ervoor zorgen dat ik via mijn filter menu kon filteren op de matches, dit bleek lastiger dan gedacht. Hiervoor moest ik allemaal extra code schrijven die ik eigenlijk niet goed begreep. Dit is bijvoorbeeld wat er bij moest komen in de server:  const filter = {
+      _id: {
+        $ne: mijnId,
+        $nin: req.session.gezien.map(id => new ObjectId(id))
+      }
+    };
+
+    const sessieFilters = req.session.filters || {};
+
+    // ✅ Gender filter
+    if (sessieFilters.gender) {
+      filter.gender = sessieFilters.gender;
+    }
+
+    // ✅ Continent filter
+    if (sessieFilters.continent) {
+      filter.continent = sessieFilters.continent;
+    }
+
+    // ✅ Leeftijd filter (range)
+    if (sessieFilters.age) {
+      const age = parseInt(sessieFilters.age);
+      const today = new Date();
+      const minBirthDate = new Date(today.getFullYear() - (age + 5), today.getMonth(), today.getDate());
+      const maxBirthDate = new Date(today.getFullYear() - (age - 5), today.getMonth(), today.getDate());
+      filter.birthday = { $gte: minBirthDate, $lte: maxBirthDate };
+    }
+
+    // ✅ Datum filter
+    if (sessieFilters.date) {
+      filter.date = { $gte: new Date(sessieFilters.date) };
+    }
+
+    const matchUser = await users.findOne(filter);
+
+Ik snapte helemaal niks van deze code en ik vond het extreem veel voor iets kleins als een filter (dit is enkel de server code, er moest ook nog javascript bijkomen. 
+
+Ik heb uiteindelijk een apart javascript bestand gemaakt voor deze matching pagina maar dit maakte alles erger, mijn andere filter menu deed het onderhand ook niet meer. Dus nu had ik code die ik niet begreep, wat veel te veel was dan nodig en een filter op een andere pagina die het niet meer doet. Toen heb ik besloten dat ik alles opnieuw wilde doen, dus heb ik verwijderd wat ik had toegevoegd, ook zodat er later geen verwarring was over deze code. 
+
+Uiteindelijk heb ik besloten dat ik het ga houden bij de radio buttons. Deze ga ik bovenaan de pagina zetten en net zo stylen als de filterknoppen op de andere pagina. En wanneer er geen users meer zijn om te laten zien, dan verdwijnen de knoppen weer. Aan het einde van de dag was het eindelijk gelukt: ik heb een gender filter. De code die ik heb gebruikt zet ik hieronder neer en leg ik uit.
+
+
+HTML:
+
+<div class="voorkeur-buttons">
+
+        <input type="radio" id="man" name="genderPreference" value="man" form="likeForm">
+        <label for="man">Man</label>
+      
+        <input type="radio" id="vrouw" name="genderPreference" value="vrouw" form="likeForm">
+        <label for="vrouw">Vrouw</label>
+      
+        <input type="radio" id="anders" name="genderPreference" value="anders" form="likeForm">
+        <label for="anders">Anders</label>
+      
+      </div>
+
+SERVER:
+
+app.get('/matchen', async (req, res) => {
+
+  try {
+
+ const voorkeur = req.session.genderPreference
+
+const query = {
+  _id: {
+    $ne: mijnId,
+    $nin: req.session.gezien.map(id => new ObjectId(id))
+  }
+}
+
+// alleen filteren als er een voorkeur is
+if (voorkeur) {
+  query.gender = voorkeur
+}
+
+const matchUser = await users.findOne(query)
+
+Wat ik hier doe is: de genderPreference wordt opgehaald, ik zelf en users die al gezien zijn worden uitgesloten, alleen wanneer de gebruiker een voorkeur heeft gekozen wordt de voorkeur aan de query toegevoegd, tenslotte wordt er 1 user opgehaald. 
+
+Met deze code kan er nu gefilterd worden, via de back end. Het doel was eerst het filtermenu dat uitklapt te laten werken met behulp van de back end, maar dit was voor mij te ingewikkeld, ik heb het daarom dus versimpeld. Ik kan wel zeggen dat ik het heb geprobeerd en dat ik wel beter de back end kant begrijp. 
 
