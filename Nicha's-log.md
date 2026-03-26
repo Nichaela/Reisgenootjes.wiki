@@ -11,6 +11,15 @@ Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 * Multer voor bestandsuploads
 * EJS/CSS voor interface en navigatie
 
+### list.js
+List js is voor frontend functies waarmee de gebruiker makkelijk kan zoeken, filteren en sorteren.
+
+****oefeningen****
+Heel fijne oefeningen aangezien m'n js erg verroest is.
+Snapte echter niet zo goed wat er van me gevraagd werd. 
+Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
+
+
 ### Socket.io
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
 Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
@@ -27,19 +36,44 @@ Filmpje gekeken: https://www.youtube.com/watch?v=ZKEqqIO7n-k
 **Wat ik heb geleerd van deze video:** Wat socket.io doet: Maakt een blijvende connectie tussen de client en server. Fetch > server > client, and repeat is niet meer nodig.
 Web socket hoeft maar 1 keer een connection te maken.
 
-### ESLint
-Heel fijne oefeningen aangezien m'n js erg verroest is.
-Snapte echter niet zo goed wat er van me verwacht werd.
-Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe belangrijk die is.
+
+### Express
+Een webframework voor routing en middleware.
+Routing is 
+Middleware is
+
+Alternatieven: 
+* Fastify:
+* Koa
+* NestJS
+* Hapi
+
+### Express session
+Ik dacht dat dit hetzelfde was als express. Blijkbaar is sessions een package voor express enkel als je sessies wilt maken.
+In plaats van dat persoonlijke informatie in de browser zichtbaar is, bewaard de server deze gegevens. Met een cookie kan je er naar verwijzen. Sessions worden standaard opgeslagen in de MemoryStore, deze is echter niet geschikt voor live servers. Daarom kwam Laura bij mij om te vertellen over Mongo en of we dat kunnen toevoegen. 
+
 
 ### Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
 
+### ESLint
+Controleert code op syntaxfouten, ongebruikte variabelen en stijlregels.
+
+### Connect-mongo
+Een npm package en store die express sessies koppelt met mongodb. Daardoor als je door de site klikt blijft de sessie bestaan. Blijkbaar gebruikt express uit zichzelf MemoryStore, het nadeel is dan als je de site ververst, herstart je de server. Dat betekent dat het geheugen ook wordt schoon gemaakt. Met connect hoef je niet steeds uit de server de sessie op te halen. 
+
+Ik vroeg me af of dit vooral voor lokaal testen handig is of dat er live ook voordelen zijn. Toch is het wel belangrijker dan ik dacht, er wordt zelfs in de documentatie van MemoryStore gewaarschuwt dat die niet bedoeld is voor productie, omdat geheugen regelmatig lekt.
+Technisch gezien is connect-mongo bij dit project niet nodig maar omdat we willen leren hoe we het goed doen is het belangrijk om een goede vervanger voor MemoryStore te gebruiken.
+
+### JWT - jsonwebtoken
+Een alternatief voor MemoryStore en connect-mongo. Je werkt dan met tokens in plaats van geheugen of sessions. 
+
 ### Setup
 
-Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
+Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Ik heb vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen word op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
+Ook is het niet handig om in main te werken omdat
 
-**Review pull requests opdracht**
+### Git(hub) oefeningen
 
 Pull request: Samenwerking area waar een branch wordt reviewt voordat het gemerged kan worden met een andere branch. 
 Voor work in progress werk kan je een "draft pull request" maken.
@@ -65,8 +99,6 @@ You typically have 3 options for managing a conflict:
 * Treat the pull request author with kindness and empathy.
 
 <img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
-
-
 
 ## 2. Conceptualiseren & Verbeelden
 3 keuzes, gekozen voor reisgenootjes
@@ -220,6 +252,7 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 ## Plan 
 1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
 2. Styling van chatroom
+3. Code nagaan, kijken wat nog mist
 
 Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
 
@@ -256,6 +289,14 @@ Om nu verder te gaan moet ik weten hoe matchen en liken werkt.
 Samen een standup gedaan, geschreven in de main wiki wat we allemaal moeten doen en gedaan hebben.
 
 Even met Annabel het gehad over haar component en dat ze zich zorgen maakt om haar code. Maar ze doet het allemaal goed! Filter op de discovery page is helemaal perfect, op matchen lukte het niet zo goed. Maar had haar vertelt dat het gaat om wat je leert en niet wat je af maakt! <3
+
+Fout 3:
+<img width="1166" height="124" alt="image" src="https://github.com/user-attachments/assets/ef3a5e0d-8e1c-4acc-aa14-870935345c4a" />
+Laura had vanochtend connect-mango toegevoegd en vervolgens in main gemerged. Alleen dat vond de code niet zo leuk omdat er een unieke key werd verwacht met de naam user_id_1. Omdat deze nooit wordt opgehaald/niet bestaat werd deze altijd null. Wanneer er nog een sessie wordt opgeslagen als null, dan komt er een fout. 
+
+<img width="1820" height="526" alt="image" src="https://github.com/user-attachments/assets/76f14098-e001-434c-a3f4-045e76f892e2" />
+Ik wist niet zo goed 
+
 
 
 
