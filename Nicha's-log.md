@@ -148,12 +148,16 @@ Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de ler
 * Werken alle componenten nog zoals voor de foute server merge?
 
 Vorige week waren er op donderdag onwijs veel conflicten met het mergen van chatroom naar main. Het was heel onduidelijk waar code stukjes begonnen en eindigden en of ze wel op de juiste plek nog stonden.
-Dit leerde mij hoe belangrijk het is om elkaar te vragen om reviews. Ik had samen met Roos hier naar gekeken en hebben ook oude codes er naast gezet om te vergelijken of we wel goed bezig waren. De fouten die je hieronder op de screencap ziet bestaan vooral uit niet correct afgesloten routes-functies. Maar ook dubbele routes. Hier moet men mee op passen wanneer er accept both changes wordt gekozen.
+Dit leerde mij hoe belangrijk het is om elkaar te vragen om reviews. Ik had samen met Roos hier naar gekeken en hebben ook oude codes er naast gezet om te vergelijken of we wel goed bezig waren. 
+
+De ontstaande fouten die je hieronder op de screencap ziet bestaan vooral uit niet correct afgesloten routes-functies. Maar ook dubbele routes. Hier moet men mee op passen wanneer er accept both changes wordt gekozen.
 Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit was zaterdag gelukt. Maar ik heb toen vervolgens niet in de teamchat gezegd dat het is gefixt en dat het veilig is om de code op te halen. De dag erna had een teamgenootje ook dingen gefixt bij hun lokaal waardoor de merge daarna weer voor nieuwe fouten zorgden. Toen ik mijn lokale code opnieuw mergde was het weer goed. Dit heeft mij geleerd dat ik altijd moet communiceren wat ik doe zodat er niet alleen onnodig werk wordt verricht maar dat er ook geen nieuwe fouten ontstaan. Ook weet ik nu dat als ik een pull request maak met een comment dat er geen notificaties worden verzonden naar teamgenoten, pas als je ze bv. assignt voor review.
 <img width="978" height="1032" alt="Schermafbeelding 2026-03-21 160633" src="https://github.com/user-attachments/assets/6990b0e1-1eee-4d52-a539-cbffd89aa098" />
 
 De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
 <img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
+
+
 
 
 
@@ -256,6 +260,7 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
 2. Styling van chatroom
 3. Code nagaan, kijken wat nog mist
+4. Foutjes fixen
 
 Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
 
@@ -267,9 +272,29 @@ Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die
 - Juiste closing
 
 Fout:
-We wilden graag een schone lij en verwijderde een aantal users en posts, maar nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen page. Dit kwam omdat de logica zo was geschreven dat de route posts ophaald en als dat niet gebeurd dan bestaat het niet.
-123m,atchen gaat nu op posts en niet via de user. dus dat heb ik gefixt met behulp van chat en meedenk support van Roos.
+We wilden graag een schone lij en verwijderde een aantal users en posts, maar nadat alle posts verwijderd waren uit de database, werden profielen niet meer getoond op de matchen-pagina. 
 
+De oorzaak was dat logica zo was geschreven dat de route posts ophaald. De route haalde eerst een post op en koppelde daar pas daarna een user aan. Als er geen post bestond, werd er dus ook geen gebruiker meer getoond.
+Daardoor werkte de matchen-pagina niet meer zoals bedoeld, want een gebruiker zou ook zichtbaar moeten kunnen zijn zonder zelf een post te hebben geplaatst.
+
+De nieuwe route zoekt nu eerst een gebruiker in plaats van een post. Daarna wordt alleen nog optioneel gekeken of die gebruiker ook een post heeft.
+
+Ook heb ik in profile.ejs en matchen.ejs geleerd om beter op de HTML-structuur te letten. Er stond een extra afsluitende section-tag waardoor de opbouw niet helemaal klopte.
+Daarnaast heb ik geleerd dat paden naar css, javascript en afbeeldingen beter met een slash ervoor kunnen beginnen, zodat ze op alle routes goed laden.
+
+Verder liep ik tegen fouten in EJS aan.
+Bij matchen.ejs gaf interests problemen, omdat interests niet altijd hetzelfde datatype had.
+Soms was het een string en soms een array.
+Ik heb geleerd dat ik daar veilig mee moet omgaan, bijvoorbeeld door eerst te controleren met Array.isArray()
+en anders een string te splitten. Interests werden eerst opgeslagen als strings, waardoor er nog oude users bestonden in de collectie met strings en nieuwe met arrays. Waardoor ik een if else statement moest maken om te checken of het een array of string is. Ik wist eerlijk gezegd niet hoe een array er uit ziet in de atlas, leuk om nu te weten.
+<img width="298" height="214" alt="image" src="https://github.com/user-attachments/assets/4877ec1d-3fd8-444f-90ab-74690c74d89c" />
+
+
+Ik heb daarna de likes-route aangepast,
+zodat bij een like de matchedUserId
+wordt opgeslagen in de likes-array van de user, niet meer een string.
+
+Ook heb ik geleerd van Stiene's code dat de bekeken gebruiker wordt toegevoegd aan req.session.gezien, zodat dezelfde match niet opnieuw verschijnt.
 Fout 2:
 In matchen.ejs werd er gezocht naar een string, niet naar een array. Voor het verhelpen van de vorige fout was dit al fout maar het veroorzaakt nu pas een crash. Dit is opgelost door 
 
