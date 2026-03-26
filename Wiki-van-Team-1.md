@@ -63,13 +63,16 @@ Roos en Nicha door de code gaan om te evalueren wat er nog gedaan moet worden, k
 - **Login**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen
 - **Register**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen, herhaal wachtwoord error voor niet hetzelfde wachtwoord, wachtwoord voorwaarden inzetten, bij tweede stap gaat die terug naar welkom i.p.v. vorige stap
 
-Gaan nu naar de code kijken :)
+Waar we naar hebben gekeken:
 - css samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle css in 1 bestand te hebben)
 - Hebben alle js bestanden in 1 mapje gezet ipv de 3 mapjes die bestonden
 - Pijltje terug naar de vorige stap in register
 - Nav-bar moet active states hebben
 - Header gemaakt zodat overal de h1 en eventuele knoppen het zelfde eruit zien
-- Standaard gap als rout gebruiken in de css overal!!
-- Voortaan in afspraken zetten of we alles in een css bestand zetten of per pagina -> word nu per pagina
-- Zijn erachter gekomen dat reisoproep css in de style.css moet omdat het op meerdere pagina's word gebruikt
+- Standaard gap gebruiken in de main css!!
+- Voortaan in afspraken zetten of we alles in een css bestand zetten of per pagina -> wordt nu per pagina
+- Zijn erachter gekomen dat reisoproep css in de style.css moet omdat het op meerdere pagina's wordt gebruikt
 - Duidelijkere errors maken
+
+Wat al gedaan is: 
+- bottom-nav weg bij login, register etc.
