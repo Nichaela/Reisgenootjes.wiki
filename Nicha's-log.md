@@ -119,32 +119,35 @@ Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benami
 Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
 
 # 5. Samen ontwerpen
-Tijdens de feedbacksessie
+_Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning._
 
-* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
-* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
-* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
-* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
+_Tijdens de feedbacksessie_
+
+_* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent._
+_* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag._
+_* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype._
+_* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?_
 
 ### Feedback Ivo, 
 
 ### Feedback Ivo, 19 maart
-* Wiki ziet er goed uit
-* Ziet dat het bijgehouden wordt.
-* Met screenshots werken om bewijslast te tonen.
-* Meer onderbouwen.
-* "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
+* Wiki ziet er goed uit, ziet dat het bijgehouden wordt.
+* Meer met screenshots werken om bewijslast te tonen.
+* Meer onderbouwen. voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
 * Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
 * Voor een hoger cijfer meer technische analyse
+
+Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de leraren dat wat me werd geleerd dat ik daar genoeg aan had. In plaats daarvan werd ik bij de feedback sessie gemotiveerd om ook voor mezelf te denken en te oordelen of iets goed bij ons project werkt of niet. Ik wil hier extra aandacht aan geven volgende week.
 
 ### Standup, 23 Maart 
 **Punten:**
 * Algemene styling naar style.css, denk aan main en side margins
-* Dubbele styling?
+* Dubbele styling ook naar style.css
 * Alle javascript in 1 map
 * Word er nog ergens pixels gebruikt?
 * Werken alle componenten nog zoals voor de foute server merge?
 
+Vorige week was er op donderdag redelijk veel conflicten met het mergen
 
 
 # 6. Professioneel & georganiseerd ontwerpen
