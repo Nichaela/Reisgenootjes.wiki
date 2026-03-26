@@ -72,3 +72,4 @@ Gaan nu naar de code kijken :)
 - Standaard gap als rout gebruiken in de css overal!!
 - Voortaan in afspraken zetten of we alles in een css bestand zetten of per pagina -> word nu per pagina
 - Zijn erachter gekomen dat reisoproep css in de style.css moet omdat het op meerdere pagina's word gebruikt
+- Duidelijkere errors maken
