@@ -50,8 +50,8 @@ Alternatieven:
 
 ### Express session
 Ik dacht dat dit hetzelfde was als express. Blijkbaar is sessions een package voor express enkel als je sessies wilt maken.
-In plaats van dat persoonlijke informatie in de browser zichtbaar is, bewaard de server deze gegevens. Met een cookie kan je er naar verwijzen. Sessions worden standaard opgeslagen in de MemoryStore, deze is echter niet geschikt voor live servers. Daarom kwam Laura bij mij om te vertellen over Mongo en of we dat kunnen toevoegen. 
-
+In plaats van dat persoonlijke informatie in de browser zichtbaar is, bewaard de server deze gegevens. Met een cookie kan je er naar verwijzen. Sessions worden standaard opgeslagen in de MemoryStore, deze is echter niet geschikt voor live servers omdat geheugen regelmatig lekt. Voor persoonlijke projectjes is het ok, voor productie niet.
+Daar kan je bijvoorbeeld connect-mongo of jwp gebruiken.
 
 ### Multer
 Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
