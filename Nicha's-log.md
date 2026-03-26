@@ -279,10 +279,7 @@ Daardoor werkte de matchen-pagina niet meer zoals bedoeld, want een gebruiker zo
 
 De nieuwe route zoekt nu eerst een gebruiker in plaats van een post. Daarna wordt alleen nog optioneel gekeken of die gebruiker ook een post heeft.
 
-Ook heb ik in profile.ejs en matchen.ejs geleerd om beter op de HTML-structuur te letten. Er stond een extra afsluitende section-tag waardoor de opbouw niet helemaal klopte.
-Daarnaast heb ik geleerd dat paden naar css, javascript en afbeeldingen beter met een slash ervoor kunnen beginnen, zodat ze op alle routes goed laden.
-
-Verder liep ik tegen fouten in EJS aan.
+**Fout2:** Verder liep ik tegen fouten in EJS aan.
 Bij matchen.ejs gaf interests problemen, omdat interests niet altijd hetzelfde datatype had.
 Soms was het een string en soms een array.
 Ik heb geleerd dat ik daar veilig mee moet omgaan, bijvoorbeeld door eerst te controleren met Array.isArray()
@@ -294,22 +291,44 @@ Ik heb daarna de likes-route aangepast,
 zodat bij een like de matchedUserId
 wordt opgeslagen in de likes-array van de user, niet meer een string.
 
-Ook heb ik geleerd van Stiene's code dat de bekeken gebruiker wordt toegevoegd aan req.session.gezien, zodat dezelfde match niet opnieuw verschijnt.
-Fout 2:
-In matchen.ejs werd er gezocht naar een string, niet naar een array. Voor het verhelpen van de vorige fout was dit al fout maar het veroorzaakt nu pas een crash. Dit is opgelost door 
+Fout 3:
+<img width="1166" height="124" alt="image" src="https://github.com/user-attachments/assets/ef3a5e0d-8e1c-4acc-aa14-870935345c4a" />
+Laura had vanochtend connect-mango toegevoegd en vervolgens in main gemerged. Alleen dat vond de code niet zo leuk omdat er een unieke key werd verwacht met de naam user_id_1. Omdat deze nooit wordt opgehaald/niet bestaat werd deze altijd null. Wanneer er nog een sessie wordt opgeslagen als null, dan komt er een fout. 
+
+<img width="1820" height="526" alt="image" src="https://github.com/user-attachments/assets/76f14098-e001-434c-a3f4-045e76f892e2" />
+
+
+
+**Geleerd**
+* Over Stiene's code geleerd dat de bekeken gebruiker wordt toegevoegd aan req.session.gezien, zodat dezelfde match niet opnieuw verschijnt.
+* Ook heb ik in profile.ejs en matchen.ejs geleerd om beter op de HTML-structuur te letten. Er stond een extra afsluitende section-tag waardoor de opbouw niet helemaal klopte.
+* Daarnaast heb ik geleerd dat paden naar css, javascript en afbeeldingen beter met een slash ervoor kunnen beginnen, zodat ze op alle routes goed laden.
 
 Merge request met Roos nagekeken.
 
-
+### Het dynamisch maken van matches naar chatroom
 **Logica van chatroom en bestaande matches:**
 1. Het moment dat user A  user B een like heeft gegeven, wordt die opgeslagen in de database onder die user.
 2. Zodra user B ook user A heeft geliked, dan ontstaat er een match.
 3. De chatroom pagina haalt alle matches op. Deze komen dan bovenaan de pagina te staan.
 4. Wanneer er al een bericht is gestuurd dan worden deze chats bij recente gesprekken gezet.
 
-Om nu verder te gaan moet ik weten hoe matchen en liken werkt.
+Om nu verder te gaan moet ik weten hoe matchen en liken werkt. Ik heb gevraagd of iemand al de logica van matchen had gemaakt. Stiene heeft mij uitgelegd hoe dit werkt en chat heeft mij het ook stap voor stap uitgelegd.
+<img width="656" height="384" alt="image" src="https://github.com/user-attachments/assets/57fc3caa-71ef-4cb2-864d-60f3aa3bd983" />
+
+1. Het begint met het nakijken of de array gezien leeg is, waar user ids die geliked of geskipt zijn worden opgeslagen.
+2. De id van de user wordt in een variabele gezet zodat die niet diens eigen profiel zal tegenkomen.
+3. Dan zoekt een query naar de eerst volgende geschikte gebruiker om te laten zien met findOne.
+4. Als een gebruiker gevonden is wordt er gekeken of er een post bestaat en opgehaald.
+5. Als de actie een like is wordt de id van de user B in de likes array opgeslagen.
+6. Dan wordt er nagekeken of user B user A ook heeft staan in de likes array.
+7. Als dit zo is opent de chatroom pagina.
 
 
+Wat ik hieruit ophaal is dat als de sessie wordt gewist, dat de geziende lijst leeg wordt, maar in de database staan de likes nog. Dit is bewust gedaan, namelijk fijn bij het testen.
+
+
+### Nakijken van code
 **Notes:**
 - "new ObjectId(req.session.user._id)" wordt 6 keer gebruikt, kan dit in een globale variabele?
 -  if (!req.session.user) return res.redirect('/login') in 1 functie
@@ -318,12 +337,7 @@ Samen een standup gedaan, geschreven in de main wiki wat we allemaal moeten doen
 
 Even met Annabel het gehad over haar component en dat ze zich zorgen maakt om haar code. Maar ze doet het allemaal goed! Filter op de discovery page is helemaal perfect, op matchen lukte het niet zo goed. Maar had haar vertelt dat het gaat om wat je leert en niet wat je af maakt! <3
 
-Fout 3:
-<img width="1166" height="124" alt="image" src="https://github.com/user-attachments/assets/ef3a5e0d-8e1c-4acc-aa14-870935345c4a" />
-Laura had vanochtend connect-mango toegevoegd en vervolgens in main gemerged. Alleen dat vond de code niet zo leuk omdat er een unieke key werd verwacht met de naam user_id_1. Omdat deze nooit wordt opgehaald/niet bestaat werd deze altijd null. Wanneer er nog een sessie wordt opgeslagen als null, dan komt er een fout. 
 
-<img width="1820" height="526" alt="image" src="https://github.com/user-attachments/assets/76f14098-e001-434c-a3f4-045e76f892e2" />
-Ik wist niet zo goed 
 
 
 
