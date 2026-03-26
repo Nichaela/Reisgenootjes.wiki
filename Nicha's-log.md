@@ -337,6 +337,9 @@ Samen een standup gedaan, geschreven in de main wiki wat we allemaal moeten doen
 
 Even met Annabel het gehad over haar component en dat ze zich zorgen maakt om haar code. Maar ze doet het allemaal goed! Filter op de discovery page is helemaal perfect, op matchen lukte het niet zo goed. Maar had haar vertelt dat het gaat om wat je leert en niet wat je af maakt! <3
 
+### Update van packages
+<img width="619" height="637" alt="image" src="https://github.com/user-attachments/assets/0366b82e-2b61-4d68-ac24-e80f5a14bcc5" />
+
 
 
 
