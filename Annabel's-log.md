@@ -362,7 +362,7 @@ app.post('/set-preference', (req, res) => {
 
 En dan tenslotte staat hieronder de code die ervoor zorgt dat de gebruiker zijn voorkeur ziet verschijnen op de pagina. Deze code staat in de /matchen route. Wat er gebeurt: er wordt een variabele aangemaakt die kijkt of er een filter is geselecteerd, dan zie je de query (die gaat de match ophalen) waarin staat dat jij niet wordt laten zien en mensen die in de gezien map niet worden laten zien. Deze query was al geschreven door Stiene. Dan komt mijn code weer wat belangrijk is om de filter te laten werken, er staat: als er voorkeur is opgegeven dan: voeg aan query de voorkeur toe. Daarna wordt er op basis van die query een user gezocht.
 
-const voorkeur = req.session.genderPreference 
+```const voorkeur = req.session.genderPreference 
 
 const query = {
   _id: {
@@ -375,4 +375,4 @@ if (voorkeur) {
   query.gender = voorkeur
 }
 
-const matchUser = await users.findOne(query)
+const matchUser = await users.findOne(query)```
