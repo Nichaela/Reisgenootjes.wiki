@@ -336,6 +336,8 @@ Deze week hebben we als team gekeken naar wat we allemaal hebben gedaan deze afg
 
 Vandaag dacht ik leuk verder te gaan met de lijst die ik hierboven heb staan. Omdat ik nog de oude versie had van de code, ik zag bijvoorbeeld geen afbeeldingen op de match pagina, heb ik de main naar mijn branch gepulled. Dit ging wel goed, dacht ik, totdat ik zag dat mijn gender filter waar ik vorige week zo hard aan had gewerkt, verdwenen was. Na wat contact met de groep heb ik besloten om het weer opnieuw te proberen, uiteindelijk heb ik de filter zelfs nog iets kunnen verbeteren. In de volgende afbeelding zie je hoe de filter er nu uit ziet (zo zag hij er vorige week ook uit, want gelukkig was mijn css er nog wel), en daaronder staat de code die ik heb toegevoegd.
 
+Verder heb ik vandaag ook onze code gecontroleerd op fouten met eslint. Hier kwamen dezelfde 2 errors uit als een paar weken terug maar verder niks bijzonders gelukkig. Tenslotte heb ik al mijn veranderde code (voor de filter) naar de groep gestuurd zodat we samen allemaal de juiste code hebben. 
+
 | Hoe de filters er nu uitzien: | 
 |---------|
 | <img width="338" height="739" alt="Scherm­afbeelding 2026-03-30 om 13 57 56" src="https://github.com/user-attachments/assets/8ecc8a71-9d48-44f0-9cd9-c9712a64cf45" /> | 
@@ -384,4 +386,5 @@ if (voorkeur) {
 
 const matchUser = await users.findOne(query)
 ```
+
 
