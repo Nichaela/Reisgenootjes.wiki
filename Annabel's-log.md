@@ -291,8 +291,7 @@ HTML:
 
 SERVER:
 
-
-```app.get('/matchen', async (req, res) => {
+app.get('/matchen', async (req, res) => {
 
   try {
 
@@ -311,7 +310,7 @@ if (voorkeur) {
 }
 
 
-const matchUser = await users.findOne(query)```
+const matchUser = await users.findOne(query)
 
 Wat ik hier doe is: de genderPreference wordt opgehaald, ik zelf en users die al gezien zijn worden uitgesloten, alleen wanneer de gebruiker een voorkeur heeft gekozen wordt de voorkeur aan de query toegevoegd, tenslotte wordt er 1 user opgehaald. 
 
