@@ -290,7 +290,7 @@ HTML:
       </div>
 
 SERVER:
-
+```
 app.get('/matchen', async (req, res) => {
 
   try {
@@ -308,7 +308,7 @@ const query = {
 if (voorkeur) {
   query.gender = voorkeur
 }
-
+```
 
 const matchUser = await users.findOne(query)
 
