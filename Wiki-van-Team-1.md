@@ -77,6 +77,24 @@ Waar we naar hebben gekeken:
 Wat al gedaan is: 
 - bottom-nav weg bij login, register etc.
 
+Coding standards nagaan:
+We doen alles in het Engels
+Namen van variabelen en functies camel case - ditIsCamelCase
+CSS classes kebab case - dit-is-kebab-case
+File namen met kebab case - dit-is-kebab-case???
+Commentaar: boven is algemenere uitleg over het stukje code, ernaast is een genuanceerde uitleg over het stukje code.
+Arrow functions waar kan
+Geen puntkomma's ;
+1 witregel tussen de code, 5 witregels als het ergens anders over gaat
+Minimaal 2 reviews voor merging
+Hoe gitmessages opstellen? komt later
+Hoe heten de branchnames: letterlijk wat je aan het doen bent (login of zoeken)
+Bij reviewen van merge requests:
 
+
+en:
+
+Beroepstaken: Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
+Bewijslast: Performance, security, toegankelijkheid, coding standards, linters, visuele hiërarchie en consistentie, user interface principe
 
 
