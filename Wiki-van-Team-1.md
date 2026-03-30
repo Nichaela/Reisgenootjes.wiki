@@ -57,15 +57,15 @@ Roos en Nicha door de code gaan om te evalueren wat er nog gedaan moet worden, k
 - **Post maken:** Je kan een reis in het verleden maken die eindigd in het verdere verleden. Je kan alles leeg laten in de form, belangrijke input types wel moeten, niet met 0 personen een post kunnen maken.
 - **Filter:** Doet het goed, Annabel gaat nog de gender filter toevoegen
 - **Profiel:** Foto's uit de database doen het, logout optie mooier, logout route naar welkom ipv login
-- **Chatroom:** Naam veranderen naar "chat. Goede profielfoto's toevoegen, niet alle gebruikers zien alleen waarmee je een gesprek hebt, en laatste bericht tonen, bij nieuwe match de nieuwe matches zien 
+- **Chatroom:** Naam routes veranderen naar chat. Goede profielfoto's toevoegen, niet alle gebruikers zien alleen waarmee je een gesprek hebt, en laatste bericht tonen, bij nieuwe match de nieuwe matches zien 
 - **Chat-channel:** Naam veranderen naar "chatroom", terug knop, styling, 
 - **Matchen:** Wanneer er een match is dan een popup geven dat er een match is! en dat je nu kan chatten.
 - **Login**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen
 - **Register**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen, herhaal wachtwoord error voor niet hetzelfde wachtwoord, wachtwoord voorwaarden inzetten, bij tweede stap gaat die terug naar welkom i.p.v. vorige stap
 
 Waar we naar hebben gekeken:
-- css samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle css in 1 bestand te hebben)
-- Hebben alle js bestanden in 1 mapje gezet ipv de 3 mapjes die bestonden
+- CSS samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle CSS in 1 bestand te hebben)
+- Hebben alle JS bestanden in 1 mapje gezet i.p.v. de 3 mapjes die bestonden
 - Pijltje terug naar de vorige stap in register
 - Nav-bar moet active states hebben
 - Header gemaakt zodat overal de h1 en eventuele knoppen het zelfde eruit zien
@@ -76,3 +76,7 @@ Waar we naar hebben gekeken:
 
 Wat al gedaan is: 
 - bottom-nav weg bij login, register etc.
+
+
+
+
