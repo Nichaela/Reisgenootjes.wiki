@@ -324,6 +324,44 @@ Nu dat ik eindelijk klaar ben met deze filters, kan ik nu bezig gaan met de afro
 * De design rationale opstarten;
 * De Readme bijwerken.
 
+## Donderdag 
+
+Vandaag heb ik iets nieuws gemaakt: een zoekbalk op de discover pagina. Hiervoor heb ik list.js geprobeerd te gebruiken, maar dit kwam niet goed van pas. Ik heb een van de tutorials bekeken, maar daar zag ik dat de lijsten waarin wordt gezocht, al bestaande lijsten waren in de html. Op de discover pagina staat een lijst maar deze wordt uit de database gehaald, niet uit de html. Om hier een zoekbalk voor te maken heb ik een heel klein stukje html geschreven, een beetje css voor de vormgeving en wat javascript. Hieronder staat de html en javascript. In de html heb ik een input veld gemaakt voor de zoekbalk en een div die zichtbaar is als er geen resultaten zijn. 
+
+<div class="search">
+    <input id="searchInput" type="text" placeholder="Zoek op titel of locatie..." />
+</div>
+
+<div id="noResults" style="display:none;">
+  <p>Geen resultaten gevonden</p>
+  <img src="/img/404.svg" alt="">
+</div>
+
+In de javascript staat: de gebruiker zoekt iets in de zoekbalk, de titel of locatie van een post wordt in lowercase gezet, als zoekterm voorkomt in wat de gebruiker typt, dan wordt de post zichtbaar. Tenslotte wordt er gecontroleerd of er resultaten zijn door de laatste check (eerdere function).
+
+```
+const searchInput = document.getElementById("searchInput")
+const reizen = document.querySelectorAll(".reizen li")
+const noResults = document.getElementById("noResults") // het element voor de boodschap
+
+searchInput?.addEventListener("input", (event) => { // is er input door de gebruiker, dan het volgende event
+  const zoekTerm = event.target.value.toLowerCase() // gebruiker kan in zowel lower als uppercase typen
+
+  reizen.forEach(li => {
+    const titel = li.querySelector(".post-title")?.textContent.toLowerCase() || "" // Haalt de titel op en maakt er kleinletters van OF lege string om fout te voorkomen
+    const locatie = li.querySelector(".post-location")?.textContent.toLowerCase() || "" //Hetzelde geldt voor locatie
+
+    if (titel.includes(zoekTerm) || locatie.includes(zoekTerm)) { // Als titel of locatie zoekterm bevat
+      li.style.display = "block" //Toon
+    } else {
+      li.style.display = "none" //Verberg
+    }
+  })
+
+  checkNoResults() //laatste check of er resultaten zijn
+});
+```
+
 ### Competentie van de week
 
 *Evalueren*
