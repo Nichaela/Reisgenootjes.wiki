@@ -271,7 +271,7 @@ Ik snapte helemaal niks van deze code en ik vond het extreem veel voor iets klei
 
 Ik heb uiteindelijk een apart javascript bestand gemaakt voor deze matching pagina maar dit maakte alles erger, mijn andere filter menu deed het onderhand ook niet meer. Dus nu had ik code die ik niet begreep, wat veel te veel was dan nodig en een filter op een andere pagina die het niet meer doet. Toen heb ik besloten dat ik alles opnieuw wilde doen, dus heb ik verwijderd wat ik had toegevoegd, ook zodat er later geen verwarring was over deze code. 
 
-Uiteindelijk heb ik besloten dat ik het ga houden bij de radio buttons. Deze ga ik bovenaan de pagina zetten en net zo stylen als de filterknoppen op de andere pagina. En wanneer er geen users meer zijn om te laten zien, dan verdwijnen de knoppen weer. Aan het einde van de dag was het eindelijk gelukt: ik heb een gender filter. De code die ik heb gebruikt zet ik hieronder neer en leg ik uit.
+Uiteindelijk heb ik besloten dat ik het ga houden bij de radio buttons. Deze ga ik bovenaan de pagina zetten en net zo stylen als de filterknoppen op de andere pagina. En wanneer er geen users meer zijn om te laten zien, dan verdwijnen de knoppen weer. Wat ik wel erg jammer vind, is dat de leeftijd slider momenteel niet meer bestaat. Hij stond namelijk op de matchen pagina in het filter menu. Ik vond hem wel erg leuk dus misschien kan ik hem nog ergens anders neerzetten als er tijd voor is. Aan het einde van de dag was het eindelijk gelukt: ik heb een gender filter. De code die ik heb gebruikt zet ik hieronder neer en leg ik uit.
 
 
 HTML:
@@ -325,3 +325,54 @@ Nu dat ik eindelijk klaar ben met deze filters, kan ik nu bezig gaan met de afro
 * De design rationale opstarten;
 * De Readme bijwerken.
 
+## Week 8
+
+## Maandag
+
+Vandaag dacht ik leuk verder te gaan met de lijst die ik hierboven heb staan. Omdat ik nog de oude versie had van de code, ik zag bijvoorbeeld geen afbeeldingen op de match pagina, heb ik de main naar mijn branch gepulled. Dit ging wel goed, dacht ik, totdat ik zag dat mijn gender filter waar ik vorige week zo hard aan had gewerkt, verdwenen was. Na wat contact met de groep heb ik besloten om het weer opnieuw te proberen, uiteindelijk heb ik de filter zelfs nog iets kunnen verbeteren. In de volgende afbeelding zie je hoe de filter er nu uit ziet (zo zag hij er vorige week ook uit, want gelukkig was mijn css er nog wel), en daaronder staat de code die ik heb toegevoegd.
+
+| Hoe de filters er nu uitzien: | 
+|---------|
+| <img width="338" height="739" alt="Scherm­afbeelding 2026-03-30 om 13 57 56" src="https://github.com/user-attachments/assets/8ecc8a71-9d48-44f0-9cd9-c9712a64cf45" /> | 
+
+De volgende lap tekst is de code van de huidige matchen.ejs file. Deze code heeft een form met een action genaamd 'set-preference' die refereert naar een route die ik heb toegevoegd aan de server die hieronder staat. Vorige week was de code heel anders: ik had alleen een form die verbonden was met de like/dislike button via een id. Wanneer de gebruiker dan op de like of dislike button klikte, dan was de volgende persoon iemand die paste bij de opgegeven voorkeur. In deze nieuwe code die ik vandaag geschreven heb, heeft het form een eigen action en wordt het formulier gesubmit zodra er iets wordt veranderd (dus wanneer het input veld wordt geselecteerd), wanneer dit gebeurt dan ververst de pagina en krijgt de gebruiker zijn of haar voorkeur te zien. Onder deze code staat de code die ik heb toegevoegd aan de server.
+
+<div class="voorkeur-buttons">
+            <form action="/set-preference" method="POST">
+          
+              <input type="radio" id="man" name="genderPreference" value="man" onchange="this.form.submit()">
+              <label for="man">Man</label>
+          
+              <input type="radio" id="vrouw" name="genderPreference" value="vrouw" onchange="this.form.submit()">
+              <label for="vrouw">Vrouw</label>
+          
+              <input type="radio" id="anders" name="genderPreference" value="anders" onchange="this.form.submit()">
+              <label for="anders">Anders</label>
+          
+            </form>
+          </div>
+
+
+Hieronder zie je wat ik heb toegevoegd aan de server. Wat hier gebeurt: wanneer het formulier van hierboven wordt verstuurd naar de server, de waarde (man, vrouw, anders) wordt opgeslagen in de session en dan de pagina ververst.  
+
+app.post('/set-preference', (req, res) => {
+  req.session.genderPreference = req.body.genderPreference
+  res.redirect('/matchen')
+})
+
+En dan tenslotte staat hieronder de code die ervoor zorgt dat de gebruiker zijn voorkeur ziet verschijnen op de pagina. Deze code staat in de /matchen route. Wat er gebeurt: er wordt een variabele aangemaakt die kijkt of er een filter is geselecteerd, dan zie je de query (die gaat de match ophalen) waarin staat dat jij niet wordt laten zien en mensen die in de gezien map niet worden laten zien. Deze query was al geschreven door Stiene. Dan komt mijn code weer wat belangrijk is om de filter te laten werken, er staat: als er voorkeur is opgegeven dan: voeg aan query de voorkeur toe. Daarna wordt er op basis van die query een user gezocht.
+
+const voorkeur = req.session.genderPreference 
+
+const query = {
+  _id: {
+    $ne: mijnId,
+    $nin: req.session.gezien.map(id => new ObjectId(id))
+  }
+}
+
+if (voorkeur) {
+  query.gender = voorkeur
+}
+
+const matchUser = await users.findOne(query)
