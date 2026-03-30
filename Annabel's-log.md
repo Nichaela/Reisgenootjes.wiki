@@ -336,7 +336,13 @@ Deze week hebben we als team gekeken naar wat we allemaal hebben gedaan deze afg
 
 Vandaag dacht ik leuk verder te gaan met de lijst die ik hierboven heb staan. Omdat ik nog de oude versie had van de code, ik zag bijvoorbeeld geen afbeeldingen op de match pagina, heb ik de main naar mijn branch gepulled. Dit ging wel goed, dacht ik, totdat ik zag dat mijn gender filter waar ik vorige week zo hard aan had gewerkt, verdwenen was. Na wat contact met de groep heb ik besloten om het weer opnieuw te proberen, uiteindelijk heb ik de filter zelfs nog iets kunnen verbeteren. In de volgende afbeelding zie je hoe de filter er nu uit ziet (zo zag hij er vorige week ook uit, want gelukkig was mijn css er nog wel), en daaronder staat de code die ik heb toegevoegd.
 
-Verder heb ik vandaag ook onze code gecontroleerd op fouten met eslint. Hier kwamen dezelfde 2 errors uit als een paar weken terug maar verder niks bijzonders gelukkig. Tenslotte heb ik al mijn veranderde code (voor de filter) naar de groep gestuurd zodat we samen allemaal de juiste code hebben. 
+Verder heb ik vandaag ook onze code gecontroleerd op fouten met eslint. Hier kwamen dezelfde 2 errors uit als een paar weken terug maar verder niks bijzonders gelukkig. Ook heb ik al mijn veranderde code (voor de filter) naar de groep gestuurd zodat we samen allemaal de juiste code hebben. Tenslotte heb ik nog een lijst opgesteld van vragen voor mijn groepje die ik morgen ga stellen: 
+- Waarom ‘match’ altijd oranje in nav
+- Chatroom nog beetje leeg en niet af denk ik?
+- Misschien van de bovenste gedeelte van elke pagina waar h1 staat, een witte achtergrond geven en sticky/fixed maken zodat als je scrollt het in beeld blijft
+- Op profiel krijg je error als je op een reis klikt
+- Geen terug knop als je bij reis kijkt op discover
+- Hoe post verwijderen? Je kan ook heel makkelijk een post aanmaken zonder iets te selecteren. Misschien required toevoegen aan form?
 
 | Hoe de filters er nu uitzien: | 
 |---------|
