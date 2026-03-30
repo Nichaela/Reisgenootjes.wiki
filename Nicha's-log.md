@@ -347,6 +347,26 @@ Styling
 terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat geprobeerd om de input container onderaan te krijgen, om een of andere manier moest dat recht boven de navigatie menu komen zonder dat er gescrolt moet worden en dat het onder de navigatie verdwijnt. Simpelweg heights geven en position absolute geven hielp niet. Chatgpt vertelde me vervolgens dat
 
 
+# Week 8
+
+## Plan 
+1. Profielfoto's in chatroom
+2. Styling chat
+3. alleen matches in chat laten zien
+
+Geleerd
+dat je nog zelf het pad naar uploads moet schrijven, het is niet direct een link naar de database. Ik weet soms even niet wat rechtstreeks uit de database komt en wat lokaal. Als ik de foto van een user wil moet het wel lokaal maar ga je wel via de database na welke foto opgehaald moet worden.
+"/uploads/<%= otherUser.profileImg %>"
+
+<img width="381" height="813" alt="image" src="https://github.com/user-attachments/assets/40d47f2a-8988-4b73-bf71-96e9d3ae9115" />
+
+Nu gematchte users ophalen. Om dat te kunnen doen moet ik de logica begrijpen van de likes post van Stiene. 
+
+In matchen.ejs wordt er gepost van een formulier naar likes. Waar er wordt opgeslagen wie er gezien is en wie er geliket is. 
+
+In chatroom route ophalen wie de ingelogde user is en met wie deze user matches heeft d.m.v. nagaan of ze allebei elkaar een like hebben gegeven. 
+
+
 
 
 
