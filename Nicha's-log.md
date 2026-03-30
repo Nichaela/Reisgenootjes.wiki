@@ -183,6 +183,9 @@ De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte om
 
 Huisstijl toegevoegd aan de CSS.
 Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
+<img width="853" height="252" alt="image" src="https://github.com/user-attachments/assets/6014a0ad-3961-4456-a3e2-ea37fc8c4bae" />
+<img width="626" height="687" alt="image" src="https://github.com/user-attachments/assets/3bd14077-efae-4516-9fe6-629fd17965d4" />
+
 
 # Week 4
 ## Plan
@@ -340,6 +343,8 @@ Even met Annabel het gehad over haar component en dat ze zich zorgen maakt om ha
 ### Update van packages
 <img width="619" height="637" alt="image" src="https://github.com/user-attachments/assets/0366b82e-2b61-4d68-ac24-e80f5a14bcc5" />
 
+Styling
+terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat geprobeerd om de input container onderaan te krijgen, om een of andere manier moest dat recht boven de navigatie menu komen zonder dat er gescrolt moet worden en dat het onder de navigatie verdwijnt. Simpelweg heights geven en position absolute geven hielp niet. Chatgpt vertelde me vervolgens dat
 
 
 
