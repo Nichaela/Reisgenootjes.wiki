@@ -197,7 +197,7 @@ Vandaag ben ik begonnen met het filter menu aan de matching pagina toe te voegen
 
 *Vakkundig en onderzoekend ontwerpen*
 
-In ons groepje hebben we samen bepaald wie zich gaat bezighouden met welke taken. Nicha en ik hebben de standaarden opgesteld en hier hebben we met ons groepje de uiteindelijke beslissingen over genomen, Nicha wilde zich gaan richten op security, Stiene op de liscense van dit project en ik op het toepassen van ESlint. Ik kan niet voor de anderen spreken maar ik ben deze week bezig geweest met het installeren en gebruiken van ESlint. Dit leek erg intimiderend maar het was eigenlijk best simpel en heel erg handig.
+In ons groepje hebben we samen bepaald wie zich gaat bezighouden met welke taken. Nicha en ik hebben de standaarden opgesteld en hier hebben we met ons groepje de uiteindelijke beslissingen over genomen, Nicha wilde zich gaan richten op security, Stiene op de liscense van dit project en ik op het toepassen van ESlint. Ik kan niet voor de anderen spreken maar ik ben deze week bezig geweest met het installeren en gebruiken van ESlint. Dit leek erg intimiderend maar het was eigenlijk best simpel en heel erg handig. 
 
 ## Week 7
 
