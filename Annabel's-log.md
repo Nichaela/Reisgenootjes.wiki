@@ -308,9 +308,9 @@ const query = {
 if (voorkeur) {
   query.gender = voorkeur
 }
-```
 
 const matchUser = await users.findOne(query)
+```
 
 Wat ik hier doe is: de genderPreference wordt opgehaald, ik zelf en users die al gezien zijn worden uitgesloten, alleen wanneer de gebruiker een voorkeur heeft gekozen wordt de voorkeur aan de query toegevoegd, tenslotte wordt er 1 user opgehaald. 
 
@@ -323,6 +323,12 @@ Nu dat ik eindelijk klaar ben met deze filters, kan ik nu bezig gaan met de afro
 * Eslint toepassen op de main;
 * De design rationale opstarten;
 * De Readme bijwerken.
+
+### Competentie van de week
+
+*Evalueren*
+
+Deze week hebben we als team gekeken naar wat we allemaal hebben gedaan deze afgelopen weken, en wat we nog gaan doen. Dit deden we met een lijst van taken en met kleurtjes gaven we aan wie wat heeft gedaan en gaat doen. Wat bij ons groepje miste was een sessie waar we echt feedback gaven op elkaars werk. Wat bij ons ook weinig voorkwam was het geven van reviews op merges, wat erg belangrijk is. Sinds we van Ivo als feedback kregen om dit meer te doen, doen we dit ook. Het is nog steeds niet zoveel als zou moeten, maar we proberen er wel aan te denken. Verder kon ik goed op papier zien dat ik al een hoop gedaan had, zoals: iets nieuws uitproberen zoals Eslint, backend en 
 
 ## Week 8
 
@@ -378,3 +384,4 @@ if (voorkeur) {
 
 const matchUser = await users.findOne(query)
 ```
+
