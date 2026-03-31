@@ -168,25 +168,32 @@ De volgende stap in ons project was het verdelen van de schermen onder de teamle
 
 **Week 7**
 We hebben even samen gekeken naar waar iedereen mee bezig was, wat die heeft gedaan en wat we nog moeten doen. De deadline komt namelijk steeds dichterbij en het is goed om op tijd even een kleine inventarisatie te maken.
-Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de stijl en logo gemaakt, en de backend gekoppeld aan beide pagina's. Nu rest enkel nog even wat positioning van buttons en de foto's ophalen vanuit de database zodat die ook zichtbaar worden op de pagina. 
+Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de stijl en logo gemaakt, en de backend gekoppeld aan beide pagina's. Nu rest enkel nog even wat positioning van buttons en de foto's ophalen vanuit de database zodat die ook zichtbaar worden op de pagina.
 
+**Week 8**
+We hebben een lijst gemaakt met standaarden en alles om onze app langs te leggen. Er kwamen nog wat punten naar boven die we nog even moesten checken. Deze hebben we verdeeld over het team.
 
 ***
-
 
 # 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
 **standaarden en linters**
+In week 8 had ik eindelijk een idee van wat linters nu precies is. Een linter is een soort tool die je code automatisch controleert op fouten en stijlproblemen. Denk aan ontbrekende puntkomma's, verkeerde inspringing of variabelen die je aanmaakt maar nooit gebruikt. Het helpt om de code consistent en netjes te houden, zeker als je met een team werkt.
+Voor ons groepje had Annabel de linter al aangemaakt, maar er stond nog niet veel in. Ik heb onderzocht welke regels er nog aan toegevoegd konden worden om de code strakker te maken. Denk bijvoorbeeld aan regels die afdwingen dat je altijd const of let gebruikt in plaats van var, of dat je geen console.logs laat staan in de uiteindelijke code:
+
 
 **performance**
+De performance van onze site is goed. Hij laadt snel doordat afbeeldingen via Multer geoptimaliseerd worden opgeslagen en we geen onnodige scripts inladen. Dit heb ik gecontroleerd via Lighthouse in de browser, een tool die je een score geeft op snelheid, toegankelijkheid en meer.
 
 **toegankelijkheid**
+Ik heb in week 8 de oranje voor de tekst iets donkerder gemaakt zodat het beter leesbaar is. Dit heb ik gecheckt met een contrastchecker
+
 
 **License**
 In het groepje was ik verantwoordelijk voor de juiste license. Ik heb eerst onderzocht welke licenses er zijn en wat voor ons relevant is.
 
-Mijn teamgenoot Nicha wilde liever een uitgebreidere license, omdat ze bang was dat iemand zomaar met onze code aan de haal zou gaan. Dat is een goed punt, maar na wat onderzoek ben ik tot de conclusie gekomen dat een strengere license voor ons project niet perse de oplossing is.
+Nicha wilde eigenlijk liever een uitgebreidere license, omdat ze bang was dat iemand zomaar met onze code aan de haal zou gaan. Dat is een goed punt, maar na wat onderzoek ben ik tot de conclusie gekomen dat een strengere license voor ons project niet perse de oplossing is.
 
 Een uitgebreide license zoals de GPL zou een beetje overbodig zijn. GPL is eigenlijk bedoeld voor grote projecten waarbij je echt wil afdwingen dat iedereen die jouw code gebruikt, zijn eigen code ook open source moet maken. Die bescherming is voor een lokaal schoolproject niet nodig.
 
