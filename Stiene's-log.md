@@ -151,6 +151,7 @@ Roos, Nicha en ik hebben op donderdag even de server doorgelopen om deze op te s
 
 **Week 7**
 We hebben als feedback gekregen dat we de pull requests meer met elkaar via Github moeten doen. Dus nu assign ik bij grote veranderingen een teamlid en kijken we er even goed samen naar maar is dat ook zichtbaar in Github en kunnen we het makkelijk terug vinden als er iets mis gaat. Dit blijkt ook handig omdat de server.js steeds langer en gecompliceerder aan het worden is.
+<img width="1321" height="942" alt="Scherm­afbeelding 2026-03-19 om 14 54 25" src="https://github.com/user-attachments/assets/f55f65ff-cfa8-43a0-8ce2-af8f033ae196" />
 
 Ik ben niet de beste in mooie nette css schrijven. (Ik ben daar ongeduldig mee en ik wil gewoon dat het er mooi uit ziet) Dat weet ik van mezelf dus heb ik Nicha en Roos gevraagd of ze die even konden nalopen, omdat ik weet dat zij hier wel netjes en contentieus in zijn:)
 
@@ -172,6 +173,8 @@ Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de
 
 **Week 8**
 We hebben een lijst gemaakt met standaarden en alles om onze app langs te leggen. Er kwamen nog wat punten naar boven die we nog even moesten checken. Deze hebben we verdeeld over het team.
+<img width="620" height="715" alt="Scherm­afbeelding 2026-03-30 om 14 35 22" src="https://github.com/user-attachments/assets/987fc2f3-5f8c-403a-b6b5-2a32287fc83f" />
+
 
 ***
 
@@ -184,10 +187,14 @@ Voor ons groepje had Annabel de linter al aangemaakt, maar er stond nog niet vee
 
 
 **performance**
-De performance van onze site is goed. Hij laadt snel doordat afbeeldingen via Multer geoptimaliseerd worden opgeslagen en we geen onnodige scripts inladen. Dit heb ik gecontroleerd via Lighthouse in de browser, een tool die je een score geeft op snelheid, toegankelijkheid en meer.
+De performance van onze site is wel prima. Hij laadt snel doordat afbeeldingen via Multer geoptimaliseerd worden opgeslagen en we geen onnodige scripts inladen. Dit heb ik gecontroleerd via Lighthouse in de browser.
+<img width="867" height="528" alt="Scherm­afbeelding 2026-03-31 om 15 15 39" src="https://github.com/user-attachments/assets/d67897ea-4fe1-4087-9d50-669a03148a83" />
+
 
 **toegankelijkheid**
-Ik heb in week 8 de oranje voor de tekst iets donkerder gemaakt zodat het beter leesbaar is. Dit heb ik gecheckt met een contrastchecker
+In week 8 zag ik dat de oranje tekstkleur te licht was en daardoor slecht leesbaar. Ik heb de kleur iets donkerder gemaakt en dit gecontroleerd via een contrastchecker. Daarmee voldoet de tekst nu aan de WCAG-norm.
+<img width="1234" height="453" alt="Scherm­afbeelding 2026-03-31 om 14 17 47" src="https://github.com/user-attachments/assets/fa229fad-daf9-4519-bb62-5346b455f5ea" />
+<img width="373" height="521" alt="Scherm­afbeelding 2026-03-31 om 14 17 35" src="https://github.com/user-attachments/assets/ea68c163-8af8-4a6f-a365-e4b1fbc7280f" />
 
 
 **License**
@@ -200,6 +207,7 @@ Een uitgebreide license zoals de GPL zou een beetje overbodig zijn. GPL is eigen
 Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekent dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
 
 Uiteindelijk heb ik gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Belangrijk voor Nicha's punt: MIT vereist wel dat de originele license en de namen van de makers altijd meegeleverd worden als iemand de code gebruikt of verspreidt. Iemand kan dus niet zomaar claimen dat het zijn eigen werk is. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 verder niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
+<img width="1004" height="918" alt="Scherm­afbeelding 2026-03-23 om 10 34 25" src="https://github.com/user-attachments/assets/2e24dc5d-af35-41d1-83ca-b187b778884b" />
 
 
 ***
