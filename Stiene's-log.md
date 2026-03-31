@@ -12,6 +12,13 @@ Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar he
 GitHub is de plek waar je je code opslaat en samenwerkt met je team. Je werkt niet direct in de hoofdcode(main), maar in een soort eigen kopie van het project. Zo is alles redelijk overzichtelijk en kun je fouten maken zonder dat het de rest kapotmaakt.
 * Maak een repository aan of clone een bestaande met git clone 
 * Werk lokaal, sla op met git add, git commit -m 'beschrijving' en dan git push
+ 
+**Merge conflicts**
+Waar ontstaan merge conflicts?
+Meestal bij het pull request mergen in GitHub
+Of bij git pull in VScode GitHub laat het ook zien met een melding:
+"This branch has conflicts that must be resolved"
+Dan moet je het bestand aanpassen en opnieuw committen.
 
 **een pull request**
 Hoe ik het begrijp is dat je aan je eigen stukje code, in je eigen branch werkt. Bijvoorbeeld de filter functie. Als je deze wilt toevoegen aan de main, dus de algehele code waar je met je team aan werkt doe je een pull request om hem samen te voegen. Jijzelf of je team genoten kunnen er dan naar kijken en evt handmatig mergen als er merg conflicten ontstaan. Hier in moet je goed opletten en is het belangrijk dat je goed overlegd met je team. Wat we tijdens het project merkten is dat als je overal veilig 'keep both changes' doet je bestand heel snel rommelig wordt dus het is goed om te kijken wel stuk code nieuwer is, die van jouw(Accept Current Change) of die al bestond(Accept Incoming Change)
@@ -52,8 +59,19 @@ Een library is kant-en-klare code van iemand anders die je in je eigen project k
 Wanneer iemand een foto uploadt via een formulier, stuurt de browser die afbeelding op een speciale manier mee. De server begrijpt dat niet zomaar, daar heb je Multer voor nodig. Multer vangt de afbeelding op, slaat hem op en geeft je de bestandsnaam terug zodat je die kunt bewaren.
 In onze app kun je dit vinden bij het aanmaken van een profiel. Hier kunnen gebruikers een foto uploaden. Op de matchingpagina haal je vervolgens de profielen op uit de database, inclusief die bestandsnaam, en gebruik je die om de bijbehorende foto te tonen bij elke mogelijke match. Ik gebruik het dus enkel om foto's eigenlijk op te halen. Laura heeft Multer verder aangemaakt in de back-end dus ik heb alleen dit toegevoegd in de server om de foto's daadwerkelijk te kunnen zien:
 
+**Security**
+In ons project hebben we een aantal dingen toegepast om de app veiliger te maken. Zo worden wachtwoorden niet zomaar opgeslagen in de database, maar eerst versleuteld met bcrypt. Daarnaast checken we bij elke pagina die alleen voor ingelogde gebruikers bedoeld is of er daadwerkelijk iemand ingelogd is, via een sesssiecheck.
+
+**Routers en MVC's**
+Met routers splits je je routes op in losse bestanden, bijvoorbeeld één bestand voor alles rondom gebruikers en één voor reizen. Die koppel je dan aan je hoofdserver. Zo blijft server.js kort en overzichtelijk.
+MVC staat voor Model, View, Controller en is een manier om je code op te splitsen in drie lagen. Het model regelt alles met de database, de view is je template die de gebruiker ziet, en de controller zit daar tussenin en regelt de logica. Dat maakt je code makkelijker te lezen, aan te passen en uit te breiden.
+We hebben dit uiteindelijk niet toegepast, maar achteraf als we meer tijd hadden gehad en dit eerder hadden geleerd konden we het zeker goed gebruiken omdat server.js aan het einde behoorlijk lang was geworden en het steeds spannender werd om te mergen.
 
 Verder zijn dit wat aantekeningen die ik tijdens de les gemaakt heb weet niet of het duidelijk is maar het heeft me wel geholpen om de abstracte logica van dit vak eigen te maken en uiteindelijk mee te werken voor het project:
+![IMG_0713](https://github.com/user-attachments/assets/7d3130c0-797d-492e-80d3-2cec5efbf5d5)
+![IMG_0714](https://github.com/user-attachments/assets/b9128439-7aba-4760-8105-f6a71fcaee11)
+![IMG_0715](https://github.com/user-attachments/assets/a7b46d88-5cdc-4314-b4cb-bd64c3bac112)
+![IMG_0716](https://github.com/user-attachments/assets/acc583a5-8ffa-4fc1-be42-8d7e74c8db31)
 
 
 ***
@@ -183,7 +201,7 @@ We hebben een lijst gemaakt met standaarden en alles om onze app langs te leggen
 
 **standaarden en linters**
 In week 8 had ik eindelijk een idee van wat linters nu precies is. Een linter is een soort tool die je code automatisch controleert op fouten en stijlproblemen. Denk aan ontbrekende puntkomma's, verkeerde inspringing of variabelen die je aanmaakt maar nooit gebruikt. Het helpt om de code consistent en netjes te houden, zeker als je met een team werkt.
-Voor ons groepje had Annabel de linter al aangemaakt, maar er stond nog niet veel in. Ik heb onderzocht welke regels er nog aan toegevoegd konden worden om de code strakker te maken. Denk bijvoorbeeld aan regels die afdwingen dat je altijd const of let gebruikt in plaats van var, of dat je geen console.logs laat staan in de uiteindelijke code:
+Voor ons groepje had Annabel de linter al aangemaakt, maar er stond nog niet veel in. Ik heb onderzocht welke regels er nog aan toegevoegd zouden kunnen worden om de code strakker te maken. 
 
 
 **performance**
@@ -212,60 +230,15 @@ Uiteindelijk heb ik gekozen voor MIT. Deze license wordt wereldwijd het meest ge
 
 ***
 
-
-### Een pull request uitvoeren
-1. Je maakt een branch in VScode: Open je project in VS Code
-- Linksonder zie je je huidige branch staan (bijv. main), klik daarop
-- Klik op Create new branch
-- Geef een naam, bijv: header
-
-2. Je maakt wijzigingen in je HTMLbestand in VScode
-
-3. Je commit je wijzigingen
-- Klik links op het Source Control icon, dat vertakkings-icoontje 
-- Je ziet je gewijzigde bestanden
-- Bovenaan zie je een tekstveld: Message
-- Typ bijv: header aangepast
-
-4. Je pusht naar GitHub
-- Na je eerste commit zie je bovenin vaak een blauwe knop: Publish Branch, klik daarop
-
-5. Je klikt op New Pull Request
-- Dit doe je op de GitHub website
-- Bovenin de repo zie je nu vaak automatisch: feature-header had recent pushes
-- Klik op: Compare & pull request
-
-6. review fase
-- weer op github
-- Je ziet nu:
-Wat je hebt aangepast
-Rood = verwijderd
-Groen = toegevoegd
-Hier kan iemand:
-Commentaar geven
-Changes aanvragen
-Goedkeuren
-
-7. Merge de branch in main
-- Dit doe je op GitHub
-- Als alles goed is: Scroll naar beneden en klik op: Merge pull request
-- Klik nogmaals: Confirm merge
-
-8. Even opruimen
-- Na het mergen: Terug naar VS Code
-- Ga terug naar main: Klik linksonder op branch naam → kies main
-
-**Merge conflicts**
-Waar ontstaan merge conflicts?
-Meestal bij het pull request mergen in GitHub
-Of bij git pull in VScode GitHub laat het ook zien met een melding:
-"This branch has conflicts that must be resolved"
-Dan moet je het bestand aanpassen en opnieuw committen.
-
 # Bronnen
 
 https://stackoverflow.com/questions/65744362/how-to-align-icon-to-left-and-text-to-the-right-of-it
 https://fossa.com/blog/open-source-licenses-101-apache-license-2-0/
 https://accessibleweb.com/color-contrast-checker/
 https://cmdmethods.nl/
+https://www.sonarsource.com/resources/library/linter/
+https://www.npmjs.com/
+https://www.youtube.com/watch?v=nCKdihvneS0
+https://www.youtube.com/watch?v=1m4RRnu7sY4
+https://www.youtube.com/watch?v=FDXSgyDGmho
 ***
