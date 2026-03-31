@@ -2,8 +2,7 @@
 Tijdens dit project heb ik me niet alleen op front-end verder ontwikkeld maar heb me ook gefocust op back-end. Iedereen week leerden ik nieuwe termen, begrippen en workflows en maakten deze eigen. De voortgang hiervan vind je terug in deze wiki. De ontwikkelingen en bewijslast staan per competentie beschreven en de bronnen die ik heb gebruikt staan onderaan. 
 
 
-
-
+***
 
 
 # 1. Oriënteren en begrijpen
@@ -36,15 +35,29 @@ Hieronder heb ik dit toegepast in het project
 <img width="609" height="493" alt="Scherm­afbeelding 2026-03-18 om 15 13 16" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" />
 
 **NodeJS en Templates**
+Normaal draait JavaScript alleen in de browser. Met Node.js kun je JavaScript ook op je computer of server draaien, dus buiten de browser. 
+Op die manier kan je een server bouwen die verzoeken van gebruikers ontvangt en beantwoordt. Templates zijn HTML-bestanden met lege plekken erin, die je met echte data vanuit je server kunt opvullen voordat de pagina naar de browser wordt gestuurd.
+Die templates hebben een bepaalde structuur:
+<% %> — voert JavaScript uit, maar laat niets zien op de pagina. Gebruik je voor loops en if-statements.
+<%= %> — voert JavaScript uit én laat het resultaat zien op de pagina.
+<%- %> — zelfde als die eerste maar dan zonder de HTML te escapen. Gebruik je als je HTML wilt invoegen, bijvoorbeeld vanuit een andere EJS-bestand. (include)
 
 **MongoDB**
+MongoDB is een database waar je data in opslaat, maar dan niet in rijen en kolommen zoals Excel, maar als losse documenten die op JSON lijken. Dat werkt fijn samen met JavaScript omdat de data al in hetzelfde formaat is. Via Mongoose geef je aan hoe zo'n document eruit moet zien.
 
 **Libraries en ListJS**
+Een library is kant-en-klare code van iemand anders die je in je eigen project kunt gebruiken, zodat je dingen niet zelf hoeft te bouwen. List.js is zo'n library. Super handig alleen heb ik het niet gebruikt in dit project want ik kwam er net te laat achter dat dat ook nog kon. Wel heb ik me er even in verdiept voor het geval dat ik in de toekomst nog een matching pagina zou maken. Ik zou dan Match.js kunnen gebruiken. Die berekend de score tussen twee gebruikers op basis van gedeelde interesses of bestemmingen. Stond gewoon op NPM dus ook niet eens zo moeilijk:)
 
 **Multer**
+Wanneer iemand een foto uploadt via een formulier, stuurt de browser die afbeelding op een speciale manier mee. De server begrijpt dat niet zomaar, daar heb je Multer voor nodig. Multer vangt de afbeelding op, slaat hem op en geeft je de bestandsnaam terug zodat je die kunt bewaren.
+In onze app kun je dit vinden bij het aanmaken van een profiel. Hier kunnen gebruikers een foto uploaden. Op de matchingpagina haal je vervolgens de profielen op uit de database, inclusief die bestandsnaam, en gebruik je die om de bijbehorende foto te tonen bij elke mogelijke match. Ik gebruik het dus enkel om foto's eigenlijk op te halen. Laura heeft Multer verder aangemaakt in de back-end dus ik heb alleen dit toegevoegd in de server om de foto's daadwerkelijk te kunnen zien:
 
 
 Verder zijn dit wat aantekeningen die ik tijdens de les gemaakt heb weet niet of het duidelijk is maar het heeft me wel geholpen om de abstracte logica van dit vak eigen te maken en uiteindelijk mee te werken voor het project:
+
+
+***
+
 
 # 2. Conceptualiseren & verbeelden
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
@@ -63,10 +76,15 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 
 
 **Week 6:**
-We gaan onze 'app' valideren aan de hand van de volgende CMD methods:
+We gaan onze 'app' valideren aan de hand van de volgende CMD method:
 -Thinking out loud
--Usability test
-De test personen die ik heb ondervraagd zijn mijn zusje, een collega en een vriend
+De test personen die ik heb ondervraagd zijn mijn zusje en een handje vol collega's
+
+**Week 7:**
+Uit de testen kwam de volgende Feedback
+
+
+***
 
 
 # 3. Prototypen & uitwerken
@@ -94,10 +112,13 @@ Deze week heb ik me vooral bezig gehouden met het verbouwen van mijn simpele htm
 <img width="765" height="241" alt="Scherm­afbeelding 2026-03-18 om 14 22 12" src="https://github.com/user-attachments/assets/1fea20a5-a82d-46f3-b87d-fc75e940c948" />
 De matchroute moet gegevens van andere personen uit de database halen om te laten zien aan de gebruiker. Ook het stukje code dat de geboortedatum omrekent naar een leeftijd staat erin. Eerst werkten dit niet omdat het alleen in een js bestandje stond. EJS wordt server-side uitgevoerd, op het moment dat de pagina wordt opgebouwd. Een los JavaScript bestand wordt pas client-side uitgevoerd, in de browser, nadat de pagina al geladen is. De leeftijdsberekening moest daarom verplaatst worden naar de server-side route in server.js. Toen we daar achter kwamen hebben we het dus zo opgelost.
 
+**Week 7**
+De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes goed gemerged De foto's van de profielen deden het namelijk nog niet bij iedereen omdat ik nog niet had gemerged nadat ik alle profielen had aangemaakt. Dus deze staan nu bij iedereen netjes:) Verder heb ik getest en deze testresultaten zo goed als ik kon nog verwerkt. In het vervolg moet ik iets eerder testen zodat het nog beter voldoet aan de wensen van de gebruiker.
+
 - Readme aandeel?
 
 
-
+***
 
 # 4. Evalueren
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
@@ -105,8 +126,7 @@ De matchroute moet gegevens van andere personen uit de database halen om te late
 -Verslag van gestructureerde **evaluatiemethode?**
 
 
-
-
+***
 
 
 # 5. Samen ontwerpen
@@ -135,6 +155,8 @@ We hebben als feedback gekregen dat we de pull requests meer met elkaar via Gith
 Ik ben niet de beste in mooie nette css schrijven. (Ik ben daar ongeduldig mee en ik wil gewoon dat het er mooi uit ziet) Dat weet ik van mezelf dus heb ik Nicha en Roos gevraagd of ze die even konden nalopen, omdat ik weet dat zij hier wel netjes en contentieus in zijn:)
 
 
+***
+
 
 # 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
@@ -149,6 +171,9 @@ We hebben even samen gekeken naar waar iedereen mee bezig was, wat die heeft ged
 Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de stijl en logo gemaakt, en de backend gekoppeld aan beide pagina's. Nu rest enkel nog even wat positioning van buttons en de foto's ophalen vanuit de database zodat die ook zichtbaar worden op de pagina. 
 
 
+***
+
+
 # 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
@@ -160,16 +185,17 @@ Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de
 
 **License**
 In het groepje was ik verantwoordelijk voor de juiste license. Ik heb eerst onderzocht welke licenses er zijn en wat voor ons relevant is.
-Aangezien het een schoolproject is en dus niet heel groot, is een kleine license prima. Een uitgebreide license zoals de GPL (GNU General Public License) zou een beetje overbodig zijn. GPL is bedoeld voor grote projecten waarbij je wil afdwingen dat iedereen die jouw code gebruikt, zijn eigen code ook open source moet maken. Zoals dat bijvoorbeeld bij Linux het geval is. Die bescherming is voor een lokaal schoolproject niet nodig.
 
-Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekend dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
+Mijn teamgenoot Nicha wilde liever een uitgebreidere license, omdat ze bang was dat iemand zomaar met onze code aan de haal zou gaan. Dat is een goed punt, maar na wat onderzoek ben ik tot de conclusie gekomen dat een strengere license voor ons project niet perse de oplossing is.
 
-Ik heb gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
+Een uitgebreide license zoals de GPL zou een beetje overbodig zijn. GPL is eigenlijk bedoeld voor grote projecten waarbij je echt wil afdwingen dat iedereen die jouw code gebruikt, zijn eigen code ook open source moet maken. Die bescherming is voor een lokaal schoolproject niet nodig.
+
+Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekent dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
+
+Uiteindelijk heb ik gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Belangrijk voor Nicha's punt: MIT vereist wel dat de originele license en de namen van de makers altijd meegeleverd worden als iemand de code gebruikt of verspreidt. Iemand kan dus niet zomaar claimen dat het zijn eigen werk is. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 verder niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
 
 
-
-
-
+***
 
 
 ### Een pull request uitvoeren
@@ -224,4 +250,7 @@ Dan moet je het bestand aanpassen en opnieuw committen.
 # Bronnen
 
 https://stackoverflow.com/questions/65744362/how-to-align-icon-to-left-and-text-to-the-right-of-it
+https://fossa.com/blog/open-source-licenses-101-apache-license-2-0/
+https://accessibleweb.com/color-contrast-checker/
+https://cmdmethods.nl/
 ***
