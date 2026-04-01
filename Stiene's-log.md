@@ -33,11 +33,11 @@ Een API, application programming interface is een soort koppeling tussen twee sy
 **HTTP requests**
 Http word gebruikt voor het uitwisselen van bestanden tussen browsers(clients) en webservers. De browser doet voor elk bestand een request en de server antwoord weer met een response.
 De HTTP methods:
-Get - voor het opvragen van data uit de server
-Post - om formulier data naar de server te sturen
-Put - aanmaken data op de server
-Patch - updaten van data
-Delete - verwijderen van data
+> * Get - voor het opvragen van data uit de server
+> * Post - om formulier data naar de server te sturen
+> * Put - aanmaken data op de server
+> * Patch - updaten van data
+> * Delete - verwijderen van data
 Hieronder heb ik dit toegepast in het project
 <img width="609" height="493" alt="Scherm­afbeelding 2026-03-18 om 15 13 16" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" />
 
