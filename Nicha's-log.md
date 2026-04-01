@@ -101,8 +101,14 @@ You typically have 3 options for managing a conflict:
 <img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
 
 ## 2. Conceptualiseren & Verbeelden
+Welke belangen van de eindgebruiker heb je verwerkt in het concept?
+Hoe heb je ze gevalideerd?
+Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
 3 keuzes, gekozen voor reisgenootjes
 Job stories
+Met Roos en Annabel job stories bedacht. Om deze lijst overzichtelijk te maken hebben we een programma van eise gemaakt. Daar kwamen aardig wat componenten uit. Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. Ik vond het een fijn idee om de MoSCoW methode te gebruiken om er achter te komen welke componenten het belangrijkst zijn.
+<img width="405" height="420" alt="image" src="https://github.com/user-attachments/assets/366ae2ca-c127-46bf-9a6d-24a271439fff" />
+![Job stories](https://github.com/user-attachments/assets/ee78fa0e-0b9b-4340-9d0d-60e06ba5e94b)
 
 vertalen van ontwerp naar werkende interactie.
 Wanneer een bericht wordt verstuurd, wil ik dat deze direct zichtbaar is, zodat het aanvoelt als een echt gesprek.
