@@ -144,11 +144,19 @@ De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes
 **Week 6:**
 Ik ga de 'app' valideren aan de hand van de volgende CMD method:
 Thinking out loud
+> Vragen die worden gesteld per pagina:
+> Wat kan je hier doen denk je?
+> Wat valt je op?
+> Wat mis je hier?
+> Hoe zou je dit aanpakken?
+> Waarom denk je dat dit zo moet?
+
+Pagina's die ik test:
 * Profiel aanmaken
 * Match pagina
 * Profielpagina
 * Discovery en aanmaken van een post
-* Algeheel design
+* Algeheel design (UI en ontwerpkeuzes)
 
 
 
@@ -157,13 +165,19 @@ Uit de testen kwam de volgende Feedback:
 
 **Rosanne, Mijn zusje**
 * Het ontwerp ziet er erg overzichtelijk en verzorgt uit. Het is herkenbaar en ik vind de interesses heel leuk gedaan. Ik denk dat je wordt gematched aan de hand van interesse.
-
+* De app lijkt wel veel op een dating app dus ik ben bang dat het daar ook voor gebruikt kan worden. Misschien moet er nog iets van een reis element in dat het echt een reisapp maakt. 
+* Ik vind het logisch dat als je een match hebt, je gelijk naar chat gaat.
+* Ik zou op de gallerij willen klikken op de foto's groter te maken.
 * Je kan je profiel niet aanpassen, dus hoe moet ik mijn foto's aanpassen? Ik verwacht een potloodje in de hoek ofzo.
 * De bio is niet te zien op de profiel pagina
-* Rosan ging eerst naar profiel om een post aan te maken. 'Oh wacht gwn op het plusje! Ja, logisch'
+* Rosan ging eerst naar profiel om een post aan te maken. 'Oh wacht gwn op het plusje! Ja, logisch.'
 
 ![IMG_0717](https://github.com/user-attachments/assets/76d325b5-e68e-4ad9-b4f1-73590d44aa64)
 ![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212)
+
+**Joey, een collega**
+
+**Wendy, een collega**
 
 ***
 
