@@ -114,7 +114,6 @@ Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. Ik 
 <img width="405" height="420" alt="image" src="https://github.com/user-attachments/assets/366ae2ca-c127-46bf-9a6d-24a271439fff" />
 <img width="1920" height="1080" alt="Schermafbeelding 2026-02-19 131442" src="https://github.com/user-attachments/assets/f464e972-a4b1-4ecc-8460-1b25b45c7aab" />
 
-
 vertalen van ontwerp naar werkende interactie.
 Wanneer een bericht wordt verstuurd, wil ik dat deze direct zichtbaar is, zodat het aanvoelt als een echt gesprek.
 
@@ -130,6 +129,8 @@ CSS/stijlblad
 
 - Het stijlblad vertaalt naar de CSS.
 - De navigatie gebouwd
+<img width="210" height="191" alt="image" src="https://github.com/user-attachments/assets/badc469a-020f-4f6e-8878-8ab505430f96" />
+<img width="423" height="382" alt="image" src="https://github.com/user-attachments/assets/bf633951-3873-4558-b45e-4db51ffdcc52" />
 
 <img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
 
