@@ -45,9 +45,9 @@ Hieronder heb ik dit toegepast in het project
 Normaal draait JavaScript alleen in de browser. Met Node.js kun je JavaScript ook op je computer of server draaien, dus buiten de browser. 
 Op die manier kan je een server bouwen die verzoeken van gebruikers ontvangt en beantwoordt. Templates zijn HTML-bestanden met lege plekken erin, die je met echte data vanuit je server kunt opvullen voordat de pagina naar de browser wordt gestuurd.
 Die templates hebben een bepaalde structuur:
-<% %> — voert JavaScript uit, maar laat niets zien op de pagina. Gebruik je voor loops en if-statements.
-<%= %> — voert JavaScript uit én laat het resultaat zien op de pagina.
-<%- %> — zelfde als die eerste maar dan zonder de HTML te escapen. Gebruik je als je HTML wilt invoegen, bijvoorbeeld vanuit een andere EJS-bestand. (include)
+* <% %> — voert JavaScript uit, maar laat niets zien op de pagina. Gebruik je voor loops en if-statements.
+* <%= %> — voert JavaScript uit én laat het resultaat zien op de pagina.
+* <%- %> — zelfde als die eerste maar dan zonder de HTML te escapen. Gebruik je als je HTML wilt invoegen, bijvoorbeeld vanuit een andere EJS-bestand. (include)
 
 **MongoDB**
 MongoDB is een database waar je data in opslaat, maar dan niet in rijen en kolommen zoals Excel, maar als losse documenten die op JSON lijken. Dat werkt fijn samen met JavaScript omdat de data al in hetzelfde formaat is. Via Mongoose geef je aan hoe zo'n document eruit moet zien.
@@ -156,9 +156,11 @@ Thinking out loud
 Uit de testen kwam de volgende Feedback:
 
 **Rosanne, Mijn zusje**
-* Je kan je profiel niet aanpassen
+* Het ontwerp ziet er erg overzichtelijk en verzorgt uit. Het is herkenbaar en ik vind de interesses heel leuk gedaan. Ik denk dat je wordt gematched aan de hand van interesse.
+
+* Je kan je profiel niet aanpassen, dus hoe moet ik mijn foto's aanpassen? Ik verwacht een potloodje in de hoek ofzo.
 * De bio is niet te zien op de profiel pagina
-*
+* Rosan ging eerst naar profiel om een post aan te maken. 'Oh wacht gwn op het plusje! Ja, logisch'
 
 ![IMG_0717](https://github.com/user-attachments/assets/76d325b5-e68e-4ad9-b4f1-73590d44aa64)
 ![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212)
