@@ -139,6 +139,20 @@ _* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp
 
 Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de leraren dat wat me werd geleerd dat ik daar genoeg aan had. In plaats daarvan werd ik bij de feedback sessie gemotiveerd om ook voor mezelf te denken en te oordelen of iets goed bij ons project werkt of niet. Ik wil hier extra aandacht aan geven volgende week.
 
+### Feedback Ivo, 30 Maart
+- Ivo vertelde dat code standaarden belangrijk waren
+- Dat je met ESlint regels makkelijk dit kan nakijken
+- Vertelde dat hij een rgeel op teams heeft gestuurd
+
+
+Feedback op mn wiki:
+- Dat de reflectie stukjes belangrijk zijn
+- Dat ontwerp niet bij mij moet staan
+- Dat ontwerp vertalen naar code bij prototypen moet
+- Keuzes nog even onderbouwen
+
+
+
 ### Standup, 23 Maart 
 **Punten:**
 * Algemene styling naar style.css, denk aan main en side margins
