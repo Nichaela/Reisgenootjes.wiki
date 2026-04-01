@@ -376,3 +376,5 @@ In chatroom route ophalen wie de ingelogde user is en met wie deze user matches 
 * Een Express error handler hoort 4 parameters te hebben. We hadden een staan die er maar 3 heeft, daar heb ik next aan toegevoegd. Next wordt niet gebruikt, daarom moet er een underscore voor staan. Daardoor weet ESLint dat het niet gebruikt wordt.
 
 Ik zag als laatste commit staan dat de mongoStore conflicten had en verwijderd was, maar bij het mergen stond de mongostore er nog in. Ik had de groep gevraagd wat daarmee aan de hand was en of het klopt dat het er weer in staat. Blijkbaar klopt dit en kwam ik er achter dat ik niet bovenaan moet kijken voor de meest recente commits maar onderaan.
+
+Afgesproken om 2 april te gaan zitten over de presentatie en wat de voortgang is.
