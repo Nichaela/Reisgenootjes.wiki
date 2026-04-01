@@ -424,12 +424,12 @@ terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat
 5. App testen met doelgroep
 
 Checklist:
-[  ] Beveiligde routes maken > url niet id laten zien
-[  ] Variabelen en functie namen nagaan
-[  ] Alles nederlands, File names mogen engels
-[  ] Bestandsstructuur bekijken
-[  ] Zijn de teamafspraken gevolgd?
-[  ] Iconen, lettergroottes en spacing consistent maken
+* [  ] Beveiligde routes maken > url niet id laten zien
+* [  ] Variabelen en functie namen nagaan
+* [  ] Alles nederlands, File names mogen engels
+* [  ] Bestandsstructuur bekijken
+* [  ] Zijn de teamafspraken gevolgd?
+* [  ] Iconen, lettergroottes en spacing consistent maken
 
 
 Geleerd
