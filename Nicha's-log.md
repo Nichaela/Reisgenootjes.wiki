@@ -420,6 +420,17 @@ terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat
 1. Profielfoto's in chatroom
 2. Styling chat
 3. alleen matches in chat laten zien
+4. Checklist afmaken
+5. App testen met doelgroep
+
+Checklist:
+[  ] Beveiligde routes maken > url niet id laten zien
+[  ] Variabelen en functie namen nagaan
+[  ] Alles nederlands, File names mogen engels
+[  ] Bestandsstructuur bekijken
+[  ] Zijn de teamafspraken gevolgd?
+[  ] Iconen, lettergroottes en spacing consistent maken
+
 
 Geleerd
 dat je nog zelf het pad naar uploads moet schrijven, het is niet direct een link naar de database. Ik weet soms even niet wat rechtstreeks uit de database komt en wat lokaal. Als ik de foto van een user wil moet het wel lokaal maar ga je wel via de database na welke foto opgehaald moet worden.
