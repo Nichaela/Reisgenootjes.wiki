@@ -141,8 +141,27 @@ De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes
 # 4. Evalueren
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
 
--Verslag van gestructureerde **evaluatiemethode?**
+**Week 6:**
+Ik ga de 'app' valideren aan de hand van de volgende CMD method:
+Thinking out loud
+* Profiel aanmaken
+* Match pagina
+* Profielpagina
+* Discovery en aanmaken van een post
+* Algeheel design
 
+
+
+**Week 7:**
+Uit de testen kwam de volgende Feedback:
+
+**Rosanne, Mijn zusje**
+* Je kan je profiel niet aanpassen
+* De bio is niet te zien op de profiel pagina
+*
+
+![IMG_0717](https://github.com/user-attachments/assets/76d325b5-e68e-4ad9-b4f1-73590d44aa64)
+![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212)
 
 ***
 
