@@ -225,6 +225,19 @@ De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte om
 * Gebruikt het team linters om de codekwaliteit te waarborgen?
 * Is de website consistent en gebruiksvriendelijk vormgegeven?
 
+Beroepstaken en -activiteiten
+Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
+
+Bewijslast
+
+standaarden
+performance
+security
+toegankelijkheid
+coding standards, linters, 
+visuele hiërarchie en consistentie,
+user interface principes
+
 
 # Week 3
 ## Plan
