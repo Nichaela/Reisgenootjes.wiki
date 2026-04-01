@@ -130,7 +130,8 @@ CSS/stijlblad
 - Het stijlblad vertaalt naar de CSS.
 - De navigatie gebouwd
 <img width="210" height="191" alt="image" src="https://github.com/user-attachments/assets/badc469a-020f-4f6e-8878-8ab505430f96" />
-<img width="423" height="382" alt="image" src="https://github.com/user-attachments/assets/bf633951-3873-4558-b45e-4db51ffdcc52" />
+<img width="168" height="200" alt="Schermafbeelding 2026-04-01 221757" src="https://github.com/user-attachments/assets/f1563fbc-40bf-4d0d-9944-68b689fa32da" />
+
 
 <img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
 
