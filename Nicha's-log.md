@@ -101,31 +101,63 @@ You typically have 3 options for managing a conflict:
 <img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
 
 ## 2. Conceptualiseren & Verbeelden
-Welke belangen van de eindgebruiker heb je verwerkt in het concept?
-Hoe heb je ze gevalideerd?
-Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
+Beroepstaken en -activiteiten
+Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.
+* Welke belangen van de eindgebruiker heb je verwerkt in het concept?
+* Hoe heb je ze gevalideerd?
+* Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
+
 3 keuzes, gekozen voor reisgenootjes
-Job stories
-Met Roos en Annabel job stories bedacht. Om deze lijst overzichtelijk te maken hebben we een programma van eise gemaakt. Daar kwamen aardig wat componenten uit. Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. Ik vond het een fijn idee om de MoSCoW methode te gebruiken om er achter te komen welke componenten het belangrijkst zijn.
+Met Roos en Annabel job stories bedacht. Om deze lijst overzichtelijk te maken hebben we een programma van eise gemaakt. Daar kwamen aardig wat componenten uit. 
+
+Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. Ik vond het een fijn idee om de MoSCoW methode te gebruiken om er achter te komen welke componenten het belangrijkst zijn.
 <img width="405" height="420" alt="image" src="https://github.com/user-attachments/assets/366ae2ca-c127-46bf-9a6d-24a271439fff" />
-![Job stories](https://github.com/user-attachments/assets/ee78fa0e-0b9b-4340-9d0d-60e06ba5e94b)
+<img width="1920" height="1080" alt="Schermafbeelding 2026-02-19 131442" src="https://github.com/user-attachments/assets/f464e972-a4b1-4ecc-8460-1b25b45c7aab" />
+
 
 vertalen van ontwerp naar werkende interactie.
 Wanneer een bericht wordt verstuurd, wil ik dat deze direct zichtbaar is, zodat het aanvoelt als een echt gesprek.
 
 ## 3. Prototypen & Uitwerken
+* Hoe heb je de gekozen oplossingen verwerkt in het prototype? Welke code heb je daarvoor geschreven? Welk onderzoek heb je daarvoor gedaan?
+* Welke teamafspraken, technieken, methoden en activiteiten (best-practices) heb je hierbij toegepast?
+* Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te verbeteren?
+* Welke methoden en technologieën heb je gebruikt om de kwaliteit van de code te verbeteren? 
 Wireframe
 Ontwerp
 Wiki
 CSS/stijlblad
 
+- Het stijlblad vertaalt naar de CSS.
+- De navigatie gebouwd
+
+<img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
+
+
 ## 4. Evalueren
+Beroepstaken en -activiteiten
+Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.
+
+Bewijslast
+
+Verslag van gestructureerde evaluatiemethode
+* Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie)
+* Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
+* Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren
+
 Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
 
 Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
 
 # 5. Samen ontwerpen
 _Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning._
+Bewijslast
+
+Zelfreflectie in wiki
+Quotes/verslag van
+feedbacksessies
+Hulp vragen aan teamleden
+Presentatie feedbacksessies en eindpresentatie
 
 _Tijdens de feedbacksessie_
 
