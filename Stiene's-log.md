@@ -144,12 +144,12 @@ De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes
 **Week 6:**
 Ik ga de 'app' valideren aan de hand van de volgende CMD method:
 Thinking out loud
-> Vragen die worden gesteld per pagina:
-> Wat kan je hier doen denk je?
-> Wat valt je op?
-> Wat mis je hier?
-> Hoe zou je dit aanpakken?
-> Waarom denk je dat dit zo moet?
+* > Vragen die worden gesteld per pagina:
+* > Wat kan je hier doen denk je?
+* > Wat valt je op?
+* > Wat mis je hier?
+* > Hoe zou je dit aanpakken?
+* > Waarom denk je dat dit zo moet?
 
 Pagina's die ik test:
 * Profiel aanmaken
