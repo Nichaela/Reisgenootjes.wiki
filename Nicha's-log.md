@@ -87,6 +87,14 @@ Helmet is a Node.js middleware package for Express/Fastify apps that automatical
 
 <img width="309" height="99" alt="image" src="https://github.com/user-attachments/assets/006486cc-8ece-46fd-8a75-7b08bffcc9b1" />
 
+Een belangrijke extra beveiligingsmaatregel is rate limiting.
+Daarmee wordt het aantal verzoeken naar gevoelige routes,
+zoals login en wachtwoordherstel, per gebruiker of IP-adres
+beperkt. Dit helpt brute-force aanvallen en misbruik van
+formulieren te voorkomen.
+
+**XSS**
+Roos had al een mooie sanitizing middleware maar er werd alleen gekeken op strings. ik heb met behulp van chatgpt hem laten nagaan welke value wordt gebruikt. Want voorheen werkte het niet bij bv. multi-select velden.
 ### Setup
 
 Laura en ik hadden beiden een repo aangemaakt en anderen uitgenodigd. Ik heb vervolgens even de setup geregeld en een .gitignore file met node_modules en .env. Ik heb geleerd dat wat genegeerd word niet overgenomen word op GitHub. Wanneer je branched moet je zelf npm install en een .env file aanmaken.
@@ -449,6 +457,11 @@ Checklist:
 * [  ] Bestandsstructuur bekijken
 * [  ] Zijn de teamafspraken gevolgd?
 * [  ] Iconen, lettergroottes en spacing consistent maken
+
+Helper functions toegevoegd, zodat herhaalde code wordt verminderd
+<img width="486" height="422" alt="image" src="https://github.com/user-attachments/assets/97114a14-9853-4bc0-8a82-81950c6163f6" />
+<img width="862" height="271" alt="image" src="https://github.com/user-attachments/assets/e1f06ae3-e54f-48ec-a90f-63c99696ccd6" />
+
 
 
 Geleerd
