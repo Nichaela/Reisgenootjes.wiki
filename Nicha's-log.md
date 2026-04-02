@@ -482,6 +482,7 @@ In chatroom route ophalen wie de ingelogde user is en met wie deze user matches 
 * Dat als de key en value dezelfde naam hebben dat je het maar eenmalig hoeft te schrijven. Ik heb dit veranderd in de backend code.
 <img width="830" height="368" alt="image" src="https://github.com/user-attachments/assets/ba629748-1b03-4d8d-a35e-a871598662d5" />
 <img width="642" height="391" alt="image" src="https://github.com/user-attachments/assets/55579669-8f87-47b2-b4c5-0ccf86a9a6e8" />
+Cookie dingen toegevoegd in de sessionMiddleware
 
 * Een Express error handler hoort 4 parameters te hebben. We hadden een staan die er maar 3 heeft, daar heb ik next aan toegevoegd. Next wordt niet gebruikt, daarom moet er een underscore voor staan. Daardoor weet ESLint dat het niet gebruikt wordt.
 
