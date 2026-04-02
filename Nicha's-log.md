@@ -174,6 +174,22 @@ Verslag van gestructureerde evaluatiemethode
 * Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
 * Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren
 
+Test met Tareq (26, cyber-security student)
+Login pagina: Tester zegt dat het logischer zou zijn als de login button hoger zit, in de duim regio/dichter bij de input velden.
+Ontdek pagina: "Are these destinations Are they ads?" Tester zegt dat hij wel graag zou willen zien wie de eigenaren zijn van de posts. Zoals "Gepost door:" en een profielfoto icoontje, zodat het wat persoonlijker wordt. Dit zorgt er ook voor dat mensen niet per se naar de pagina moeten om belangrijke info te zien. Merkt op dat er hier geen terug knop is.
+"A user's own post should be shown differently, or not at all in the discover page."
+"The filter on the Discover page is client side, not server side, this can give problems on the long run when there's multiple pages for example."
+Misschien beetje ruimte onder search bar want bro klikt meerdere keren mis.
+Type reis > age range is kinda weird
+
+Post: Omschrijving en De route staat in de post, maar er zijn geen input velden in de post form, hij is ook op zoek naar een optie om zijn post te verwijderen.
+
+chat-channel: "When a message is long, you should be able to see the whole message. And for the aesthetic, I would show the green messages on the right.
+ 
+navigation bar: "Chat should make more sense when swapped with Ontdek." De tekst is niet heel makkelijk leesbaar.
+Matchen pagina: "Nice that the dislile like function is at the end so you encourage users to look through profiles."
+
+
 Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
 
 Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
@@ -489,3 +505,6 @@ Cookie dingen toegevoegd in de sessionMiddleware
 Ik zag als laatste commit staan dat de mongoStore conflicten had en verwijderd was, maar bij het mergen stond de mongostore er nog in. Ik had de groep gevraagd wat daarmee aan de hand was en of het klopt dat het er weer in staat. Blijkbaar klopt dit en kwam ik er achter dat ik niet bovenaan moet kijken voor de meest recente commits maar onderaan.
 
 Afgesproken om 2 april te gaan zitten over de presentatie en wat de voortgang is.
+
+
+
