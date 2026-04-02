@@ -176,6 +176,8 @@ Uit de testen kwam de volgende Feedback:
 ![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212)
 
 **Joey, een collega**
+*De stijl ziet er gaaf uit! Maar misschien iets te formeel voor reizigers. Of naja de kleuren vooral het lettertype en die streep maken het wel weer speels.
+*Ik zou de bio graag langer 
 
 **Wendy, een collega**
 
