@@ -36,7 +36,6 @@ Filmpje gekeken: https://www.youtube.com/watch?v=ZKEqqIO7n-k
 **Wat ik heb geleerd van deze video:** Wat socket.io doet: Maakt een blijvende connectie tussen de client en server. Fetch > server > client, and repeat is niet meer nodig.
 Web socket hoeft maar 1 keer een connection te maken.
 
-
 ### Express
 Een webframework voor routing en middleware.
 Routing is 
@@ -67,6 +66,26 @@ Technisch gezien is connect-mongo bij dit project niet nodig maar omdat we wille
 
 ### JWT - jsonwebtoken
 Een alternatief voor MemoryStore en connect-mongo. Je werkt dan met tokens in plaats van geheugen of sessions. 
+
+### Security
+Source: https://nodejs.org/en/learn/getting-started/security-best-practices
+* hoe je server verzoeken verwerkt
+* hoe je sessies en cookies instelt
+* hoe je omgaat met uploads en input
+* hoe je dependencies beheert
+* hoe je DoS en misbruik voorkomt
+
+npm install = aanpassen
+npm ci = exact reproduceren
+
+**Helmet**
+https://helmetjs.github.io/
+Helmet is a Node.js middleware package for Express/Fastify apps that automatically secures HTTP response headers.
+"This will set 13 HTTP response headers in your app." Er staat geen uitleg over wat die headers precies zijn, want het wordt gelijk opgevolgd met hoe je bepaalde headers uit kan zetten.
+**De CSP header** bepaalt wat de pagina mag laden en uitvoeren. Ik heb besloten om CSP op false te zetten omdat we nog in de testfase zitten. Het staat namelijk niet inline styling en scripten toe, en vind ons gebruik van localhost ook geen goed idee. Ik heb geleerd dat je dit ook met een directive kan regelen specifiek voor localhost, maar ik vind het toch te link om aan te laten voor nu liever veilig.
+**HSTS, strictTransportSecurity header** gebruikt HTTPS, transportregel. Een hele belangrijke header, maar bij de develop fase kan het problemen opleveren omdat localhost geen volledige HTTPS-configuratie gebruikt. voor nu uitgezet.
+
+<img width="309" height="99" alt="image" src="https://github.com/user-attachments/assets/006486cc-8ece-46fd-8a75-7b08bffcc9b1" />
 
 ### Setup
 
