@@ -431,4 +431,25 @@ if (voorkeur) {
 const matchUser = await users.findOne(query)
 ```
 
+## Woensdag
+
+Vandaag heb ik een poging gewaagt met routing. Ongeveer twee weken terug kregen we hier namelijk les over van Sonja. Het leek een handige manier om de code overzichtelijk te houden. Ik heb de website die op dlo stond bekeken en hiermee heb ik het volgende gedaan:
+1. Een mapje genaamd 'routes' gemaakt;
+2. In dat mapje 3 documenten toegevoegd met de namen: auth.js (register en login), posts.js en users.js;
+3. In die mapjes heb ik de get en post routes uit de server gehaald en in de routers geplakt;
+4. Toen heb ik gekeken of er problemen in de code kwam, dit was helaas het geval;
+5. Ik heb wat variabelen weggehaald en in de routing documenten gezet, dit gaf steeds meer problemen. Door variabelen zoals path en storage weg te halen kwamen er fouten door de hele server;
+
+Na een uur heb ik het opgegeven. Doordat er steeds fouten kwamen als ik andere foute probeerde op te lossen lukte het maar niet om het gedaan te krijgen. Ik heb uiteindelijk CMD Z gedaan totdat ik weer bij mijn originele code was. Een idee voor de volgende keer is om eerder te beginnen met de routes op te splitsen, of om alleen simpele routes zonder modules op te splitsen. Het is misschien niet gelukt maar ik begrijp routing nu wel beter.
+
+## Donderdag 
+
+Vandaag is de laatste les voordat we alles moeten gaan inleveren. In deze les heb ik met mijn team besproken hoe we willen gaan presenteren en wie wat gaat doen. Hier uit is gekomen:
+1. Het concept uitleggen (Roos);
+2. De features uitleggen (iedereen);
+3. Door de applicatie heen (Laura);
+4. Resultaten van gebruikerstest (Stiene);
+5. Aanbeveling/Wat we zouden doen als we meer tijd hadden (Annabel).
+
+Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
 
