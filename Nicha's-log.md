@@ -205,12 +205,12 @@ Matchen pagina: "Nice that the dislile like function is at the end so you encour
   - Daarnaast gaf hij aan dat hij een optie mist om zijn eigen post te verwijderen.
 
 - **Chat-channel**
-  - De tester gaf aan dat lange berichten volledig zichtbaar moeten zijn.
+  - De tester gaf aan dat lange geschreven berichten in de input veld volledig zichtbaar moeten zijn.
   - Voor de vormgeving zou het volgens hem logischer zijn als de groene berichten aan de rechterkant worden getoond.
 
 - **Navigatiebalk**
-  - De tester gaf aan dat **Chat** logischer aanvoelt wanneer deze plek wordt gewisseld met **Ontdek**.
-  - Ook merkte hij op dat de tekst in de navigatiebalk niet heel makkelijk leesbaar is.
+  - De tester gaf aan dat de link naar **Chat** logischer aanvoelt als deze wordt gewisseld met **Ontdek**.
+  - Ook merkte hij op dat de tekst in de navigatiebalk moeilijk leesbaar kan zijn voor sommigen.
 
 - **Matchenpagina**
   - De tester vond het positief dat de dislike- en likefunctie pas aan het einde van een profiel komt, omdat dit gebruikers stimuleert om eerst het profiel te bekijken.
