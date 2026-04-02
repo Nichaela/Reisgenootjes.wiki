@@ -187,6 +187,64 @@ Type reis > age range is kinda weird
 * navigation bar: "Chat should make more sense when swapped with Ontdek." De tekst is niet heel makkelijk leesbaar.
 Matchen pagina: "Nice that the dislile like function is at the end so you encourage users to look through profiles."
 
+### Belangrijkste bevindingen
+- **Loginpagina**
+  - De tester gaf aan dat de loginbutton logischer hoger geplaatst kan worden.
+  - De knop zit nu te laag en zou beter dichter bij de inputvelden geplaatst kunnen worden.
+  - Dit maakt de pagina gebruiksvriendelijker, vooral op mobiel, omdat de knop dan meer binnen de duimregio valt.
+
+- **Ontdekpagina**
+  - De tester merkte op dat niet direct duidelijk is wat er precies wordt weergegeven.
+  - Hij vroeg zich af of de bestemmingen advertenties waren.
+  - Daarom zou het helpen om duidelijker te maken dat het om gebruikersposts gaat.
+
+  - De tester gaf ook aan dat hij graag meteen wil kunnen zien wie de eigenaar van een post is.
+  - Bijvoorbeeld door per post duidelijk te tonen:
+    - “Gepost door:”
+    - een naam
+    - een kleine profielfoto
+  - Dit maakt de posts persoonlijker en zorgt ervoor dat belangrijke informatie al zichtbaar is zonder eerst door te klikken.
+
+  - Daarnaast merkte de tester op dat er geen terugknop aanwezig is op deze pagina.
+
+  - Ook gaf hij aan dat eigen posts op de Discover-pagina anders weergegeven zouden moeten worden, of helemaal niet getoond.
+  - Op die manier ontstaat er minder verwarring voor de gebruiker.
+
+  - Verder benoemde hij dat de filter nu client-side werkt in plaats van server-side.
+  - Volgens de tester kan dit later problemen geven, bijvoorbeeld wanneer er met meerdere pagina’s gewerkt gaat worden.
+
+  - De tester gaf ook aan dat er iets meer ruimte onder de zoekbalk mag komen.
+  - Op dit moment is de klikruimte daar te krap, waardoor hij meerdere keren mis klikte.
+
+  - Tot slot vond hij de combinatie van “type reis” en “age range” niet helemaal logisch.
+  - Die indeling voelde volgens hem wat vreemd aan.
+
+- **Postpagina / postformulier**
+  - De tester zag dat “Omschrijving” en “De route” wel zichtbaar zijn in een post.
+  - Hij merkte daarbij op dat deze onderdelen niet duidelijk terugkomen als inputvelden in het postformulier.
+  - Dat kan verwarrend zijn voor gebruikers die zelf een post willen aanmaken.
+
+  - Daarnaast gaf hij aan dat hij op zoek was naar een optie om zijn eigen post te verwijderen.
+  - Een verwijderfunctie voor eigen posts ontbreekt op dit moment dus nog.
+
+- **Chat-channel**
+  - De tester gaf aan dat lange berichten volledig zichtbaar moeten zijn.
+  - Op dit moment lijkt een lang bericht niet goed leesbaar in zijn geheel.
+
+  - Ook had hij een visuele suggestie voor de chat.
+  - Voor de herkenbaarheid en esthetiek zou hij de groene berichten aan de rechterkant tonen.
+
+- **Navigatiebalk**
+  - De tester stelde voor om “Chat” en “Ontdek” van plek te wisselen.
+  - Volgens hem zou de navigatie dan logischer aanvoelen.
+
+  - Daarnaast gaf hij aan dat de tekst in de navigatiebalk niet heel makkelijk leesbaar is.
+  - De leesbaarheid van de navigatie kan dus verbeterd worden.
+
+- **Matchenpagina**
+  - Over de Matchen-pagina was de tester positief.
+  - Hij vond het goed dat de like/dislike functie pas aan het einde van het profiel zit.
+  - Volgens hem stimuleert dit gebruikers om eerst echt door een profiel heen te kijken voordat ze een keuze maken.
 
 Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
 
