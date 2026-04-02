@@ -38,8 +38,11 @@ De HTTP methods:
 > * Put - aanmaken data op de server
 > * Patch - updaten van data
 > * Delete - verwijderen van data
-Hieronder heb ik dit toegepast in het project
-<img width="609" height="493" alt="Scherm­afbeelding 2026-03-18 om 15 13 16" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" />
+
+
+| Toepassing in het project |
+|--------------------------|
+| <img width="300" src="https://github.com/user-attachments/assets/c680561f-2f48-46c0-b8d3-d78249f98c37" alt="Schermafbeelding"> |
 
 **NodeJS en Templates**
 Normaal draait JavaScript alleen in de browser. Met Node.js kun je JavaScript ook op je computer of server draaien, dus buiten de browser. 
@@ -68,10 +71,7 @@ MVC staat voor Model, View, Controller en is een manier om je code op te splitse
 We hebben dit uiteindelijk niet toegepast, maar achteraf als we meer tijd hadden gehad en dit eerder hadden geleerd konden we het zeker goed gebruiken omdat server.js aan het einde behoorlijk lang was geworden en het steeds spannender werd om te mergen.
 
 Verder zijn dit wat aantekeningen die ik tijdens de les gemaakt heb weet niet of het duidelijk is maar het heeft me wel geholpen om de abstracte logica van dit vak eigen te maken en uiteindelijk mee te werken voor het project:
-![IMG_0713](https://github.com/user-attachments/assets/7d3130c0-797d-492e-80d3-2cec5efbf5d5)
-![IMG_0714](https://github.com/user-attachments/assets/b9128439-7aba-4760-8105-f6a71fcaee11)
-![IMG_0715](https://github.com/user-attachments/assets/a7b46d88-5cdc-4314-b4cb-bd64c3bac112)
-![IMG_0716](https://github.com/user-attachments/assets/acc583a5-8ffa-4fc1-be42-8d7e74c8db31)
+
 
 
 ***
@@ -88,9 +88,12 @@ De user interface principes in het kunnen je terug zien in de consistentie natuu
 De labels die Roos bijvoorbeeld heeft in de onboarding heb ik weer in mijn matchingpagina.
 
 We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoals titels of knoppen meer op te laten vallen door grootte, kleur en/of positie. En we zorgen voor genoeg witruimte tussen de verschillende elementen en components.
+
+
 <img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
 <img width="698" height="252" alt="Scherm­afbeelding 2026-03-12 om 10 07 22" src="https://github.com/user-attachments/assets/c1d42349-3937-4119-a1e7-b21b02ead99a" />
 <img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
+
 
 
 **Week 6:**
@@ -111,14 +114,17 @@ Werkt concepten uit door content, beeld en code te combineren tot een samenhange
 **Week 3:**
 Met het team hebben we samen de stijl uitgewerkt en een styleboard gemaakt met kleur, fonts en al sommige components zodat we snel aan de slag konden met de frond-end en zo kunnen we met z'n vijven goed één lijn aanhouden. Het stijlbord heeft Annabel donderdag gepresenteerd.
 We hebben gekozen voor een simpele maar toch bijpassende stijl die zowel serieus aanvoelt als tijdloos. We hebben gekeken naar andere reis apps en websites en hebben daar onze eigen draai aangegeven zodat we er wel uitspringen en het uniek is.
+
 <img width="612" height="774" alt="Moodboard" src="https://github.com/user-attachments/assets/2618a26d-5a3e-414e-81d7-29df3634e548" />
 
 
 Roos en ik hebben alle schermen uit het Programma van Eisen uitgewerkt in Figma. Roos en ik hebben samen veel ontwerp ervaring dus kunnen we met zijn tweeën goed de stijl bewaren en blijft het ontwerp goed consistent.
+
 <img width="795" height="496" alt="Scherm­afbeelding 2026-03-02 om 12 52 34" src="https://github.com/user-attachments/assets/4ed1c85f-c514-4f71-b618-b000f503159c" />
 
 **Week 4:**
 We waren als team lekker bezig toen we bedachten dat we nog helemaal geen logo hebben. Dat kan natuurlijk niet dus heb ik in de trein een toepasselijk logo gemaakt. Hier wilden ik niet te veel tijd mee kwijt zijn maar heb toch wel wat versies gemaakt en geëxperimenteerd waar we de leukste hebben gekozen. Deze vonden we bij Reisgenootjes passen omdat de 2 personen in het font passen bij het zoeken naar mensen en samen zijn en het vliegtuigje slaat weer goed aan bij reizen. Die dashed lijn van het vliegtuigje komt ook terug in de illustraties waardoor het één geheel is.
+
 <img width="755" height="198" alt="LogoOntwerp" src="https://github.com/user-attachments/assets/8142a73c-f250-4db6-a461-76934c9f1ded" />
 
 
@@ -127,7 +133,9 @@ Nadat het design in Figma zo goed als af was hebben we de schermen onder het tea
 
 **Week 6:**
 Deze week heb ik me vooral bezig gehouden met het verbouwen van mijn simpele html pagina's naar echte EJS templates. Het was echt leuk om te zien dat dingen gingen werken zoals wij het hadden bedacht. Soms was het even lastig met hoe ik nou precies iets moest laten werken in de server. Ik heb daarbij hulp gehad van Ivo, Claude(ai) en mijn teamgenoten. Het was ook een beetje een rommeltje omdat we bij merge conflicten soms beide stukken hielden om errors te voorkomen. Deze heeft Roos gelukkig opgeruimd en we weten nu dat we daar op moeten letten.
+
 <img width="765" height="241" alt="Scherm­afbeelding 2026-03-18 om 14 22 12" src="https://github.com/user-attachments/assets/1fea20a5-a82d-46f3-b87d-fc75e940c948" />
+
 De matchroute moet gegevens van andere personen uit de database halen om te laten zien aan de gebruiker. Ook het stukje code dat de geboortedatum omrekent naar een leeftijd staat erin. Eerst werkten dit niet omdat het alleen in een js bestandje stond. EJS wordt server-side uitgevoerd, op het moment dat de pagina wordt opgebouwd. Een los JavaScript bestand wordt pas client-side uitgevoerd, in de browser, nadat de pagina al geladen is. De leeftijdsberekening moest daarom verplaatst worden naar de server-side route in server.js. Toen we daar achter kwamen hebben we het dus zo opgelost.
 
 **Week 7**
@@ -144,12 +152,12 @@ De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes
 **Week 6:**
 Ik ga de 'app' valideren aan de hand van de volgende CMD method:
 Thinking out loud
-* > Vragen die worden gesteld per pagina:
-* > Wat kan je hier doen denk je?
-* > Wat valt je op?
-* > Wat mis je hier?
-* > Hoe zou je dit aanpakken?
-* > Waarom denk je dat dit zo moet?
+* Vragen die worden gesteld per pagina:
+* Wat kan je hier doen denk je?
+* Wat valt je op?
+* Wat mis je hier?
+* Hoe zou je dit aanpakken?
+* Waarom denk je dat dit zo moet?
 
 Pagina's die ik test:
 * Profiel aanmaken
