@@ -314,4 +314,13 @@ https://www.npmjs.com/
 https://www.youtube.com/watch?v=nCKdihvneS0
 https://www.youtube.com/watch?v=1m4RRnu7sY4
 https://www.youtube.com/watch?v=FDXSgyDGmho
+
+**AI disclaimer**
+Tijdens de ontwikkeling van Reisgenootjes is gebruikgemaakt van AI-tools zoals ChatGPT en Claude als ondersteuning. Dit is ingezet bij:
+
+Het schrijven en debuggen van code
+Het oplossen van technische problemen
+Het formuleren van teksten en feedback
+
+Alle gegenereerde output is door mijzelf gecheckt, eigen gemaakt, aangepast en verwerkt in het project. De uiteindelijke keuzes en implementaties zijn van mijzelf.
 ***
