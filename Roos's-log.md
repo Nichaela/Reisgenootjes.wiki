@@ -1,6 +1,7 @@
 ## 1.Oriënteren en begrijpen
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerp keuzes.**
 
+### Onderzochte technieken
 * Github
 * Mongo DB
 * .env
@@ -9,23 +10,72 @@
 * EJS
 * Nodemailer
 
-### Github 
-<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b90c4152-81fa-4406-8b30-340dec646f6f" />
+***
 
-**Pull Requests**: Is een samenwerking gebied waar werk in 1 branch word beoordeeld voordat deze word samengevoegd aan een andere branch. Ook kan je comments toevoegen en kunnen andere deze ook lezen/goedkeuren.
+#### Github 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/b90c4152-81fa-4406-8b30-340dec646f6f" />
 
-**Merge Conflicts**: Wanneer er in hetzelfde stukje in hetzelfde file gewerkt is in 2 verschillende branches kan er dus een conflict ontstaan. Git is slim genoeg om dit zelf op te lossen, alleen heeft hij een mens nodig om deze keuze te bevestigen. Ik heb geleerd hoe ik dit kan doen, door de code die hetzelfde is of over het zelfde stukje gaat weg te halen zodat het er niet meer dubbel in staat. 
+**Pull Requests**  
+Ik heb geleerd hoe pull requests werken en hoe belangrijk ze zijn voor de samenwerking. Alles wat ik in mijn branch wijzig, wordt eerst gecontroleerd voordat het in de mainbranch komt. Teamleden kunnen feedback geven en opmerkingen plaatsen. Dit zorgt ervoor dat iedereen inzicht heeft in elkaars werk en de code blijft werken met ieder zijn stukje zonder iets te verliezen.
 
-You typically have 3 options for managing a conflict:
+**Merge Conflicts**  
+Tijdens het werken aan dezelfde bestanden in verschillende branches kwam ik merge conflicts tegen. Dit gebeurt wanneer hetzelfde stukje code door meerdere mensen wordt aangepast. Git kan sommige conflicten automatisch oplossen, maar vaak moet ik zelf keuzen maken over welke versie behoud blijft en welke code er gebruikt gaat worden. Ik heb geleerd hoe ik deze conflicts handmatig kan oplossen door dubbele of conflicterende code te verwijderen en te combineren. Ook is het heel handig wanneer dit gebeurt om iemand mee te laten kijken zodat er niet iets verloren gaat.
 
-1. Accept the version from the base branch.
-2. Accept the version from the compare branch.
-3. Manually combined the changes from both branches.
+**Manieren om een conflict op te lossen**  
+1. De versie uit de base branch accepteren  
+2. De versie uit de compare branch accepteren  
+3. Beide wijzigingen handmatig combineren
 
-### MongoDB & .env
-Ik heb vandaag de MongoDB geïnstalleerd en een .env bestand aangemaakt. Het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat deze niet word gehackt. (tekst uitbreiden naar meer onderzoek achtig)
+***
 
-### Nodemailer
+#### MongoDB & .env
+Ik heb MongoDB geïnstalleerd en een `.env` bestand aangemaakt. Het `.env` bestand bevat alle gegevens die nodig zijn om de database te laten werken, maar mogen niet op GitHub worden geplaatst om veiligheidsredenen. Door zelf de database op te zetten en de verbinding via `.env` te regelen, kreeg ik beter inzicht in hoe backend en database samenwerken. Het was interessant om te zien dat kleine configuratiefouten direct invloed hadden op de werking van de applicatie. Ook ben ik er achter gekomen hoe ik een database kan aanmaken en daarin een cluster. Hier word dan alle informatie opgeslagen die de database bijvoorbeeld binnen krijgt via een formulier.
+
+***
+
+#### .gitignore
+Het `.gitignore` bestand gebruik je om aan te geven welke bestanden niet naar Github gestuurd moeten worden. Git negeert alles wat in dit bestand staat, waardoor deze bestanden niet online komen en anderen er geen toegang toe hebben.  
+
+Hierdoor kun je bijvoorbeeld:  
+* Tijdelijke bestanden uitsluiten, zoals logbestanden of build directories  
+* Bestanden met persoonlijke instellingen negeren  
+* Lokaal werk behouden zonder dat het invloed heeft op de online repository  
+
+De bestanden die je negeert zijn nog steeds lokaal beschikbaar. Git verwijdert ze niet van je eigen device, het zorgt er alleen voor dat ze niet worden meegestuurd bij een push. Zo kun je veilig werken met bestanden die je niet wilt delen, terwijl je projectcode gewoon online beschikbaar blijft voor teamgenoten.
+
+***
+
+#### Eslint
+Ik heb de ESLint configuratie bekeken van Annabel en een nieuwe regel toegevoegd die puntkomma's als fout markeert. Door 13 errors op te lossen en de code opnieuw te controleren, ontstond een consistente en overzichtelijke codebase. Dit leert mij hoe belangrijk het is om al vanaf het begin duidelijke coding standards te hanteren en daardoor minder snel tegen conflicten aan te lopen. Het is een fijne extensie omdat je dan niet zelf ook nog door de code heen moet gaan om daar op te letten. Zoiets kan je al snel over het hoofd zien, helemaal als je met meerdere aan het zelfde werkt.
+
+***
+
+#### EJS
+
+
+***
+
+#### Nodemailer — Onderzoek en toepassing
+**Wat is Nodemailer?**  
+Nodemailer is een Node.js module waarmee je e-mails vanuit een applicatie kan versturen. Het is handig voor bevestigingsmails, notificaties en wachtwoordherstel. Ik wil het graag gaan gebruiken voor de functie wachtwoord vergeten, zodat je jou wachtwoord via een speciale link opnieuw kan instellen. 
+
+**Waarom Nodemailer?**  
+Ik heb Nodemailer vergeleken met een alternatief, zoals SendGrid:  
+* Nodemailer werkt direct in Node.js en vereist geen externe accounts.  
+* SendGrid biedt een API maar kan extra kosten en complexiteit met zich meebrengen.  
+
+Voor ons project was Nodemailer het meest praktisch, omdat het veilig gecombineerd kan worden met `.env` bestanden en voldoende functionaliteit biedt. Ook is ons project voor nu nog klein en word de wachtwoord vergeten functie niet mega vaak gebruikt. Dat maakt Nodemailer geschikter voor ons project en is het een leuke toevoeging om meer over de code te weten te komen
+
+**Toepassing**  
+* Nodemailer geïnstalleerd via npm: `npm install nodemailer`  
+* SMTP server ingesteld via Gmail  
+* E-mails gekoppeld aan registratie en notificaties  
+* Login-gegevens veilig opgeslagen in `.env`
+
+**Wat heb ik geleerd?**  
+Het versturen van e-mails vraagt niet alleen om functionaliteit, maar ook om veiligheid, betrouwbaarheid en schaalbaarheid. Kleine fouten in authenticatie of configuratie kunnen ervoor zorgen dat e-mails niet aankomen. Ook het veilig opslaan van het speciale wachtwoord voor gmail is heel belangrijk, anders kan zomaar iemand daarmee mails versturen via jou email adres. Door deze in het `.env` bestand te zetten word dit voorkomen.
+
+***
 
 ### Eigen ontwikkeling
 
@@ -37,18 +87,31 @@ Ik heb vandaag de MongoDB geïnstalleerd en een .env bestand aangemaakt. Het .en
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
 ### Eigen bijdragen
-**Concepten**
+**Concepten:**
+Voordat we zijn begonnen met het ontwerpen hebben we nagedacht over 3 verschillende concepten, we hebben gekeken naar onderwerpen die we allemaal leuk vinden om te doen of om het project over te hebben. We kwamen op deze 3 concepten:
+1. Reisgenootje -> Als je op reis wilt met iemand maar je hebt niemand om mee samen te gaan dan kan je hier jou reisgenootje zoeken
+2. Game genootje -> Als je opzoek bent naar iemand om mee te gamen, die houd van dezelfde games en waar je mee kan praten over de games
+3. Gym buddy -> Als je graag wilt sporten maar nog niet helemaal hebt ondervonden hoe of wat, dan kan je opzoek naar jouw gym buddy om de drempel naar de gym kleiner te maken
 
+Uiteindelijk hebben we samen gekozen voor de reisgenootjes, omdat wij allemaal van reizen houden en bij deze de meeste potentie zagen. Het is niet iets wat vaak voorkomt en een leuke/handige oplossing voor mensen uit onze doelgroep. Ook wilde we graag er een app van maken, zodat het makkelijk op mobiel te gebruiken is omdat de doelgroep daar het meeste op zit.
 
-**Job stories:** Deze hebben ik, Annebel en Laura samen gemaakt. Uiteindelijk ook met goedkeuren van de andere 2 leden van het groepje. We hebben zo veel mogelijk job stories bedacht zodat we keuzes hebben voor het 
+**Job stories:**
+Samen met Annabel en Laura hebben we zoveel mogelijk job stories opgesteld zodat we zoveel mogelijk ideeën hebben opgedaan en genoeg opties hebben om uiteindelijk uit te werken. Dit zijn een paar voorbeelden van de job stories:
+* **Wanneer ik** opzoek ben naar een maatje, **Wil ik** meteen duidelijk hebben wat diegene zoekt, **Zodat ik** een duidelijk overzicht heb van de voorkeuren
+* **Wanneer ik** een account aanmaak, **Wil ik** mijn voorkeur zo duidelijk mogelijk aangeven, **Zodat ik** een betere match krijg voor het reizen
+
+Deze job stories hebben ons geholpen bij het uitbreiden van ons concept en om keuzes te maken die goed aansluiten bij de behoeften van de gebruikers.
+
 
 **Programma van Eisen:**
+Op basis van de job stories hebben we functionele eisen opgesteld die richting gaven aan het ontwerp en de technische uitwerking. Hier hebben we ook de moscow methode op toegepast om duidelijk te hebben wat onze prioriteiten zijn en wat we beter kunnen laten liggen voor deze tijd.
 
 ### Eigen ontwikkeling
 
 ### Bewijslast
 * Concepten
 * Job stories
+* Programma van eisen
 
 ## 3. Prototypen & uitwerken
 **Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.**
@@ -85,6 +148,14 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
 
 ### Eigen bijdragen
+We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen van mijn teamgenoten:
+
+| Teamlid | TIP | TOP |
+|---------|-----|-----|
+| Annabel | Soms kan je wat afgesloten zijn voor de ideeën van anderen, zoals met de locatie van de like- en dislike-knop. Misschien kan je iets opener zijn voor de ideeën van anderen. | Je bent erg behulpzaam, je helpt bijvoorbeeld altijd je teamgenoten. |
+| Laura   | Meer merge reviews vragen en als je ergens niet uitkomt, meer vragen stellen. | Lekker bezig, goede functies voor inloggen en andere features gemaakt. |
+| Stiene  | Soms eerst aan jezelf denken :) | Je bijt je er helemaal in vast en bent erg betrokken bij het project. |
+| Nicha   | Nog onderweg | Je pakt dingen zelf goed op en neemt je werk serieus, vraagt waar nodig, heel blij met jullie mooie ontwerp |
 
 ### Eigen ontwikkeling
 
@@ -107,6 +178,7 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 * Hulp vragen aan teamleden
 * Presentatie feedback sessies en eindpresentatie
 
+
 ## 6. Professioneel en georganiseerd ontwerpen
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
 
@@ -120,16 +192,27 @@ We hebben goed gekeken naar wat haalbaar is voor ons idee en daarbij de taken ve
 * Projectplanning in GitHub
 * Verslaglegging in GitHub
 
-| Projectplanning      |
-|----------------------|
-| Afbeelding           |
+| Projectplanning      | Eigen onderdelen  |
+|----------------------|-------------------|
+|<img width="897" height="500" alt="planning" src="https://github.com/user-attachments/assets/467a289f-54a0-45d5-bf64-1ce3684fcf6c" />|<img width="235" height="500" alt="mijn onderdelen" src="https://github.com/user-attachments/assets/1fa2ff09-ccce-43e7-80d2-633c13973339" />|
+
+Standup 16 maart:
+| Teamlid | Taak / Update |
+|---------|---------------|
+| Annabel | Filter op Discover page |
+| Laura   | Aanmelden bij andere gebruiker |
+| Roos    | Dingetjes fixen |
+| Stiene  | Match functie server-side |
+| Nicha   | Users dynamisch maken + klikbaar in chatroom |
 
 Standup 24 maart:
-| Annabel | Laura | Roos | Stiene | Nicha |To-do|
-|---------|-------|------|--------|-------|-----|
-|Filter van match pagina|De reis joinen optimaliseren --> meer naar de eisen kijken en afbeeldingen|Wachtwoorden moeten nog overeen komen|De afbeeldingen van de mensen erin zetten|Matches zie in je chatroom|Log-out knop toevoegen op profiel|
-| | |Style nog bijwerken|Knoppen uit elkaar halen|Styling van de chat| |
-
+| Teamlid | Taak / Update | To-do |
+|---------|---------------|-------|
+| Annabel | Filter van matchpagina | - |
+| Laura   | De reis joinen optimaliseren → meer naar de eisen kijken en afbeeldingen | - |
+| Roos    | Wachtwoorden moeten nog overeenkomen | Style nog bijwerken van alle pagina's en log-out knop toevoegen op profiel|
+| Stiene  | Afbeeldingen van de mensen erin zetten | Knopen uit elkaar halen matchen |
+| Nicha   | Matches zie in je chatroom | Styling van de chat |
 
 ## 7. Vakkundig en onderzoekend ontwerpen
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
