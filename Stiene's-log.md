@@ -92,17 +92,7 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 
 <img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
 <img width="698" height="252" alt="Scherm­afbeelding 2026-03-12 om 10 07 22" src="https://github.com/user-attachments/assets/c1d42349-3937-4119-a1e7-b21b02ead99a" />
-<img width="393" height="1817" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
-
-
-
-**Week 6:**
-We gaan onze 'app' valideren aan de hand van de volgende CMD method:
--Thinking out loud
-De test personen die ik heb ondervraagd zijn mijn zusje en een handje vol collega's
-
-**Week 7:**
-Uit de testen kwam de volgende Feedback
+<img height="300" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
 
 
 ***
@@ -150,8 +140,10 @@ De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.**
 
 **Week 6:**
-Ik ga de 'app' valideren aan de hand van de volgende CMD method:
-Thinking out loud
+We gaan onze 'app' valideren aan de hand van de volgende CMD method:
+-Thinking out loud
+De test personen die ik heb ondervraagd zijn mijn zusje en een wat collega's. Alle hebben een affiniteit met reizen dus zouden de app ook zelf kunnen gebruiken.
+
 * Vragen die worden gesteld per pagina:
 * Wat kan je hier doen denk je?
 * Wat valt je op?
@@ -180,14 +172,34 @@ Uit de testen kwam de volgende Feedback:
 * De bio is niet te zien op de profiel pagina
 * Rosan ging eerst naar profiel om een post aan te maken. 'Oh wacht gwn op het plusje! Ja, logisch.'
 
-![IMG_0717](https://github.com/user-attachments/assets/76d325b5-e68e-4ad9-b4f1-73590d44aa64)
-![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212)
+| | |
+|---|---|
+| ![IMG_0717](https://github.com/user-attachments/assets/76d325b5-e68e-4ad9-b4f1-73590d44aa64) | ![IMG_0718](https://github.com/user-attachments/assets/4856448c-8d15-494d-bf00-5bfa6c6e7212) |
 
 **Joey, een collega**
-*De stijl ziet er gaaf uit! Maar misschien iets te formeel voor reizigers. Of naja de kleuren vooral het lettertype en die streep maken het wel weer speels.
-*Ik zou de bio graag langer 
+* De stijl ziet er gaaf uit! Maar misschien iets te formeel voor reizigers. Of naja de kleuren vooral het lettertype en die streep maken het wel weer speels.
+* Ik zou de bio graag langer willen zodat ik beter kan zien wat ik typ. Dus meer een soort box.
+* Kan ik mijn profiel niet wijzigen. Ik zo dat graag willen doen door bijvoorbeeld op instellingen te klikken op profiel
+* De eerste foto op de matching pagina is wat lang waardoor ik niet meteen snap dan ik naar beneden moet swipen.
+* Het is simpel om een reis aan te maken maar ik zou misschien bij leeftijd of gender kunnen aangeven dat het niet uitmaakt
+* Je kan niet op een soort go knop klikken bij filters. Dat is wat onduidelijk.
+
+
+| |
+|---|
+| ![IMG_0722 2](https://github.com/user-attachments/assets/549b5475-dada-42ca-8a1c-325bd8dffa5e) |
+
 
 **Wendy, een collega**
+* De typografie ziet er schattig uit en past wel bij reizen ook.
+* De profielpagina voelt nog wat leeg misschien kan daar nog iets van een reisverslag of mijlpalen.
+* probeerd eerst op een profielfoto te tikken om meer info te zien, maar er gebeurde niks. Ze verwachtte daar een uitgebreide profielweergave.
+* Het zou leuk zijn als je een reisgeschiedenis kon bijhouden, zodat je kunt zien met wie je al eerder op reis bent geweest.
+* Ik zou graag reviews of ratings kunnen zien van eerdere reisgenootjes, zodat je weet wat je kunt verwachten van iemand.
+
+| |
+|---|
+| ![IMG_0729](https://github.com/user-attachments/assets/035f1ddd-ebfb-4f5c-afb6-a29504a253ad) |
 
 ***
 
@@ -211,10 +223,16 @@ Verder gaan we volgende week wat meer proberen pull requests van andere teamgeno
 
 Roos, Nicha en ik hebben op donderdag even de server doorgelopen om deze op te schonen. Annabel had van Sonja gehoord dat als je dingen uit comment in de server ze toch nog wel worden gelezen dus dat heb ik er van mijn kant ook even uitgehaald en opgeschoond.
 
+**Week 8**
+Er was nog een mooi voorbeeld, Ik mijn dingen aan het opschonen met linter maar had dit per ongeluk op de main gedaan(matchen en main lijkt op elkaar) Dit was me gelukkig nog nooit gebeurt. Ik wilden gelijk tijdig syncen als iet pushen maar dat snapt het systeem niet wat hij moet volgen dus daar ging het fout. Ik had de hele server code van Roos gekopieerd en de 3 merge conflicten die dat opleverden opgelost in VScode. Dit kon gwn omdat ik de laatste versie van de server van Roos had en verder zelf niets had gewijzigd. Sonja heeft meegekeken maar uiteindelijk heb ik het zelf opgelost.
+
+
 
 **Week 7**
 We hebben als feedback gekregen dat we de pull requests meer met elkaar via Github moeten doen. Dus nu assign ik bij grote veranderingen een teamlid en kijken we er even goed samen naar maar is dat ook zichtbaar in Github en kunnen we het makkelijk terug vinden als er iets mis gaat. Dit blijkt ook handig omdat de server.js steeds langer en gecompliceerder aan het worden is.
-<img width="1321" height="942" alt="Scherm­afbeelding 2026-03-19 om 14 54 25" src="https://github.com/user-attachments/assets/f55f65ff-cfa8-43a0-8ce2-af8f033ae196" />
+| |
+|---|
+| <img width="1321" height="942" alt="Scherm­afbeelding 2026-03-19 om 14 54 25" src="https://github.com/user-attachments/assets/f55f65ff-cfa8-43a0-8ce2-af8f033ae196" /> |
 
 Ik ben niet de beste in mooie nette css schrijven. (Ik ben daar ongeduldig mee en ik wil gewoon dat het er mooi uit ziet) Dat weet ik van mezelf dus heb ik Nicha en Roos gevraagd of ze die even konden nalopen, omdat ik weet dat zij hier wel netjes en contentieus in zijn:)
 
@@ -228,7 +246,9 @@ Ik ben niet de beste in mooie nette css schrijven. (Ik ben daar ongeduldig mee e
 **Week 4:**
 De volgende stap in ons project was het verdelen van de schermen onder de teamleden. Hiervoor hebben we een Kanban bord aangemaakt in github waar we samen alle belangrijkste schermen op hebben aangemaakt als issue. Iedereen koos welke ze wilden coderen. Het is fijn dat we dit in Github kunnen doen want dat houdt het overzichtelijk en iedereen weet ook waar ze aan toe is en waar andere mee bezig zijn.
 
-<img height="878" alt="kanban bord" src="https://github.com/user-attachments/assets/9bd52aa0-8128-4b72-ba52-77194ca4aa89" />
+| |
+|---|
+| <img height="878" alt="kanban bord" src="https://github.com/user-attachments/assets/9bd52aa0-8128-4b72-ba52-77194ca4aa89" /> |
 
 **Week 7**
 We hebben even samen gekeken naar waar iedereen mee bezig was, wat die heeft gedaan en wat we nog moeten doen. De deadline komt namelijk steeds dichterbij en het is goed om op tijd even een kleine inventarisatie te maken.
@@ -236,7 +256,9 @@ Ik loop aardig op schema. Ik heb de frond-end van matching en profiel gedaan, de
 
 **Week 8**
 We hebben een lijst gemaakt met standaarden en alles om onze app langs te leggen. Er kwamen nog wat punten naar boven die we nog even moesten checken. Deze hebben we verdeeld over het team.
-<img width="620" height="715" alt="Scherm­afbeelding 2026-03-30 om 14 35 22" src="https://github.com/user-attachments/assets/987fc2f3-5f8c-403a-b6b5-2a32287fc83f" />
+| |
+|---|
+| <img width="620" height="715" alt="Scherm­afbeelding 2026-03-30 om 14 35 22" src="https://github.com/user-attachments/assets/987fc2f3-5f8c-403a-b6b5-2a32287fc83f" /> |
 
 
 ***
@@ -246,18 +268,22 @@ We hebben een lijst gemaakt met standaarden en alles om onze app langs te leggen
 
 **standaarden en linters**
 In week 8 had ik eindelijk een idee van wat linters nu precies is. Een linter is een soort tool die je code automatisch controleert op fouten en stijlproblemen. Denk aan ontbrekende puntkomma's, verkeerde inspringing of variabelen die je aanmaakt maar nooit gebruikt. Het helpt om de code consistent en netjes te houden, zeker als je met een team werkt.
-Voor ons groepje had Annabel de linter al aangemaakt, maar er stond nog niet veel in. Ik heb onderzocht welke regels er nog aan toegevoegd zouden kunnen worden om de code strakker te maken. 
+Voor ons groepje had Annabel de linter al aangemaakt en Nicha heeft er meer aan toegevoegd. Ik heb er in het begin vooral ruzie mee gehad maar daarna snapten ik hoe ik het kon gebruiken. Wel denk ik dat je dit echt aan het begin van het project moet installeren anders krijg je mega veel foutmeldingen die je weer op moet lossen.
 
 
 **performance**
-De performance van onze site is wel prima. Hij laadt snel doordat afbeeldingen via Multer geoptimaliseerd worden opgeslagen en we geen onnodige scripts inladen. Dit heb ik gecontroleerd via Lighthouse in de browser.
-<img width="867" height="528" alt="Scherm­afbeelding 2026-03-31 om 15 15 39" src="https://github.com/user-attachments/assets/d67897ea-4fe1-4087-9d50-669a03148a83" />
+De performance van onze site is wel prima, beetje aan de lage kant. Ik heb below the fold wel lazy loading gebruikt maar omdat we verder niet veel scroll hebben kan dit niet overal. De performance heb ik gecontroleerd via Lighthouse in de browser.
+| |
+|---|
+| <img width="867" height="528" alt="Scherm­afbeelding 2026-03-31 om 15 15 39" src="https://github.com/user-attachments/assets/d67897ea-4fe1-4087-9d50-669a03148a83" /> |
 
 
 **toegankelijkheid**
 In week 8 zag ik dat de oranje tekstkleur te licht was en daardoor slecht leesbaar. Ik heb de kleur iets donkerder gemaakt en dit gecontroleerd via een contrastchecker. Daarmee voldoet de tekst nu aan de WCAG-norm.
-<img width="1234" height="453" alt="Scherm­afbeelding 2026-03-31 om 14 17 47" src="https://github.com/user-attachments/assets/fa229fad-daf9-4519-bb62-5346b455f5ea" />
-<img width="373" height="521" alt="Scherm­afbeelding 2026-03-31 om 14 17 35" src="https://github.com/user-attachments/assets/ea68c163-8af8-4a6f-a365-e4b1fbc7280f" />
+
+| | |
+|---|---|
+| <img width="1234" height="453" alt="Scherm­afbeelding 2026-03-31 om 14 17 47" src="https://github.com/user-attachments/assets/fa229fad-daf9-4519-bb62-5346b455f5ea" /> | <img width="373" height="521" alt="Scherm­afbeelding 2026-03-31 om 14 17 35" src="https://github.com/user-attachments/assets/ea68c163-8af8-4a6f-a365-e4b1fbc7280f" /> |
 
 
 **License**
@@ -270,7 +296,9 @@ Een uitgebreide license zoals de GPL zou een beetje overbodig zijn. GPL is eigen
 Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekent dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
 
 Uiteindelijk heb ik gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Belangrijk voor Nicha's punt: MIT vereist wel dat de originele license en de namen van de makers altijd meegeleverd worden als iemand de code gebruikt of verspreidt. Iemand kan dus niet zomaar claimen dat het zijn eigen werk is. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 verder niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
-<img width="1004" height="918" alt="Scherm­afbeelding 2026-03-23 om 10 34 25" src="https://github.com/user-attachments/assets/2e24dc5d-af35-41d1-83ca-b187b778884b" />
+| |
+|---|
+| <img width="1004" height="918" alt="Scherm­afbeelding 2026-03-23 om 10 34 25" src="https://github.com/user-attachments/assets/2e24dc5d-af35-41d1-83ca-b187b778884b" /> |
 
 
 ***
