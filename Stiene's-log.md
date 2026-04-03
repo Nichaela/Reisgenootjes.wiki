@@ -92,7 +92,7 @@ We hebben een duidelijke visuele hiërarchie door de belangrijke informatie zoal
 
 <img width="641" height="645" alt="Ontdek" src="https://github.com/user-attachments/assets/5fa71ed3-ad2d-447a-889a-0c167c30e814" />
 <img width="698" height="252" alt="Scherm­afbeelding 2026-03-12 om 10 07 22" src="https://github.com/user-attachments/assets/c1d42349-3937-4119-a1e7-b21b02ead99a" />
-<img height="300" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
+<img height="600" alt="swipen" src="https://github.com/user-attachments/assets/30086a62-8f97-4a67-bb83-5eec2c604a09"/>
 
 
 ***
