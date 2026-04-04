@@ -51,7 +51,7 @@ Ik heb de ESLint configuratie bekeken van Annabel en een nieuwe regel toegevoegd
 ***
 
 #### EJS
-
+EJS staat voor Embedded JavaScript en wordt gebruikt om JavaScript te combineren met HTML. Hierdoor kun je dynamische gegevens vanuit de server direct tonen op een pagina, zonder dat je alles handmatig hoeft aan te passen in losse HTML bestanden. Het handige aan EJS is dat je data uit MongoDB kunt ophalen en automatisch kunt weergeven in de frontend. Zo kun je gebruikersgegevens, reizen of berichten op een overzichtelijke manier tonen. Daarnaast helpt EJS om code overzichtelijk te houden, omdat je herbruikbare onderdelen kunt maken zoals een header of footer. Ook worden gegevens veilig weergegeven, waardoor speciale tekens niet direct als code worden uitgevoerd.
 
 ***
 
@@ -260,3 +260,13 @@ Met validator kun je bijvoorbeeld controleren:
 Het voordeel hiervan is dat je al vóórdat data opgeslagen wordt fouten kunt onderscheppen. Hierdoor blijft de database schoner en voorkom je problemen later in het systeem. Daarnaast draagt validator ook bij aan veiligheid, omdat het voorkomt dat ongecontroleerde input direct wordt doorgestuurd naar de server.
 
 Wat ik hiervan geleerd heb, is dat goede validatie niet alleen helpt tegen fouten van gebruikers, maar ook een belangrijk onderdeel is van beveiliging. Het zorgt ervoor dat alleen gegevens die aan de juiste voorwaarden voldoen verder verwerkt worden. Ook krijgt de gebruiker gelijk feedback dat het wachtwoord niet lang genoeg is of het email adres ongeldig is.
+
+#### Waarom security belangrijk is bij MongoDB
+
+Binnen het project maken we gebruik van MongoDB als database, het is belangrijk dat ook daar goed wordt nagedacht over beveiliging. In MongoDB worden gegevens opgeslagen van gebruikers, zoals accountinformatie, wachtwoorden en andere persoonlijke data. Wanneer de database niet goed beveiligd is, kunnen gevoelige gegevens toegankelijk worden voor onbevoegden. 
+
+Een belangrijk onderdeel hierbij is dat verbindingen met de database veilig verlopen. Daarom worden databasegegevens meestal niet direct in de code geplaatst, maar opgeslagen in een `.env` bestand. Op die manier houden we de gebruikersnamen, wachtwoorden en connectiestrings buiten de publieke codebase en worden deze niet zichtbaar wanneer de code op Github wordt geplaatst.
+
+Daarnaast is het belangrijk dat gegevens die naar de database gestuurd worden eerst gecontroleerd worden. Wanneer invoer van gebruikers direct in database queries terechtkomt zonder controle, kan dit risico geven op ongewenste aanpassingen of foutieve data in de database. Daarom werkt inputvalidatie, bijvoorbeeld met validator, ook als extra bescherming voor MongoDB. Ook de wachtwoorden worden niet direct opgeslagen in de database, maar eerst gehasht met bcryptjs. Daardoor staan er geen leesbare wachtwoorden in MongoDB en blijven gebruikersgegevens beter beschermd als er ooit toegang tot de database zou ontstaan.
+
+Wat ik hierbij geleerd heb, is dat security niet stopt bij de frontend of servercode, maar juist ook belangrijk is bij de database zelf. Omdat daar alle gegevens samenkomen, moet je extra zorgvuldig omgaan met wat je opslaat, hoe je verbinding maakt en welke data wordt toegelaten.
