@@ -148,6 +148,22 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
 
 ### Eigen bijdragen
+Om de app te testen hebben we besloten om gebruikerstesten te doen. Ik heb mijn test afgelegd met Ingrid en dit is wat er uit haar test is gekomen:
+* Er staat nog hier en daar fake tekst
+* Bio was voor Ingrid niet helemaal duidelijk wat je daar precies moet neerzetten
+* De input velden van bio en opzoek naar gaan niet automatisch mee in de lengte waardoor je horizontaal moet scrollen om te zien wat je allemaal hebt opgeschreven, dit werd niet als prettig ervaren
+* Er was geen terugpijltje op de post pagina waardoor er verwarring was over het terug gaan naar het overzicht
+
+Verder was Ingrid zeer te spreken over de app en was het voor haar snel al duidelijk wat de bedoeling was. Ze vind het een leuk concept waarvan ze denkt dat het snel zou aansluiten in de doelgroep waarvoor het bedoelt is.
+
+Wat ik wil meenemen uit deze test zijn een paar kleine aanpassingen. Het viel me op dat over het algemeen voor wat we wilde bereiken de app goed te volgen is, alleen een paar kleine puntjes die niet duidelijk zijn of werken. Ik wil de fake tekst nog vervangen voor echte tekst, dit komt ook professioneler over. Ook wil ik nog even kijken naar het registreer formulier en dan vooral de puntjes die benoemd waren/opvielen. En het terugpijltje op de post pagina.
+
+|            | Fake test| Terugpijltje | Input veld| Afbeeldingen|
+|------------|----------|--------------|-----------|-------------|
+|Voor de test|<img width="203" height="500" alt="horizontaal scrollen" src="https://github.com/user-attachments/assets/b9a493ee-4df4-4f06-9959-9fcaa6004d08" />|<img width="203" height="500" alt="zonder pijl" src="https://github.com/user-attachments/assets/262ff718-1c97-4ed9-869e-bc16e5e62205" />|<img width="203" height="500" alt="horizontaal scrollen" src="https://github.com/user-attachments/assets/fade54a5-69c2-426b-b0c4-d47b60c5d8f0" />|<img width="203" height="500" alt="horizontaal scrollen fix" src="https://github.com/user-attachments/assets/4b8ac225-ab2c-435e-a629-c8bb566c9223" />|
+|Na de test  |<img width="203" height="500" alt="met tekst" src="https://github.com/user-attachments/assets/afe92403-6455-49b1-9e2d-730278c15c91" />|<img width="203" height="500" alt="met pijl" src="https://github.com/user-attachments/assets/d7c206e9-334f-4d7c-903c-d76eda9f8a95" />|<img width="203" height="500" alt="horizontaal scrollen fix" src="https://github.com/user-attachments/assets/5a35ecf1-bcb0-42d6-ac32-90ad546a3870" />|<img width="203" height="500" alt="input afbeeldingen" src="https://github.com/user-attachments/assets/84e9284e-b45c-4bce-b7b0-cae9abe921f8" />|
+
+ 
 
 ### Eigen ontwikkeling
 
