@@ -491,6 +491,7 @@ terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat
 3. alleen matches in chat laten zien
 4. Checklist afmaken
 5. App testen met doelgroep
+6. Chat en profiel componenten nakijken op afspraken
 
 Checklist:
 * [  ] Beveiligde routes maken > url niet id laten zien
