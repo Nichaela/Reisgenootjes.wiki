@@ -134,8 +134,6 @@ De matchroute moet gegevens van andere personen uit de database halen om te late
 **Week 7**
 De puntjes op de I! Ik heb de laatste bugs uit mijn pagina's gehaald en eventjes goed gemerged De foto's van de profielen deden het namelijk nog niet bij iedereen omdat ik nog niet had gemerged nadat ik alle profielen had aangemaakt. Dus deze staan nu bij iedereen netjes:) Verder heb ik getest en deze testresultaten zo goed als ik kon nog verwerkt. In het vervolg moet ik iets eerder testen zodat het nog beter voldoet aan de wensen van de gebruiker.
 
-- Readme aandeel?
-
 
 ***
 
