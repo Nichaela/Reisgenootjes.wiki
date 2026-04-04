@@ -72,7 +72,10 @@ We hebben dit uiteindelijk niet toegepast, maar achteraf als we meer tijd hadden
 
 Verder zijn dit wat aantekeningen die ik tijdens de les gemaakt heb weet niet of het duidelijk is maar het heeft me wel geholpen om de abstracte logica van dit vak eigen te maken en uiteindelijk mee te werken voor het project:
 
-
+| | |
+|--|--|
+| <img width="300" src="https://github.com/user-attachments/assets/7d3130c0-797d-492e-80d3-2cec5efbf5d5" alt="IMG_0713"> | <img width="300" src="https://github.com/user-attachments/assets/b9128439-7aba-4760-8105-f6a71fcaee11" alt="IMG_0714"> |
+| <img width="300" src="https://github.com/user-attachments/assets/a7b46d88-5cdc-4314-b4cb-bd64c3bac112" alt="IMG_0715"> | <img width="300" src="https://github.com/user-attachments/assets/acc583a5-8ffa-4fc1-be42-8d7e74c8db31" alt="IMG_0716"> |
 
 ***
 
@@ -273,6 +276,9 @@ Voor ons groepje had Annabel de linter al aangemaakt en Nicha heeft er meer aan 
 
 **performance**
 De performance van onze site is wel prima, beetje aan de lage kant. Ik heb below the fold wel lazy loading gebruikt maar omdat we verder niet veel scroll hebben kan dit niet overal. De performance heb ik gecontroleerd via Lighthouse in de browser.
+Wat ik in het vervolg zou toe voegen (kwam hier een beetje laat achter) is sharp installeren. Die comprimeert of verandert geuploadden Jpeg of png naar Webp. Dit werkt ook goed samen met Multer. Nu had ik net alle profielen er mooi en netjes ingezet dus ging het voor de performance nu niet meer zoveel uitmaken.
+Daarnaast zou het 'minifyen' van CSS en JS de laadtijd verder kunnen verbeteren.
+
 | |
 |---|
 | <img width="867" height="528" alt="Scherm­afbeelding 2026-03-31 om 15 15 39" src="https://github.com/user-attachments/assets/d67897ea-4fe1-4087-9d50-669a03148a83" /> |
@@ -296,6 +302,7 @@ Een uitgebreide license zoals de GPL zou een beetje overbodig zijn. GPL is eigen
 Uiteindelijk heb ik getwijfeld tussen twee licenses die goed bij ons project aansluiten: Apache 2.0 en MIT. Als je de twee naast elkaar legt, is er eigenlijk niet zoveel verschil. Het verschil zit hem voornamelijk op juridisch gebied: Apache 2.0 biedt patentbescherming, wat betekent dat gebruikers van de code geen patentclaims kunnen indienen tegen de maker. Ook vereist Apache 2.0 dat wijzigingen in de code gedocumenteerd worden.
 
 Uiteindelijk heb ik gekozen voor MIT. Deze license wordt wereldwijd het meest gebruikt en is de standaard binnen veel open source projecten. Belangrijk voor Nicha's punt: MIT vereist wel dat de originele license en de namen van de makers altijd meegeleverd worden als iemand de code gebruikt of verspreidt. Iemand kan dus niet zomaar claimen dat het zijn eigen werk is. Voor ons schoolproject is de extra juridische bescherming van Apache 2.0 verder niet nodig. MIT is kort, duidelijk en wordt door iedereen herkend, ook door platforms zoals GitHub.
+
 | |
 |---|
 | <img width="1004" height="918" alt="Scherm­afbeelding 2026-03-23 om 10 34 25" src="https://github.com/user-attachments/assets/2e24dc5d-af35-41d1-83ca-b187b778884b" /> |
