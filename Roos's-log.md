@@ -148,14 +148,6 @@ Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp t
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
 
 ### Eigen bijdragen
-We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen van mijn teamgenoten:
-
-| Teamlid | TIP | TOP |
-|---------|-----|-----|
-| Annabel | Soms kan je wat afgesloten zijn voor de ideeën van anderen, zoals met de locatie van de like- en dislike-knop. Misschien kan je iets opener zijn voor de ideeën van anderen. | Je bent erg behulpzaam, je helpt bijvoorbeeld altijd je teamgenoten. |
-| Laura   | Meer merge reviews vragen en als je ergens niet uitkomt, meer vragen stellen. | Lekker bezig, goede functies voor inloggen en andere features gemaakt. |
-| Stiene  | Soms eerst aan jezelf denken :) | Je bijt je er helemaal in vast en bent erg betrokken bij het project. |
-| Nicha   | Nog onderweg | Je pakt dingen zelf goed op en neemt je werk serieus, vraagt waar nodig, heel blij met jullie mooie ontwerp |
 
 ### Eigen ontwikkeling
 
@@ -169,6 +161,16 @@ We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen va
 **Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning.**
 
 ### Eigen bijdragen
+
+We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen van mijn teamgenoten:
+
+| Teamlid | TIP | TOP |
+|---------|-----|-----|
+| Annabel | Soms kan je wat afgesloten zijn voor de ideeën van anderen, zoals met de locatie van de like- en dislike-knop. Misschien kan je iets opener zijn voor de ideeën van anderen. | Je bent erg behulpzaam, je helpt bijvoorbeeld altijd je teamgenoten. |
+| Laura   | Meer merge reviews vragen en als je ergens niet uitkomt, meer vragen stellen. | Lekker bezig, goede functies voor inloggen en andere features gemaakt. |
+| Stiene  | Soms eerst aan jezelf denken :) | Je bijt je er helemaal in vast en bent erg betrokken bij het project. |
+| Nicha   | Nog onderweg | Je pakt dingen zelf goed op en neemt je werk serieus, vraagt waar nodig, heel blij met jullie mooie ontwerp |
+
 
 ### Eigen ontwikkeling
 
@@ -218,6 +220,27 @@ Standup 24 maart:
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
 ### Security
-* xss
-* bcryptjs
-* validator
+Tijdens het maken van dit project was bij mijn onderdeel security wel erg nodig om het veilig te houden voor de gebruikers. Ik vond het daarom ook leuk om mij daarin te verdiepen. Tijdens de les hebben we het gehad over security en hoe belangrijk dit is voor een database en server. Omdat de gebruikers op onze app/website gegevens invoeren en persoonlijke informatie delen, is het belangrijk dat deze gegevens goed beschermd worden. Binnen ons project heb ik daarom gekeken naar verschillende securitymaatregelen die helpen om de applicatie veiliger te maken. Hierbij heb ik mij verdiept in xss, bcryptjs en validator.
+
+#### xss
+XSS staat voor Cross-Site Scripting. Dit is een vorm van beveiligingsrisico waarbij een gebruiker kwaadaardige code kan invoeren in een formulier of invoerveld, waarna deze code uitgevoerd wordt in de browser van een andere gebruiker. Dit kan bijvoorbeeld gebeuren wanneer iemand HTML of JavaScript invoert in een tekstveld en deze invoer zonder controle direct op de website wordt weergegeven. Om dit te voorkomen is het belangrijk dat invoer van gebruikers altijd gecontroleerd en veilig weergegeven wordt. Het is erg belangrijk om hier rekening mee te houden zodat je kan voorkomen dat gebruikers schadelijke scripts kunnen toevoegen aan de website, helemaal in ons project waar we veel gebruik maken van input velden en invul formulieren.
+
+Wat ik hiervan geleerd heb, is dat iets wat op het eerste gezicht onschuldig lijkt, zoals een tekstveld, toch een beveiligingsrisico kan vormen als invoer niet goed gecontroleerd wordt. Security begint dus al bij het verwerken van simpele gebruikersinput. Als je zelf zo'n invul formulier invult ben je helemaal niet met mensen die hier andere bedoelingen mee kunnen hebben en geeft je daar ook meer inzicht over. Wie had gedacht wat je wel allemaal niet met een input veld kan doen.
+
+#### bcryptjs
+bcryptjs is een library die gebruikt wordt om wachtwoorden veilig op te slaan in de database. Wanneer een gebruiker een account aanmaakt, wordt het wachtwoord niet letterlijk opgeslagen, maar eerst versleuteld. Dit proces heet hashing. Het voordeel hiervan is dat het originele wachtwoord niet meer direct zichtbaar is, ook niet wanneer iemand toegang krijgt tot de database. In plaats daarvan wordt er een lange versleutelde reeks opgeslagen die niet zomaar terug te herleiden is naar het oorspronkelijke wachtwoord. Bij het inloggen wordt het ingevoerde wachtwoord opnieuw vergeleken met de opgeslagen hash. Als deze overeenkomen, krijgt de gebruiker toegang. Het is veel veiliger voor de gebruiker, stel dat de database gehackt word kunnen ze de wachtwoorden niet achterhalen.
+
+Wat ik hierbij interessant vond, is dat gebruikers vaak alleen merken dat een wachtwoord werkt of niet werkt, maar dat daar achter de schermen een heel beveiligingsproces achter zit om hun gegevens veilig te houden. Ook grappig om te zien in de database hoe dat werkt. Ik heb bijvoorbeeld in het begin vak al dezelfde wachtwoorden gebruikt en de hash lijkt niet op elkaar. Het is dus echt een unieke reeks van cijfers, letters en tekens.
+
+#### validator
+Validator is een library die gebruikt wordt om invoer van gebruikers te controleren voordat deze verder verwerkt wordt. Dit betekent dat je kunt controleren of gegevens voldoen aan bepaalde voorwaarden, bijvoorbeeld of een e-mailadres echt een geldig formaat heeft. Bij formulieren is dit belangrijk, omdat gebruikers anders verkeerde of onbruikbare gegevens kunnen invoeren. Ook helpt het om onveilige input tegen te houden.
+
+Met validator kun je bijvoorbeeld controleren:
+* of een e-mailadres correct is opgebouwd  
+* of een wachtwoord een minimale lengte heeft  
+* of tekst geen ongewenste tekens bevat  
+* of velden niet leeg zijn  
+
+Het voordeel hiervan is dat je al vóórdat data opgeslagen wordt fouten kunt onderscheppen. Hierdoor blijft de database schoner en voorkom je problemen later in het systeem. Daarnaast draagt validator ook bij aan veiligheid, omdat het voorkomt dat ongecontroleerde input direct wordt doorgestuurd naar de server.
+
+Wat ik hiervan geleerd heb, is dat goede validatie niet alleen helpt tegen fouten van gebruikers, maar ook een belangrijk onderdeel is van beveiliging. Het zorgt ervoor dat alleen gegevens die aan de juiste voorwaarden voldoen verder verwerkt worden. Ook krijgt de gebruiker gelijk feedback dat het wachtwoord niet lang genoeg is of het email adres ongeldig is.
