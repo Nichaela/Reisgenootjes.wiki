@@ -128,7 +128,7 @@ Wij vonden het erg belangrijk om een duidelijk overzicht te maken van de scherme
 **Werkend prototype:**
 Hier komt alles over de code uitdagingen, wat ik heb gedaan en waar ik tegenaan liep
 
-Week 4:
+_Week 4:_
 Het design was zo goed als af en vanaf waardoor we de taakverdeling konden starten. Iedereen kreeg een onderdeel, ik heb gekozen voor de onboarding. Hier valt het welkom scherm, inlogscherm en registreer scherm onder. Het lijkt me een leuke uitdaging met veel back en frontend mogelijkheden. 
 
 Laura en ik kwamen al snel samen tegen een probleem aan, we hadden allebei een formulier wat over meerdere "pagina's" verliep. Als je allemaal verschillende forms aanmaakt voor de verschillende stappen per pagina kregen we gedoe met de database, omdat het dan allemaal als losse gegevens word opgeslagen. Dit is natuurlijk niet handig als het over 1 persoon gaat. We hebben hier hulp voor gevraagd aan Ivo en kwamen snel tot de conclusie dat we een multi-step form nodig hadden. Omdat we dit allebei nodig hadden, hebben we een form.css en form.js aangemaakt zodat we het allebei kunnen gebruiken. 
@@ -136,7 +136,7 @@ Laura en ik kwamen al snel samen tegen een probleem aan, we hadden allebei een f
 Deze week heb ik me vooral gefocust om het ontwerp van de pagina's die ik ging doen in de code te zetten. Vooral gefocust op het registreren, omdat dit nog een behoorlijk formulier was en het er wel zo goed mogelijk uit wilde laten zien.
 
 
-Week 5:
+_Week 5:_
 Ik merk dat ik het lastig vind om me te focussen op 1 ding, ik ga al snel van registreren naar inloggen naar de welkom pagina. Ik switch daarin wel heel erg met waar ik mee bezig ben, en in de tussentijd probeer ik iedereen zo goed mogelijk te helpen waar vraag is. 
 
 Toch heb ik mij deze week erg gefocust op het wachtwoord vergeten stuk. Ik wilde heel graag kijken wat daarin de mogelijkheden waren en of het echt een mogelijkheid was. Na een klein onderzoek kwam ik er al snel achter dat dit het geval was. Ik heb dit voornamelijk met behulp van ChatGPT tot stand kunnen brengen. Bij ieder stukje waarvan hij zei wat ik moest doen heb ik wel gevraagd of ie het kan uitleggen zodat ik ook begrijp wat ik nou aan het doen ben. 
@@ -149,12 +149,27 @@ Ook ben ik deze week gelijk bezig gegaan met security omdat ie moeilijk ging doe
 * Validator
 
 
-Week 6:
+_Week 6:_
+Deze week ben ik vooral bezig geweest om met Nicha te kijken naar de code. Door al het mergen was er wat code verwijderd en sommige stukken stonden dubbel. Hier hebben we ons erg mee bezig gehouden en heeft een lange tijd geduurd voordat het weer klopte. 
+
+Verder heb ik mijn onderdelen verder uitgewerkt voornamelijk gekeken naar de require velden die pas na het submitten wilde aangeven dat er iets niet was ingevuld of dat een wachtwoord niet lang genoeg was. Ook kreeg je daar geen melding van en moest je zelf kijken wat hierin dan het probleem was. Dit heb ik opgelost doormiddel van javascript toe te voegen zodat hij de velden wel herkende als require er niet pas bij de submit button bekent werd. Ook dat je dan een melding krijgt als het niet klopt.
+
+_Week 7:_
+Ik kwam er achter dat het stukje met wachtwoord en herhaal wachtwoord nog niet overeen kwamen. Je kon bij herhaal wachtwoord iets heel anders invoeren dan je hebt bij wachtwoord. Dat is natuurlijk niet de bedoeling en dit moest even gefixed worden. 
+
+Ook wilde ik graag dat je ervoor kan kiezen om je wachtwoord te zien zodat je weet wat je hebt getypt. Dit was al snel op te lossen met een stukje javascript waardoor je op het oogje kan klikken en je dan je wachtwoord kan zien en weer niet zien.
+
+_Week 8:_
+Nu echt nog de laatste dingen aan het ontwerp, vooral de styling bijwerken. Ik heb nog een dark/light mode toegevoegd en daarin heel wat styling moeten aanpassen. Voornamelijk kleurcodes en img met svg afbeeldingen erin. Deze veranderen natuurlijk niet mee van kleur als het geen svg is. Dit heeft behoorlijk wat tijd gekost, omdat ik iedere pagina af was gegaan om te kijken wat er nog gedaan moet worden. 
+
+Ook heb ik deze week getest en daar kwamen een paar punten uit die ik nog wilde veranderen in het ontwerp. Ik wilde zelf ook nog even kijken naar de afbeeldingen toevoegen in het registreer formulier. In het ontwerp hadden we het op een mooiere manier vormgegeven en ik wilde toch nog even kijken of dat mogelijk was in de code. Ik moet eerlijk zeggen dat ik zeer tevreden ben met het hoe het eruit is gekomen, wat dus ook leuk is dat je de afbeelding ook echt kan zien.
 
 ### Eigen ontwikkeling
 In het begin vond ik het wel lastig om niet uitgebreide schermschetsen te maken, het is toch iets wat ik snel al doe omdat het in mijn vakgebied ligt. Nu hebben we er samen ongeveer 3 dagen aan besteed en was dat de enige tijd die we hadden voordat we verder moesten met de lessen en coderen. Het heeft wel heel erg geholpen dat we er niet heel veel tijd voor hadden, omdat je dan ook niet eindeloos kan discussiëren of het ontwerp continu veranderen. Hierdoor zijn we snel en op tijd begonnen het coderen. 
 
 Ik heb wel geleerd dat het niet altijd belangrijk is om een super goed ontwerp te hebben als dat niet de hoofdzaak is, soms is het belangrijker om je aandacht op andere dingen te focussen die belangrijker zijn, niet alles hoeft perfect te zijn.
+
+Met het coderen ging het goed, ik heb veel vragen gesteld aan mijn groepje en als ik er niet met hun samen uitkwam heb ik chatGPT op hulp gevraagd. Toch moet ik echt leren om niet gelijk alles links te laten liggen als mensen vragen of hulp nodig hebben. Ik merk dat mijn werk daar soms onder kan leiden. Het houd natuurlijk niet in dat ik geen antwoord meer geef of niet meer help, maar het moet wel in combinatie zijn met mijn werk. Ook is het in een volgend project misschien beter dat ik 1 functie bijvoorbeeld inloggen gelijk goed uitwerk en niet van het ene naar het andere en weer terug. Dan kan gelijk iets goed zijn en kost het opzoek gaan naar fouten of dingen die nog aangepast moeten worden minder moeten.
 
 ### Bewijslast
 * Schermschetsen
