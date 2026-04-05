@@ -348,7 +348,7 @@ Daarnaast is het belangrijk dat gegevens die naar de database gestuurd worden ee
 
 Wat ik hierbij geleerd heb, is dat security niet stopt bij de frontend of servercode, maar juist ook belangrijk is bij de database zelf. Omdat daar alle gegevens samenkomen, moet je extra zorgvuldig omgaan met wat je opslaat, hoe je verbinding maakt en welke data wordt toegelaten.
 
-###Visuele hiërarchie & consistentie
+### Visuele hiërarchie & consistentie
 Naast security heb ik ook gekeken naar visuele standaarden binnen het project. Omdat we met meerdere mensen aan de frontend werkten, was het belangrijk dat de pagina's er consistent uitzagen. Denk aan het gebruik van dezelfde kleuren, fonts en knoppen op elke pagina. We hadden dit al deels vastgelegd in het stijlblad, maar in de praktijk merkte ik dat het toch kon afwijken als iedereen zelfstandig aan het coderen was.
 
 Bij visuele hiërarchie heb ik gekeken of het voor de gebruiker duidelijk is wat het belangrijkst is op een pagina. Dat doe je bijvoorbeeld door koppen groter te maken dan gewone tekst, genoeg witruimte te gebruiken en knoppen duidelijk te onderscheiden van andere elementen. Dit heb ik meegenomen bij het opmaken van de onboarding pagina's die ik heb gemaakt.
