@@ -201,7 +201,6 @@ Wat ik wil meenemen uit deze test zijn een paar kleine aanpassingen. Het viel me
 |Voor de test|<img width="203" height="500" alt="horizontaal scrollen" src="https://github.com/user-attachments/assets/b9a493ee-4df4-4f06-9959-9fcaa6004d08" />|<img width="203" height="500" alt="zonder pijl" src="https://github.com/user-attachments/assets/262ff718-1c97-4ed9-869e-bc16e5e62205" />|<img width="203" height="500" alt="horizontaal scrollen" src="https://github.com/user-attachments/assets/fade54a5-69c2-426b-b0c4-d47b60c5d8f0" />|<img width="203" height="500" alt="horizontaal scrollen fix" src="https://github.com/user-attachments/assets/4b8ac225-ab2c-435e-a629-c8bb566c9223" />|
 |Na de test  |<img width="203" height="500" alt="met tekst" src="https://github.com/user-attachments/assets/afe92403-6455-49b1-9e2d-730278c15c91" />|<img width="203" height="500" alt="met pijl" src="https://github.com/user-attachments/assets/d7c206e9-334f-4d7c-903c-d76eda9f8a95" />|<img width="203" height="500" alt="horizontaal scrollen fix" src="https://github.com/user-attachments/assets/5a35ecf1-bcb0-42d6-ac32-90ad546a3870" />|<img width="203" height="500" alt="input afbeeldingen" src="https://github.com/user-attachments/assets/84e9284e-b45c-4bce-b7b0-cae9abe921f8" />|
 
- 
 
 ### Eigen ontwikkeling
 
@@ -216,8 +215,27 @@ Wat ik wil meenemen uit deze test zijn een paar kleine aanpassingen. Het viel me
 
 ### Eigen bijdragen
 
-We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen van mijn teamgenoten:
+Feedback sessies op school:
+**Presentatie week 3**
+- Onze andere ideeen in de wiki zetten (tot en met waarom)
+- ⁠⁠We hebben heel veel ambities, houd het haalbaar.
+- ⁠⁠Op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen
 
+**Ivo 19/03/2026**
+- Wiki ziet er goed uit
+- Ziet dat het bijgehouden wordt.
+- Met screenshots werken om bewijslast te tonen.
+- Meer onderbouwen, voor een hoger cijfer meer technische analyse. Voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
+- Onderzoek doen naar wat je doet, vertel over nodemailer
+- Op het einde duiken in o.a. coding standards toegankelijkheid etc. op basis van competentie 7.
+- Voortaan elkaars pull requests reviewen!
+
+**Ivo 30/03/2026**
+- Code standaarden zijn belangrijk
+- Dat je met ESlint regels makkelijk dit kan nakijken
+- Vertelde dat hij een regel op teams heeft gestuurd als voorbeeld
+
+We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen van mijn teamgenoten:
 | Teamlid | TIP | TOP |
 |---------|-----|-----|
 | Annabel | Soms kan je wat afgesloten zijn voor de ideeën van anderen, zoals met de locatie van de like- en dislike-knop. Misschien kan je iets opener zijn voor de ideeën van anderen. | Je bent erg behulpzaam, je helpt bijvoorbeeld altijd je teamgenoten. |
