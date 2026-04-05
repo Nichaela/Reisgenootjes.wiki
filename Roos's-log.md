@@ -128,6 +128,29 @@ Wij vonden het erg belangrijk om een duidelijk overzicht te maken van de scherme
 **Werkend prototype:**
 Hier komt alles over de code uitdagingen, wat ik heb gedaan en waar ik tegenaan liep
 
+Week 4:
+Het design was zo goed als af en vanaf waardoor we de taakverdeling konden starten. Iedereen kreeg een onderdeel, ik heb gekozen voor de onboarding. Hier valt het welkom scherm, inlogscherm en registreer scherm onder. Het lijkt me een leuke uitdaging met veel back en frontend mogelijkheden. 
+
+Laura en ik kwamen al snel samen tegen een probleem aan, we hadden allebei een formulier wat over meerdere "pagina's" verliep. Als je allemaal verschillende forms aanmaakt voor de verschillende stappen per pagina kregen we gedoe met de database, omdat het dan allemaal als losse gegevens word opgeslagen. Dit is natuurlijk niet handig als het over 1 persoon gaat. We hebben hier hulp voor gevraagd aan Ivo en kwamen snel tot de conclusie dat we een multi-step form nodig hadden. Omdat we dit allebei nodig hadden, hebben we een form.css en form.js aangemaakt zodat we het allebei kunnen gebruiken. 
+
+Deze week heb ik me vooral gefocust om het ontwerp van de pagina's die ik ging doen in de code te zetten. Vooral gefocust op het registreren, omdat dit nog een behoorlijk formulier was en het er wel zo goed mogelijk uit wilde laten zien.
+
+
+Week 5:
+Ik merk dat ik het lastig vind om me te focussen op 1 ding, ik ga al snel van registreren naar inloggen naar de welkom pagina. Ik switch daarin wel heel erg met waar ik mee bezig ben, en in de tussentijd probeer ik iedereen zo goed mogelijk te helpen waar vraag is. 
+
+Toch heb ik mij deze week erg gefocust op het wachtwoord vergeten stuk. Ik wilde heel graag kijken wat daarin de mogelijkheden waren en of het echt een mogelijkheid was. Na een klein onderzoek kwam ik er al snel achter dat dit het geval was. Ik heb dit voornamelijk met behulp van ChatGPT tot stand kunnen brengen. Bij ieder stukje waarvan hij zei wat ik moest doen heb ik wel gevraagd of ie het kan uitleggen zodat ik ook begrijp wat ik nou aan het doen ben. 
+
+Ik kwam er al snel achter dat het ingewikkelder is dan alleen het installeren van nodemailer en 2 nieuwe ejs pagina's toevoegen. Je hebt helemaal van je eigen mail een code nodig die dit ondersteunt en deze was erg lastig te vinden al zeg ik het zelf. Deze moest natuurlijk in het `.env` bestand zodat niemand met mijn speciale wachtwoord aan de haal kan en zelf mails versturen via mijn email. Het is wel gaaf dat je uiteindelijk een mail krijgt als je op wachtwoord vergeten klikt en dat je het wachtwoord kan resetten. 
+
+Ook ben ik deze week gelijk bezig gegaan met security omdat ie moeilijk ging doen over dat de wachtwoorden niet worden gehasht. Ook in dit onderdeel heb ik me meer verdiept in de volgende securitymaatregelen:
+* Xss
+* bcryptjs
+* Validator
+
+
+Week 6:
+
 ### Eigen ontwikkeling
 In het begin vond ik het wel lastig om niet uitgebreide schermschetsen te maken, het is toch iets wat ik snel al doe omdat het in mijn vakgebied ligt. Nu hebben we er samen ongeveer 3 dagen aan besteed en was dat de enige tijd die we hadden voordat we verder moesten met de lessen en coderen. Het heeft wel heel erg geholpen dat we er niet heel veel tijd voor hadden, omdat je dan ook niet eindeloos kan discussiëren of het ontwerp continu veranderen. Hierdoor zijn we snel en op tijd begonnen het coderen. 
 
@@ -243,7 +266,7 @@ XSS staat voor Cross-Site Scripting. Dit is een vorm van beveiligingsrisico waar
 
 Wat ik hiervan geleerd heb, is dat iets wat op het eerste gezicht onschuldig lijkt, zoals een tekstveld, toch een beveiligingsrisico kan vormen als invoer niet goed gecontroleerd wordt. Security begint dus al bij het verwerken van simpele gebruikersinput. Als je zelf zo'n invul formulier invult ben je helemaal niet met mensen die hier andere bedoelingen mee kunnen hebben en geeft je daar ook meer inzicht over. Wie had gedacht wat je wel allemaal niet met een input veld kan doen.
 
-#### bcryptjs
+#### 
 bcryptjs is een library die gebruikt wordt om wachtwoorden veilig op te slaan in de database. Wanneer een gebruiker een account aanmaakt, wordt het wachtwoord niet letterlijk opgeslagen, maar eerst versleuteld. Dit proces heet hashing. Het voordeel hiervan is dat het originele wachtwoord niet meer direct zichtbaar is, ook niet wanneer iemand toegang krijgt tot de database. In plaats daarvan wordt er een lange versleutelde reeks opgeslagen die niet zomaar terug te herleiden is naar het oorspronkelijke wachtwoord. Bij het inloggen wordt het ingevoerde wachtwoord opnieuw vergeleken met de opgeslagen hash. Als deze overeenkomen, krijgt de gebruiker toegang. Het is veel veiliger voor de gebruiker, stel dat de database gehackt word kunnen ze de wachtwoorden niet achterhalen.
 
 Wat ik hierbij interessant vond, is dat gebruikers vaak alleen merken dat een wachtwoord werkt of niet werkt, maar dat daar achter de schermen een heel beveiligingsproces achter zit om hun gegevens veilig te houden. Ook grappig om te zien in de database hoe dat werkt. Ik heb bijvoorbeeld in het begin vak al dezelfde wachtwoorden gebruikt en de hash lijkt niet op elkaar. Het is dus echt een unieke reeks van cijfers, letters en tekens.
