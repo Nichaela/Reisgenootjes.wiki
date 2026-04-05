@@ -31,6 +31,10 @@ Tijdens het werken aan dezelfde bestanden in verschillende branches kwam ik merg
 #### MongoDB & .env
 Ik heb MongoDB geïnstalleerd en een `.env` bestand aangemaakt. Het `.env` bestand bevat alle gegevens die nodig zijn om de database te laten werken, maar mogen niet op GitHub worden geplaatst om veiligheidsredenen. Door zelf de database op te zetten en de verbinding via `.env` te regelen, kreeg ik beter inzicht in hoe backend en database samenwerken. Het was interessant om te zien dat kleine configuratiefouten direct invloed hadden op de werking van de applicatie. Ook ben ik er achter gekomen hoe ik een database kan aanmaken en daarin een cluster. Hier word dan alle informatie opgeslagen die de database bijvoorbeeld binnen krijgt via een formulier.
 
+|MongoDB database/cluster|
+|------------------------|
+|<img width="459" height="500" alt="database" src="https://github.com/user-attachments/assets/b869fa61-b87c-497f-9f96-96398806dd1c" />|
+
 ***
 
 #### .gitignore
@@ -47,6 +51,11 @@ De bestanden die je negeert zijn nog steeds lokaal beschikbaar. Git verwijdert z
 
 #### Eslint
 Ik heb de ESLint configuratie bekeken van Annabel en een nieuwe regel toegevoegd die puntkomma's als fout markeert. Door 13 errors op te lossen en de code opnieuw te controleren, ontstond een consistente en overzichtelijke codebase. Dit leert mij hoe belangrijk het is om al vanaf het begin duidelijke coding standards te hanteren en daardoor minder snel tegen conflicten aan te lopen. Het is een fijne extensie omdat je dan niet zelf ook nog door de code heen moet gaan om daar op te letten. Zoiets kan je al snel over het hoofd zien, helemaal als je met meerdere aan het zelfde werkt.
+
+|Eslint errors op het einde|
+|--------------------------|
+|<img width="500" height="244" alt="eslint" src="https://github.com/user-attachments/assets/2526b71d-1d26-4760-ad4b-805cb4a3dd3e" />|
+
 
 ***
 
@@ -107,6 +116,10 @@ Deze job stories hebben ons geholpen bij het uitbreiden van ons concept en om ke
 
 **Programma van Eisen:**
 Op basis van de job stories hebben we functionele eisen opgesteld die richting gaven aan het ontwerp en de technische uitwerking. Hier hebben we ook de moscow methode op toegepast om duidelijk te hebben wat onze prioriteiten zijn en wat we beter kunnen laten liggen voor deze tijd.
+
+|Programma van Eisen met MoSCoW methode|
+|--------------------------------------|
+|<img width="550" height="500" alt="Programma van eisen" src="https://github.com/user-attachments/assets/09b33b7d-acb3-4c71-be9e-f6f35534f9a6" />|
 
 ### Eigen ontwikkeling
 Ik had van te voren al gelijk een aantal dingen in gedachten, toen de groepjes bekent werden was ik erg blij met de uitkomt. Ook waren de andere al snel mee in de ideeën en had iedereen ook wel de zelfde soort ideeën. 
@@ -171,11 +184,20 @@ Ik kwam er achter dat het stukje met wachtwoord en herhaal wachtwoord nog niet o
 
 Ook wilde ik graag dat je ervoor kan kiezen om je wachtwoord te zien zodat je weet wat je hebt getypt. Dit was al snel op te lossen met een stukje javascript waardoor je op het oogje kan klikken en je dan je wachtwoord kan zien en weer niet zien.
 
+|Wachtwoord herhalen| Code daarvan|Wachtwoord zien| Code daarvan|
+|-------------------|-------------|---------------|-------------|
+|<img width="146" height="400" alt="wachtwoord herhalen" src="https://github.com/user-attachments/assets/9c788f88-ed65-4d3a-b304-a932463e2fc4" />|<img width="339" height="400" alt="code wachtwoord herhalen" src="https://github.com/user-attachments/assets/3f8dc78c-c1da-4d4b-a613-948a5229c4ed" />|<img width="146" height="400" alt="oogje" src="https://github.com/user-attachments/assets/d4bffbd2-bb2d-4ed2-a262-2038a7726ade" />|<img width="684" height="400" alt="code oogje" src="https://github.com/user-attachments/assets/c18a4982-ba8a-4c51-8248-504c11f7eb2c" />|
+
 
 _Week 8:_
 Nu echt nog de laatste dingen aan het ontwerp, vooral de styling bijwerken. Ik heb nog een dark/light mode toegevoegd en daarin heel wat styling moeten aanpassen. Voornamelijk kleurcodes en img met svg afbeeldingen erin. Deze veranderen natuurlijk niet mee van kleur als het geen svg is. Dit heeft behoorlijk wat tijd gekost, omdat ik iedere pagina af was gegaan om te kijken wat er nog gedaan moet worden. 
 
 Ook heb ik deze week getest en daar kwamen een paar punten uit die ik nog wilde veranderen in het ontwerp. Ik wilde zelf ook nog even kijken naar de afbeeldingen toevoegen in het registreer formulier. In het ontwerp hadden we het op een mooiere manier vormgegeven en ik wilde toch nog even kijken of dat mogelijk was in de code. Ik moet eerlijk zeggen dat ik zeer tevreden ben met het hoe het eruit is gekomen, wat dus ook leuk is dat je de afbeelding ook echt kan zien.
+
+|light versie| dark versie| code|
+|------------|------------|-----|
+|<img width="110" height="300" alt="lightmode" src="https://github.com/user-attachments/assets/56b9eecd-ded6-4708-9ed5-1c2562df3d75" />|<img width="110" height="300" alt="darkmode" src="https://github.com/user-attachments/assets/e66fc540-8b4f-4584-b67e-d6773da89f74" />|<img width="915" height="300" alt="code" src="https://github.com/user-attachments/assets/ca2c2ba7-15fb-425c-8e13-5842051408f5" />|
+
 
 ### Eigen ontwikkeling
 In het begin vond ik het wel lastig om niet uitgebreide schermschetsen te maken, het is toch iets wat ik snel al doe omdat het in mijn vakgebied ligt. Nu hebben we er samen ongeveer 3 dagen aan besteed en was dat de enige tijd die we hadden voordat we verder moesten met de lessen en coderen. Het heeft wel heel erg geholpen dat we er niet heel veel tijd voor hadden, omdat je dan ook niet eindeloos kan discussiëren of het ontwerp continu veranderen. Hierdoor zijn we snel en op tijd begonnen het coderen. 
@@ -228,6 +250,9 @@ Ik wil in het vervolg graag sws per project of test moment 2 of meer mensen late
 ### Eigen bijdragen
 
 Feedback sessies op school:
+
+In week 3 hebben we ons concept gepresenteerd aan de klas en docent. Daar kregen we feedback op onze ambities en de haalbaarheid van het project.
+
 **Presentatie week 3**
 - Onze andere ideeën in de wiki zetten (tot en met waarom)
 - ⁠⁠We hebben heel veel ambities, houd het haalbaar.
@@ -254,6 +279,15 @@ We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen va
 | Laura   | Meer merge reviews vragen en als je ergens niet uitkomt, meer vragen stellen. | Lekker bezig, goede functies voor inloggen en andere features gemaakt. |
 | Stiene  | Soms eerst aan jezelf denken :) | Je bijt je er helemaal in vast en bent erg betrokken bij het project. |
 | Nicha   | Nog onderweg | Je pakt dingen zelf goed op en neemt je werk serieus, vraagt waar nodig, heel blij met jullie mooie ontwerp |
+
+Na de feedback van Ivo over de pull requests kwamen we er al snel achter dat het heel handig is als andere mensen mij kijken naar je code en die dan ook goedkeuren en eventueel ook comments kunnen achterlaten. Zo is het ook duidelijk terug te lezen voor andere mensen als ze geen onderdeel waren van de pull request. 
+
+|Comments op pull requests| | |
+|-------------------------|-|-|
+|<img width="375" height="350" alt="comment 1" src="https://github.com/user-attachments/assets/e5b266f3-96bb-4663-b594-0576260ba5ba" />|<img width="375" height="350" alt="comment 2" src="https://github.com/user-attachments/assets/b6210c44-4ca0-4f37-96f5-6517802da7b5" />|<img width="456" height="350" alt="comment 3" src="https://github.com/user-attachments/assets/3a382b44-13f1-4363-a365-f2eec9d13779" />|
+
+
+
 
 
 ### Eigen ontwikkeling
@@ -324,6 +358,11 @@ Wat ik hiervan geleerd heb, is dat iets wat op het eerste gezicht onschuldig lij
 bcryptjs is een library die gebruikt wordt om wachtwoorden veilig op te slaan in de database. Wanneer een gebruiker een account aanmaakt, wordt het wachtwoord niet letterlijk opgeslagen, maar eerst versleuteld. Dit proces heet hashing. Het voordeel hiervan is dat het originele wachtwoord niet meer direct zichtbaar is, ook niet wanneer iemand toegang krijgt tot de database. In plaats daarvan wordt er een lange versleutelde reeks opgeslagen die niet zomaar terug te herleiden is naar het oorspronkelijke wachtwoord. Bij het inloggen wordt het ingevoerde wachtwoord opnieuw vergeleken met de opgeslagen hash. Als deze overeenkomen, krijgt de gebruiker toegang. Het is veel veiliger voor de gebruiker, stel dat de database gehackt word kunnen ze de wachtwoorden niet achterhalen.
 
 Wat ik hierbij interessant vond, is dat gebruikers vaak alleen merken dat een wachtwoord werkt of niet werkt, maar dat daar achter de schermen een heel beveiligingsproces achter zit om hun gegevens veilig te houden. Ook grappig om te zien in de database hoe dat werkt. Ik heb bijvoorbeeld in het begin vak al dezelfde wachtwoorden gebruikt en de hash lijkt niet op elkaar. Het is dus echt een unieke reeks van cijfers, letters en tekens.
+
+|gehasht wachtwoord|
+|------------------|
+|<img width="1310" height="307" alt="user database" src="https://github.com/user-attachments/assets/5d940338-eb60-42f6-8431-0bee853ce13e" />|
+
 
 #### validator
 Validator is een library die gebruikt wordt om invoer van gebruikers te controleren voordat deze verder verwerkt wordt. Dit betekent dat je kunt controleren of gegevens voldoen aan bepaalde voorwaarden, bijvoorbeeld of een e-mailadres echt een geldig formaat heeft. Bij formulieren is dit belangrijk, omdat gebruikers anders verkeerde of onbruikbare gegevens kunnen invoeren. Ook helpt het om onveilige input tegen te houden.
