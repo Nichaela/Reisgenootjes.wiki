@@ -102,7 +102,6 @@ Samen met Annabel en Laura hebben we zoveel mogelijk job stories opgesteld zodat
 
 Deze job stories hebben ons geholpen bij het uitbreiden van ons concept en om keuzes te maken die goed aansluiten bij de behoeften van de gebruikers.
 
-
 **Programma van Eisen:**
 Op basis van de job stories hebben we functionele eisen opgesteld die richting gaven aan het ontwerp en de technische uitwerking. Hier hebben we ook de moscow methode op toegepast om duidelijk te hebben wat onze prioriteiten zijn en wat we beter kunnen laten liggen voor deze tijd.
 
@@ -124,6 +123,10 @@ Ik was al snel op onderzoek uit naar bijpassende kleuren, ik heb inspiratie opge
 
 **Schermschetsen & wireframes:**
 Wij vonden het erg belangrijk om een duidelijk overzicht te maken van de schermen die gecodeerd gaan worden. Zo kan iedereen zich aan de stijl houden en zitten er geen onduidelijkheden hoe de schermen eruit komen te zien. Uit eigen ervaring weet ik dat het ook makkelijker is om de frontend te coderen met een schermschets. Ook was het handig om te zien hoe de kleuren, typografie eruit zou komen in het ontwerp. Het was belangrijk dat er niet al te veel tijd in ging zitten, omdat de schermschetsen & wireframes natuurlijk niet de hoofd prioriteit hebben. Daarom hebben we er samen even snel een aantal gemaakt en aangevuld waar nodig.
+
+| Stijlblad      | Schermschetsen/wireframes |
+|----------------|---------------------------|
+|<img width="770" height="238" alt="Stijlblad" src="https://github.com/user-attachments/assets/49cf1bd7-99f0-44de-8daf-edaec474500d" />|<img width="410" height="238" alt="Wireframes" src="https://github.com/user-attachments/assets/97c3d5d7-ca2b-4a98-b502-1e09a274e63c" />|
 
 **Werkend prototype:**
 Hier komt alles over de code uitdagingen, wat ik heb gedaan en waar ik tegenaan liep
@@ -154,10 +157,12 @@ Deze week ben ik vooral bezig geweest om met Nicha te kijken naar de code. Door 
 
 Verder heb ik mijn onderdelen verder uitgewerkt voornamelijk gekeken naar de require velden die pas na het submitten wilde aangeven dat er iets niet was ingevuld of dat een wachtwoord niet lang genoeg was. Ook kreeg je daar geen melding van en moest je zelf kijken wat hierin dan het probleem was. Dit heb ik opgelost doormiddel van javascript toe te voegen zodat hij de velden wel herkende als require er niet pas bij de submit button bekent werd. Ook dat je dan een melding krijgt als het niet klopt.
 
+
 _Week 7:_
 Ik kwam er achter dat het stukje met wachtwoord en herhaal wachtwoord nog niet overeen kwamen. Je kon bij herhaal wachtwoord iets heel anders invoeren dan je hebt bij wachtwoord. Dat is natuurlijk niet de bedoeling en dit moest even gefixed worden. 
 
 Ook wilde ik graag dat je ervoor kan kiezen om je wachtwoord te zien zodat je weet wat je hebt getypt. Dit was al snel op te lossen met een stukje javascript waardoor je op het oogje kan klikken en je dan je wachtwoord kan zien en weer niet zien.
+
 
 _Week 8:_
 Nu echt nog de laatste dingen aan het ontwerp, vooral de styling bijwerken. Ik heb nog een dark/light mode toegevoegd en daarin heel wat styling moeten aanpassen. Voornamelijk kleurcodes en img met svg afbeeldingen erin. Deze veranderen natuurlijk niet mee van kleur als het geen svg is. Dit heeft behoorlijk wat tijd gekost, omdat ik iedere pagina af was gegaan om te kijken wat er nog gedaan moet worden. 
@@ -177,10 +182,6 @@ Met het coderen ging het goed, ik heb veel vragen gesteld aan mijn groepje en al
 * Wireframes
 * Werkend prototype
 * Readme
-
-| Stijlblad      | Schermschetsen/wireframes |
-|----------------|---------------------------|
-|<img width="770" height="238" alt="Stijlblad" src="https://github.com/user-attachments/assets/49cf1bd7-99f0-44de-8daf-edaec474500d" />|<img width="410" height="238" alt="Wireframes" src="https://github.com/user-attachments/assets/97c3d5d7-ca2b-4a98-b502-1e09a274e63c" />|
 
 ## 4. Evalueren
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
