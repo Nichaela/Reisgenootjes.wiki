@@ -453,3 +453,24 @@ Vandaag is de laatste les voordat we alles moeten gaan inleveren. In deze les he
 
 Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
 
+```
+// eslint-disable-next-line no-undef
+const socket = io()
+```
+
+## Vrijdag
+
+Vandaag is de een na laatste dag dat we onze code kunnen bewerken. Er is vandaag weer het een en ander naar de main gepusht dus dit heb ik naar mijn branch gepulled. Ik heb een nieuwe module gedownload genaamd 'Helmet', extra beveiliging voor de server. Toevallig na het installeren van deze module deden mijn gender filters op de matchen pagina het niet meer. Ik begreep eerst niet hoe dit kwam, dus heb ik allemaal aanpassingen gedaan aan mijn html en server code, wat niks oploste. Uiteindelijk keek ik in de console, en zag ik een issue als ik op de radio buttons klikte, waar iets stond over de Helmet module. Hier heb ik dus even wat over opgezocht en toen kwam ik erachter dat je door deze module geen inline script mocht hebben in je html en mijn filters werkten door een onchange event die in de html stond. Dus na al die moeite van mijn code aan te passen was het probleem dus heel simpel. Ik heb een nieuw JavaScript bestandje gemaakt en hiermee de knoppen aangestuurd, dat ziet er zo uit; heel simpel het formulier opgezocht en een eventlistener toegevoegd die bij verandering aan het formulier het formulier opstuurt (naar de server waarvan ik de code eerder heb uitgelegd):
+
+```
+const form = document.querySelector('#genderFilterForm')
+
+  form.addEventListener('change', () => {
+    form.submit() // verzendt het form bij selectie
+  })
+```
+
+
+
+
+
