@@ -470,6 +470,33 @@ const form = document.querySelector('#genderFilterForm')
   })
 ```
 
+Tenslotte heb ik vandaag ook nagedacht over wat ik met de leeftijd slider wil doen, die ik een tijd geleden heb gemaakt. Deze wilde ik namelijk op de matchen pagina zette, maar omdat ik hier het hele filtermenu niet heb uitgewerkt, maar losse filterknoppen heb gebruikt, heb ik de leeftijd slider daar niet neergezet, en uiteindelijk stond hij dus nergens. Dit vond ik erg zonde omdat ik er erg trots op was en veel tijd in heb gestoken. Na overleg met mijn groepje heb ik besloten dat ik hem op de discover pagina ging zetten, in het filter menu, zodat je bij de aangemaakte reizen van andere gebruikers op leeftijd kan filteren. Er moest eigenlijk bijna niet veranderen in de code om hem te laten werken, omdat ik deze code een paar weken geleden al had geschreven. Ik heb wel iets interessants ontdekt waarvan ik eerst steeds dacht dat het een fout was:
+
+Ik had altijd al een margin van 5 jaar in de code staan, omdat het onrealistisch is om op exacte leeftijd te gaan filteren. Wat er gebeurde: zonder de slider aan te raken zag je alle reizen, als je de slider aanpaste zag je de reizen die bij die leeftijd hoorden, als je de slider dan weer op de minimale leeftijd zette (18), dan zag je niet alle reizen, terwijl ik dacht dat als je hem weer op 18 zette de reizen allemaal zichtbaar moesten worden. Dit dacht ik omdat 18 jaar de minimale leeftijd was, en net zoals als je de slider nog niet aangeraakt hebt, alle reizen zichtbaar zijn. Later merkte ik dat, ook al zet je de slider weer op 18, dan reset je hem niet, ook al stond hij eerst ook op 18 en waren alle reizen zichtbaar. Dit komt doordat de slider eerst helemaal niet aan staat, dus er wordt helemaal niet gefilterd op leeftijd, ook al lijkt de slider op 18 jaar te staan (dit is gewoon de default value). Zodra je dus die slider gaat aanraken dan wordt er op leeftijd gefilterd, dus als je hem weer op 18 zet, dan reset hij niet, maar haalt hij alle reizen op van mensen tussen de 13 en 22 jaar, en dus niet de reizen van mensen ouder dan 22 jaar. Dit was best wel een grote ontdekking voor mij.
+
+## Zaterdag
+
+Vandaag was de laatste dag dat we aan de code mochten zitten, ik heb mijn aandacht besteed aan:
+- Alle variabelen camelcase maken;
+- Alle classes kebab-case maken;
+- Alles in het Engels;
+- Laatste wijzigingen qua styling en logica van de code;
+- Voorzichtig mergen met de main.
+
+Vooral het laatste, mergen met de main, heb ik lang over gedaan. Ik heb eerst de nieuwe aanpassingen van de main naar mijn branch gehaald en hier kwamen flink wat merge conflicten uit. Een get route naar de filter pagina, die ik al heel vaak heb verwijderd, was weer terug in de server, deze heb ik weer verwijderd. Ook waren er wat lastige dingen zoals code van Nicha, waar ik niet helemaal aan durfde te komen. Nicha heeft daarom haar server gestuurd en hierdoor wist ik iets beter wat ik moest laten staan en wat ik moest weghalen. Tenslotte was er een heel blok code dat op een plek stond wat nergens op sloeg, wat veel errors gaf. Na goed na te denken en te vergelijken met Nicha's code, heb ik het weggehaald en waren de errors gelukkig bijna allemaal weg. 
+
+Ik heb ook wat laatste wijzigingen gedaan aan de styling en logica van de code. Zoals sommige knoppen iets mooier en duidelijker gemaakt. 
+
+## Zondag
+
+Vandaag heb ik een lijstje gemaakt van de dingen die ik nog moet doen en de middag besteed aan het bijwerken van mijn Wiki. Op het lijstje staat:
+- Al mijn geschreven code begrijpen;
+- Wiki afmaken;
+- Design rationale schrijven;
+- Powerpoint aanvullen;
+- Readme aanvullen.
+
+Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om bezig te gaan met het schrijven van mijn design rationale. Gelukkig heb ik mijn wiki de laatste weken goed bijgehouden, en moet dit dus prima te doen zijn. 
 
 
 
