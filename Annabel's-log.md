@@ -474,6 +474,13 @@ Tenslotte heb ik vandaag ook nagedacht over wat ik met de leeftijd slider wil do
 
 Ik had altijd al een margin van 5 jaar in de code staan, omdat het onrealistisch is om op exacte leeftijd te gaan filteren. Wat er gebeurde: zonder de slider aan te raken zag je alle reizen, als je de slider aanpaste zag je de reizen die bij die leeftijd hoorden, als je de slider dan weer op de minimale leeftijd zette (18), dan zag je niet alle reizen, terwijl ik dacht dat als je hem weer op 18 zette de reizen allemaal zichtbaar moesten worden. Dit dacht ik omdat 18 jaar de minimale leeftijd was, en net zoals als je de slider nog niet aangeraakt hebt, alle reizen zichtbaar zijn. Later merkte ik dat, ook al zet je de slider weer op 18, dan reset je hem niet, ook al stond hij eerst ook op 18 en waren alle reizen zichtbaar. Dit komt doordat de slider eerst helemaal niet aan staat, dus er wordt helemaal niet gefilterd op leeftijd, ook al lijkt de slider op 18 jaar te staan (dit is gewoon de default value). Zodra je dus die slider gaat aanraken dan wordt er op leeftijd gefilterd, dus als je hem weer op 18 zet, dan reset hij niet, maar haalt hij alle reizen op van mensen tussen de 13 en 22 jaar, en dus niet de reizen van mensen ouder dan 22 jaar. Dit was best wel een grote ontdekking voor mij.
 
+Nu ziet mijn filtermenu op de discover pagina er zo uit: 
+
+| Leeftijdslider | 
+|---------|
+| <img width="325" height="730" alt="Scherm­afbeelding 2026-04-05 om 13 53 25" src="https://github.com/user-attachments/assets/f5006a1b-2202-4453-88c8-9721f2479789" /> | 
+
+
 ## Zaterdag
 
 Vandaag was de laatste dag dat we aan de code mochten zitten, ik heb mijn aandacht besteed aan:
