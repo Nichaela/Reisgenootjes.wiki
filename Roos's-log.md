@@ -1,4 +1,4 @@
-## 1.Oriënteren en begrijpen
+## **1. Oriënteren en begrijpen**
 **Onderzoekt met nieuwsgierigheid en leergierigheid, analyseert en brengt inzichten in kaart, en ontwikkelt daardoor een referentiekader dat richting geeft aan concepten en ontwerp keuzes.**
 
 ### Onderzochte technieken
@@ -78,12 +78,15 @@ Het versturen van e-mails vraagt niet alleen om functionaliteit, maar ook om vei
 ***
 
 ### Eigen ontwikkeling
+Ik vond dat het onderzoeken goed ging, ik heb natuurlijk veel informatie gekregen via de les waardoor ik een aantal dingen al wist wat handig was om te gebruiken. Toch als ik over een onderdeel meer wilde weten zoals nodemailer ga ik toch opzoek naar wat het is en hoe ik het beste dit kan toepassen. Ik heb zo ook een aantal vragen gesteld aan ChatGPT waarbij ik altijd heb gevraagd of hij het verder wilde uitleggen zodat ik goed begrijp wat ik aan het doen ben. 
+
+Voor de volgende keer mag ik in het begin, voor het coderen, veel sneller opzoeken wat ik precies gebruik en het niet alleen houden bij de informatie van school. Ik denk dat je dan al snel beter gaat coderen als je gelijk de goede informatie hebt. Zo vond ik het heel fijn dat ik een kleine oefening heb gedaan voor Github zodat ik gewoon wist hoe dit werkte.
 
 ### Bewijslast
 * Lijst van gebruikersbelangen
 * Technische analyse
 
-## 2. Conceptualiseren & verbeelden
+## **2. Conceptualiseren & verbeelden**
 **Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.**
 
 ### Eigen bijdragen
@@ -106,13 +109,18 @@ Deze job stories hebben ons geholpen bij het uitbreiden van ons concept en om ke
 Op basis van de job stories hebben we functionele eisen opgesteld die richting gaven aan het ontwerp en de technische uitwerking. Hier hebben we ook de moscow methode op toegepast om duidelijk te hebben wat onze prioriteiten zijn en wat we beter kunnen laten liggen voor deze tijd.
 
 ### Eigen ontwikkeling
+Ik had van te voren al gelijk een aantal dingen in gedachten, toen de groepjes bekent werden was ik erg blij met de uitkomt. Ook waren de andere al snel mee in de ideeën en had iedereen ook wel de zelfde soort ideeën. 
+
+Toch wil ik een keer niet met het voortouw komen om voor mezelf te kijken hoe het dan loopt, ik ben snel iemand die graag duidelijk heeft en daardoor snel de leiding kan nemen. In een volgend project zo ik toch willen kijken hoe het is om iets meer op de achtergrond te zijn.
+
+Ook geld voor de job stories en programma van eisen dat ik snel het voortouw neem zodat het duidelijk word wat we willen maken en daarop verder kunnen. Ik merk dat dit wel een handige manier is van tot een concreet concept te komen, en wil dit ook zeker meenemen in andere projecten. Je hebt gelijk op een rijtje wat belangrijk is en wat voor opties er verder allemaal zijn.
 
 ### Bewijslast
 * Concepten
 * Job stories
 * Programma van eisen
 
-## 3. Prototypen & uitwerken
+## **3. Prototypen & uitwerken**
 **Werkt concepten uit door content, beeld en code te combineren tot een samenhangend geheel. Werkt meerdere opties uit in varianten en variaties.**
 
 ### Eigen bijdragen
@@ -183,7 +191,7 @@ Met het coderen ging het goed, ik heb veel vragen gesteld aan mijn groepje en al
 * Werkend prototype
 * Readme
 
-## 4. Evalueren
+## **4. Evalueren**
 **Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerp keuzes.**
 
 ### Eigen bijdragen
@@ -204,11 +212,14 @@ Wat ik wil meenemen uit deze test zijn een paar kleine aanpassingen. Het viel me
 
 
 ### Eigen ontwikkeling
+Ik vind testen altijd fijn om te doen, ben altijd benieuwd of het werkt zoals bedoeld, het logisch is voor de gebruiker en of er nog onderdelen missen. Wat erg prettig was, was dat het testen erg makkelijk ging en het testpersoon ook de intentie van de app begreep en er maar een paar kleine aanpassingen waren. Het is toch altijd fijn dat er dingen worden opgevallen waar je zelf niet aan denkt of gezien hebt
+
+Ik wil in het vervolg graag sws per project of test moment 2 of meer mensen laten testen. Je krijg dan meer inzichten. Nu hadden we met elkaar afgesproken dat sowieso iedereen 1 iemand zou laten testen. Ook iets eerder in het proces testen zodat er genoeg tijd is om dingen aan te passen die niet werken, anders worden begrepen of weg kunnen
 
 ### Bewijslast
 * Verslag van gestructureerde evaluatiemethode
 
-## 5. Samen ontwerpen
+## **5. Samen ontwerpen**
 **Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen.**
 
 
@@ -218,7 +229,7 @@ Wat ik wil meenemen uit deze test zijn een paar kleine aanpassingen. Het viel me
 
 Feedback sessies op school:
 **Presentatie week 3**
-- Onze andere ideeen in de wiki zetten (tot en met waarom)
+- Onze andere ideeën in de wiki zetten (tot en met waarom)
 - ⁠⁠We hebben heel veel ambities, houd het haalbaar.
 - ⁠⁠Op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen
 
@@ -246,6 +257,11 @@ We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen va
 
 
 ### Eigen ontwikkeling
+Ik ben iemand die graag individueel werkt, het samenwerken met andere is altijd een puntje geweest waar ik soms moeite mee kan hebben. Het heeft niets met andere te maken, alleen dat ik graag dingen in eigen handen heb en daardoor controle. Ik wil graag weten wat er is gedaan, nog gedaan moet worden en dat alles goed is. Dit maakt samenwerken vaak wel lastig, toch gaat het steeds beter en probeer ik dit zo goed mogelijk los te laten.
+
+De samenwerking tijdens dit project heb ik echt als positief ervaren, iedereen ging gelijk aan de slag en was lekker bezig met zijn eigen stuk. Ik help waar nodig, alleen voor de volgende keer moet dat niet ten koste gaan van mijn eigen werk.
+
+In de tips van de andere kan ik me wel verdiepen, vooral in die van Stiene omdat ik dat zelf ook zo merk. De gene waar ik me het minste in kan verdiepen is die van Annabel, ik merk dat zelf niet zo maar kan wel begrijpen dat het zo kan overkomen. In het geval met het voorbeeld wat gegeven was, was ik niet de enige die het er niet mee eens was en had een goede beredenering gegeven. Soms kan het wat bot overkomen waardoor het lijkt alsof ik niet opensta voor anders mans ideeën
 
 ### Bewijslast
 * Zelfreflectie in wiki
@@ -253,8 +269,7 @@ We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen va
 * Hulp vragen aan teamleden
 * Presentatie feedback sessies en eindpresentatie
 
-
-## 6. Professioneel en georganiseerd ontwerpen
+## **6. Professioneel en georganiseerd ontwerpen**
 **Ontwikkelt een gedetailleerd projectplan met taken en verantwoordelijkheden, en houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces, inclusief notulen, beslissingen en feedback van belanghebbenden.**
 
 ### Eigen bijdragen
@@ -262,6 +277,11 @@ We hebben elkaar allemaal een tip en top gegeven, dit is wat ik heb ontvangen va
 We hebben goed gekeken naar wat haalbaar is voor ons idee en daarbij de taken verdeeld wie welk onderdeel op zich gaat nemen. Ik zelf ga me focussen op het aanmelden en inloggen van de gebruiker. Ook hebben Stiene en ik de schermen verder uitgewerkt in Figma zodat iedereen een goed beeld heeft van hoe de schermen eruit komen te zien en is het frontend gedeelte een stuk makkelijker.
 
 ### Eigen ontwikkeling
+De projectplanner heb ik als zeer positief ervaren, ik ben zelf namelijk slecht in plannen en doordat we een gezamenlijke planner hadden is het overzichtelijker en ga je het toch sneller gebruiken. 
+
+In mijn eigen onderdelen weet ik vaak wel wat ik nog moet doen en waar ik al klaar mee ben. Ik kan daarin wel overzicht houden en verder communiceren we ook wie waar staat en wat er nog gedaan moet worden
+
+Voor de volgende keer mag ik nog beter gebruik maken van de planner, heb er nu vooral in het begin en het einde gebruik van gemaakt. Ook het eerder opdelen van de stukken die ik heb gedaan.
 
 ### Bewijslast
 * Projectplanning in GitHub
@@ -284,12 +304,12 @@ Standup 24 maart:
 | Teamlid | Taak / Update | To-do |
 |---------|---------------|-------|
 | Annabel | Filter van matchpagina | - |
-| Laura   | De reis joinen optimaliseren → meer naar de eisen kijken en afbeeldingen | - |
+| Laura   | De reis joinen optimaliseren -> meer naar de eisen kijken en afbeeldingen | - |
 | Roos    | Wachtwoorden moeten nog overeenkomen | Style nog bijwerken van alle pagina's en log-out knop toevoegen op profiel|
 | Stiene  | Afbeeldingen van de mensen erin zetten | Knopen uit elkaar halen matchen |
 | Nicha   | Matches zie in je chatroom | Styling van de chat |
 
-## 7. Vakkundig en onderzoekend ontwerpen
+## 7. **Vakkundig en onderzoekend ontwerpen**
 **Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.**
 
 ### Security
@@ -300,7 +320,7 @@ XSS staat voor Cross-Site Scripting. Dit is een vorm van beveiligingsrisico waar
 
 Wat ik hiervan geleerd heb, is dat iets wat op het eerste gezicht onschuldig lijkt, zoals een tekstveld, toch een beveiligingsrisico kan vormen als invoer niet goed gecontroleerd wordt. Security begint dus al bij het verwerken van simpele gebruikersinput. Als je zelf zo'n invul formulier invult ben je helemaal niet met mensen die hier andere bedoelingen mee kunnen hebben en geeft je daar ook meer inzicht over. Wie had gedacht wat je wel allemaal niet met een input veld kan doen.
 
-#### 
+#### bcryptjs
 bcryptjs is een library die gebruikt wordt om wachtwoorden veilig op te slaan in de database. Wanneer een gebruiker een account aanmaakt, wordt het wachtwoord niet letterlijk opgeslagen, maar eerst versleuteld. Dit proces heet hashing. Het voordeel hiervan is dat het originele wachtwoord niet meer direct zichtbaar is, ook niet wanneer iemand toegang krijgt tot de database. In plaats daarvan wordt er een lange versleutelde reeks opgeslagen die niet zomaar terug te herleiden is naar het oorspronkelijke wachtwoord. Bij het inloggen wordt het ingevoerde wachtwoord opnieuw vergeleken met de opgeslagen hash. Als deze overeenkomen, krijgt de gebruiker toegang. Het is veel veiliger voor de gebruiker, stel dat de database gehackt word kunnen ze de wachtwoorden niet achterhalen.
 
 Wat ik hierbij interessant vond, is dat gebruikers vaak alleen merken dat een wachtwoord werkt of niet werkt, maar dat daar achter de schermen een heel beveiligingsproces achter zit om hun gegevens veilig te houden. Ook grappig om te zien in de database hoe dat werkt. Ik heb bijvoorbeeld in het begin vak al dezelfde wachtwoorden gebruikt en de hash lijkt niet op elkaar. Het is dus echt een unieke reeks van cijfers, letters en tekens.
@@ -327,3 +347,12 @@ Een belangrijk onderdeel hierbij is dat verbindingen met de database veilig verl
 Daarnaast is het belangrijk dat gegevens die naar de database gestuurd worden eerst gecontroleerd worden. Wanneer invoer van gebruikers direct in database queries terechtkomt zonder controle, kan dit risico geven op ongewenste aanpassingen of foutieve data in de database. Daarom werkt inputvalidatie, bijvoorbeeld met validator, ook als extra bescherming voor MongoDB. Ook de wachtwoorden worden niet direct opgeslagen in de database, maar eerst gehasht met bcryptjs. Daardoor staan er geen leesbare wachtwoorden in MongoDB en blijven gebruikersgegevens beter beschermd als er ooit toegang tot de database zou ontstaan.
 
 Wat ik hierbij geleerd heb, is dat security niet stopt bij de frontend of servercode, maar juist ook belangrijk is bij de database zelf. Omdat daar alle gegevens samenkomen, moet je extra zorgvuldig omgaan met wat je opslaat, hoe je verbinding maakt en welke data wordt toegelaten.
+
+###Visuele hiërarchie & consistentie
+Naast security heb ik ook gekeken naar visuele standaarden binnen het project. Omdat we met meerdere mensen aan de frontend werkten, was het belangrijk dat de pagina's er consistent uitzagen. Denk aan het gebruik van dezelfde kleuren, fonts en knoppen op elke pagina. We hadden dit al deels vastgelegd in het stijlblad, maar in de praktijk merkte ik dat het toch kon afwijken als iedereen zelfstandig aan het coderen was.
+
+Bij visuele hiërarchie heb ik gekeken of het voor de gebruiker duidelijk is wat het belangrijkst is op een pagina. Dat doe je bijvoorbeeld door koppen groter te maken dan gewone tekst, genoeg witruimte te gebruiken en knoppen duidelijk te onderscheiden van andere elementen. Dit heb ik meegenomen bij het opmaken van de onboarding pagina's die ik heb gemaakt.
+
+Voor coding standards hebben we ESLint gebruikt om de code consistent te houden. Ik heb zelf een regel toegevoegd die puntkomma's als fout markeert en de bijbehorende errors opgelost. Dit zorgt ervoor dat de code van iedereen op dezelfde manier is opgebouwd, wat het samenwerken en teruglezen makkelijker maakt.
+
+Ik heb dit alles oppervlakkig bekeken en niet heel diep onderzocht, maar het heeft me wel bewust gemaakt van hoe belangrijk het is om hier al vroeg in een project afspraken over te maken. Een volgende keer zou ik dit liever aan het begin vastleggen in plaats van later te moeten bijsturen.
