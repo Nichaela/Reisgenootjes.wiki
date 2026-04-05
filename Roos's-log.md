@@ -159,6 +159,10 @@ Laura en ik kwamen al snel samen tegen een probleem aan, we hadden allebei een f
 
 Deze week heb ik me vooral gefocust om het ontwerp van de pagina's die ik ging doen in de code te zetten. Vooral gefocust op het registreren, omdat dit nog een behoorlijk formulier was en het er wel zo goed mogelijk uit wilde laten zien.
 
+|Multiform code|
+|--------------|
+|<img width="774" height="500" alt="multiform" src="https://github.com/user-attachments/assets/af05ea77-3d15-423a-aa7b-e673bcbefcac" />|
+
 
 _Week 5:_
 Ik merk dat ik het lastig vind om me te focussen op 1 ding, ik ga al snel van registreren naar inloggen naar de welkom pagina. Ik switch daarin wel heel erg met waar ik mee bezig ben, en in de tussentijd probeer ik iedereen zo goed mogelijk te helpen waar vraag is. 
@@ -171,6 +175,10 @@ Ook ben ik deze week gelijk bezig gegaan met security omdat ie moeilijk ging doe
 * Xss
 * bcryptjs
 * Validator
+
+|Wachtwoord vergeten| Code |
+|-------------------|------|
+|<img width="182" height="500" alt="wachtwoord vergeten" src="https://github.com/user-attachments/assets/7cf16bcd-b234-4f1b-b4f8-c92a5abf8df9" />|<img width="680" height="500" alt="wachtwoord vergeten code" src="https://github.com/user-attachments/assets/a37dc532-97ef-46d3-afec-3985962beb77" />|
 
 
 _Week 6:_
