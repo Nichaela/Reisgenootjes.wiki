@@ -24,36 +24,46 @@ We hebben dit gebruikt voor onze users en posts van de users.
 |<img width="629" height="286" alt="image" src="https://github.com/user-attachments/assets/daa90ee8-b3b2-4bf9-9a7a-1146173289d6" />|
 
 Als een gebruiker een post maakt word deze automatisch gekoppeld. Dit heb ik gedaan via de _id: user._id, . Deze word opgeslagen per user en toegevoegd aan de post met: userId: new ObjectId(req.session.user._id). Hierdoor kunnen we later weer de posts op de juiste profielen tonen en kunnen andere users zich aanmelden bij een post als die niet door hun gemaakt is!
-<img width="515" height="337" alt="image" src="https://github.com/user-attachments/assets/99f03f14-1065-46e8-867e-73527860d547" />
+|Gebruik user ID |
+|------------------------|
+|<img width="515" height="337" alt="image" src="https://github.com/user-attachments/assets/99f03f14-1065-46e8-867e-73527860d547" />|
  
 In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
 
 **API**
 Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
-async function --> maakt de functie asynchroon
-await fetch(...) --> wacht tot de API reageert
-await response.json() --> wacht tot de data is omgezet
-<img width="784" height="451" alt="image" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />
+- async function --> maakt de functie asynchroon
+- await fetch(...) --> wacht tot de API reageert
+- await response.json() --> wacht tot de data is omgezet
+|API voorbeeld |
+|------------------------|
+|<img width="784" height="451" alt="image" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />|
 
 
 **Multer**
 2 belangrijke dingen die je moet toevoegen aan je form waarin je een img wilt uploaden zijn: enctype="multipart/form-data" en type="file"
 In de server sla een file op met upload.single('naam') & multer vult in req.file(filename). In de database sla je alleen de bestandsnaam op. 
 Ik heb multer gekoppeld op deze manier. Ik probeerde het eerst met de code van de slides op dlo maar dit werkte niet, de bestanden werden opgeslagen als tekst en niet als een file. Dit heb ik opgelost met een simpele vraag aan ai hoe ik het wel goed kon koppelen. 
-<img width="369" height="194" alt="image" src="https://github.com/user-attachments/assets/c1cd3feb-968b-4f93-892d-79b477e16cd7" />
+|Multer database koppelen |
+|------------------------|
+|<img width="369" height="194" alt="image" src="https://github.com/user-attachments/assets/c1cd3feb-968b-4f93-892d-79b477e16cd7" />|
 
 
 In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
 upload.single() + req.file
 - const profileImg = req.file ? req.file.filename : null
   Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.
-<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />
+|Single img |
+|------------------------|
+|<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />|
 
 
 upload.array() / upload.fields() + req.files
 - const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
   Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.
-<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />
+|Multiple img |
+|------------------------|
+|<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />|
 
 
 
@@ -66,7 +76,9 @@ UITLEGGEN ? ?
 
 ## 2. Conceptualiseren & verbeelden
 Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. We hebben nagedacht over wat het doel is van de user en welke functies hiervoor nodig zijn om bij het doel te komen. Deze hebben we nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
-<img width="405" height="505" alt="image" src="https://github.com/user-attachments/assets/62f3021c-ca27-4ed8-8ce9-980a9ccdd1b2" />
+|programma van Eisen |
+|------------------------|
+|<img width="305" height="405" alt="Programma van eisen" src="https://github.com/user-attachments/assets/62f3021c-ca27-4ed8-8ce9-980a9ccdd1b2" />|
 
 
 ## 3. Prototypen & uitwerken
@@ -121,7 +133,9 @@ We hebben samen de wiki ingevuld met regels waar we ons aan willen houden tijden
 
 **Backlog planner**
 Ook hebben we een planner in github aangemaakt om een duidelijk to-do lijstje voor onszelf bij te houden met de functies die er gemaakt moeten worden en wat de status hiervan is. Dit vind ik zelf wel heel handig omdat ik dan mijn deel in kleine stukjes kan opdelen en hierin kan zetten, zo kan ik zien als ik elke keer een functie binnen mijn deel af heb. Dit geeft me een motiverender gevoel waardoor het project niet zo groot en ingewikkeld lijkt.
-<img width="1439" height="672" alt="image" src="https://github.com/user-attachments/assets/3fa075df-6d04-49ab-bb31-8eaee5f8974c" />
+|Planner |
+|------------------------|
+|<img width="1239" height="472" alt="Planner" src="https://github.com/user-attachments/assets/3fa075df-6d04-49ab-bb31-8eaee5f8974c" />|
 
 
 ## 7. Vakkundig en onderzoekend ontwerpen
