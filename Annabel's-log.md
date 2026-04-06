@@ -214,7 +214,7 @@ Zoals je kan zien heb ik de van de Collections variabelen gemaakt, een array gem
 
 ## Woensdag
 
-Ik heb even geleden de taak op mij genomen om ESlint te managen in mijn team, dus dat heb ik vandaag gedaan. Dit is wat ik heb gedaan:
+Ik heb even geleden de taak op mij genomen om ESlint te managen in mijn team, dus dat heb ik vandaag gedaan. Ik heb van tevoren een YouTube video gekeken om er een beetje in te komen (https://www.youtube.com/watch?v=qhuFviJn-es). Dit is wat ik uiteindelijk heb gedaan:
 1. Deze zin in mijn terminal gezet om ESlint te installeren: npm install eslint --save-dev. Door de --save-dev zou hij ook meteen in de package Jason moeten staan bij dev dependencies.
 2. Om ESlint te initialiseren heb ik dit erachteraan gestuurd: npx eslint --init. Hierbij kreeg ik een lijst en koos ik voor het volgende: * gebruiken voor Javascript;
 * Syntaxs errors & problemen vinden;
@@ -502,7 +502,7 @@ Vandaag is de laatste les voordat we alles moeten gaan inleveren. In deze les he
 4. Resultaten van gebruikerstest (Stiene);
 5. Aanbeveling/Wat we zouden doen als we meer tijd hadden (Annabel).
 
-Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
+Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef, toevallig had ik dit eerder ook al in de YouTube video gezien die ik eerder in deze wiki heb benoemd. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
 
 ```
 // eslint-disable-next-line no-undef
@@ -572,7 +572,19 @@ Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om 
 
 ## Zelfreflectie
 
-Dit blok heb ik weer gewerkt in een team, en dat is altijd anders dan dat je alleen werkt. Ik heb van mijn teamgenoten in de laatste week feedback ontvangen hoe zij vonden dat de samenwerking verliep. Ik kreeg als tips te horen dat ik:
+Dit blok heb ik weer gewerkt in een team, en dat is altijd anders dan dat je alleen werkt. In de afgelopen weken hebben we een hoop feedback ontvangen en dit benoem ik hier nog een laatste keer. De eerste feedback over ons concept was toen ik het concept in mijn eentje ging presenteren. We hebben goede feedback gehad wat ik met het team heb gedeeld:
+- onze andere ideeen in de wiki zetten (tot en met waarom);
+- ⁠we hebben heel veel ambities, houd het haalbaar;
+- ⁠op mobiel heb je minder ruimte als op desktop, maar we mogen het natuurlijk wel proberen.
+
+Later in het project kregen we nog meer feedback van de docenten. Kort samengevat:
+- Wiki ziet er goed uit. Ziet dat het bijgehouden wordt;
+- Met screenshots werken om bewijslast te tonen;
+- Meer onderbouwen, voor een hoger cijfer meer technische analyse.
+- Op het einde duiken in o.a. coding standards toegankelijkheid etc.;
+- Voortaan elkaars pull requests reviewen.
+
+Ik heb van mijn teamgenoten in de laatste week feedback ontvangen hoe zij vonden dat de samenwerking verliep. Ik kreeg als tips te horen dat ik:
 - Niet zo hoef te stressen als iets niet lukt;
 - Minder snel aan het team moet vragen, maar eerst zelf op zoek gaan naar een antwoord;
 - Meer communiceren waar ik mee bezig ben.
@@ -583,12 +595,22 @@ Als tops kreeg ik te horen dat ik:
 
 Ik kan mij wel vinden in deze feedback. Ik ben het er mee eens dat ik soms gauw naar mijn teamgenoten stap als ik iets niet begrijp, dit kan fijn zijn, maar ook bezwarend voor mijn teamgenoten, aangezien zij ook gewoon bezig zijn. 
 
-Verder vind ik dat ik erg geluk had met mijn team. We wilden er allemaal iets moois van maken en hebben veel energie en tijd in dit project gestoken. Het initiatief kwam dus vanuit iedereen en dit was erg prettig. De ene persoon was dan misschien beter in het coderen, en de ander was meer aanwezig in de les. Zo hadden we allemaal sterke kanten maar ook minder sterke kanten. 
+Als ik mijzelf nog tips en tops mocht geven dan had ik dit gezegd:
+- Kijk meer Youtube video's als je iets niet snapt, ik leer namelijk veel beter als ik het visueel zie, dan dat ik het lees. Zo had ik nog meer kunnen leren over bepaalde modules en had ik misschien nog meer kunnen leveren aan dit project, al was het alleen kennis.
+- Verdiep je meer in wat anderen aan het doen zijn, ik kan nu bijvoorbeeld niet uitleggen hoe Nicha haar code werkt.
+- Verwacht meer van jezelf, ik had echt verwacht dat ik zou gaan vastlopen en ik er echt niet uit zou komen. Uiteindelijk snap ik best goed wat ik aan het doen ben.
+- Vertrouw meer op jezelf en minder op ChatGPT, het is makkelijk om AI te gebruiken omdat je snel een antwoord hebt, maar ik zou sommige dingen ook zelf kunnen, ook al kost dat dan meer tijd.
 
-We hebben niet alleen feedback van elkaar gehad, maar ook van de docenten, hier was ik ook tevreden over. Kort samengevat:
-- We liepen goed op schema;
-- We vroegen om hulp wanneer dit nodig was;
-- We konden wel meer naar elkaars werk kijken bij een pull request;
+Verder vind ik dat ik erg geluk had met mijn team. We wilden er allemaal iets moois van maken en hebben veel energie en tijd in dit project gestoken. Het initiatief kwam dus vanuit iedereen en dit was erg prettig. De ene persoon was dan misschien beter in het coderen, en de ander was meer aanwezig in de les. Zo hadden we allemaal sterke kanten maar ook minder sterke kanten. Ik ben ook erg trots op wat wij hebben neergezet: een echt werkende website waar je een reisgenootje kan zoeken voor je volgende reis. Er zijn nog een hoop dingen die we zouden willen toevoegen of aanpassen als we meer tijd hadden, zoals:
+- Profiel aan kunnen passen: Meerdere testers misten de mogelijkheid om hun profiel aan te passen. Een bewerkknop of iets potloodje is wel essentieel en wordt verwacht.
+- Sterker reiselement verwerken:  De app lijkt te veel op een dating app. Door reisgeschiedenis, mijlpalen of een reislogboekje toe te voegen wordt het idee van reisapp duidelijker.
+- Reviews en ratings systeem: Testers willen graag weten wat ze van een reisgenootje kunnen verwachten. 
+Een beoordelingssysteem zou meer vertrouwen kunnen bieden.
+- UI verbeteren op matching en filterpagina: De eerste foto op de matchingpagina is te lang, er ontbreekt een bevestigingsknop bij filters en profielfoto's zijn niet aanklikbaar voor meer info.
+
+
+
+
 
 
 
