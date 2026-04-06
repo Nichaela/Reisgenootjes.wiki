@@ -504,6 +504,11 @@ Vandaag is de laatste les voordat we alles moeten gaan inleveren. In deze les he
 
 Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
 
+```
+// eslint-disable-next-line no-undef
+const socket = io()
+```
+
 Tenslotte heb ik met mijn groepje wat aandacht besteed aan feedback geven aan elkaar, d.m.v tips en tops. Wat ik heb teruggekregen was:
 
 *Tips:*
@@ -515,11 +520,6 @@ Tenslotte heb ik met mijn groepje wat aandacht besteed aan feedback geven aan el
 1. Lekker gewerkt, goed gefocust op de filters en deze ook echt goed werkend te maken. Als je iets niet snapt of wilt weten vraag je dit gelijk en ben je opzoek naar een oplossing, dit is er prettig.
 2. Vraagt goed om hulp als iets niet goed gaat. vragen om checks en merge reviews.
 3. Je bent echt lekker bezig geweest en het is leuk dat je je er zo in vast bijt en echt wil begrijpen. Je werkt zorgvuldig en communiceert goed.
-
-```
-// eslint-disable-next-line no-undef
-const socket = io()
-```
 
 ## Vrijdag
 
@@ -570,6 +570,25 @@ Vandaag heb ik een lijstje gemaakt van de dingen die ik nog moet doen en de midd
 
 Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om bezig te gaan met het schrijven van mijn design rationale. Gelukkig heb ik mijn wiki de laatste weken goed bijgehouden, en moet dit dus prima te doen zijn. 
 
+## Zelfreflectie
+
+Dit blok heb ik weer gewerkt in een team, en dat is altijd anders dan dat je alleen werkt. Ik heb van mijn teamgenoten in de laatste week feedback ontvangen hoe zij vonden dat de samenwerking verliep. Ik kreeg als tips te horen dat ik:
+- Niet zo hoef te stressen als iets niet lukt;
+- Minder snel aan het team moet vragen, maar eerst zelf op zoek gaan naar een antwoord;
+- Meer communiceren waar ik mee bezig ben.
+
+Als tops kreeg ik te horen dat ik:
+- Goed bezig ben geweest en dat ik mijn best heb gedaan om alles te begrijpen;
+- Veel om hulp vroeg als ik iets niet snapte, zowel aan de docenten als aan mijn teamgenoten;
+
+Ik kan mij wel vinden in deze feedback. Ik ben het er mee eens dat ik soms gauw naar mijn teamgenoten stap als ik iets niet begrijp, dit kan fijn zijn, maar ook bezwarend voor mijn teamgenoten, aangezien zij ook gewoon bezig zijn. 
+
+Verder vind ik dat ik erg geluk had met mijn team. We wilden er allemaal iets moois van maken en hebben veel energie en tijd in dit project gestoken. Het initiatief kwam dus vanuit iedereen en dit was erg prettig. De ene persoon was dan misschien beter in het coderen, en de ander was meer aanwezig in de les. Zo hadden we allemaal sterke kanten maar ook minder sterke kanten. 
+
+We hebben niet alleen feedback van elkaar gehad, maar ook van de docenten, hier was ik ook tevreden over. Kort samengevat:
+- We liepen goed op schema;
+- We vroegen om hulp wanneer dit nodig was;
+- We konden wel meer naar elkaars werk kijken bij een pull request;
 
 
 
