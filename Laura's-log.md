@@ -181,6 +181,8 @@ We hebben elkaar allemaal een tip en top gegeven in de laatste week van het proj
 
 Wat hebben we hier van geleerd? Dat het fijn is als er duidelijker gewerkt word, duidelijke datums waarop iedereen aanwezig is en we samen aan iets werken, feedback geven of overleggen. Op deze datums kan iedereen dan bijvoorbeeld vertellen waaraan gewerkt is en wat af is. 
 
+###**Gebruikerstest**
+Ik heb met een vriendin een gebruikerstest gedaan met onze site, ik heb gevraagd of ze een account wilde maken en daar een reisoproep op wilde doen. Dit verliep soepel, ze vond alles duidelijk omdat alle titels een goede context gaven, ze had wel als feedback dat er subtitels toegvoegd konden worden die net wat meer uitleg gaven of voorbeelden gaven, bijvoorbeeld bij de coverfoto en routefoto. Na het maken van een reis vroeg ik of ze een bestaande reis wilde joinen. Dit ging goed maar ze had wel commentaar dat de eisen voor de reis wat duidelijker op de detailpagina konden staan. Ook werd haar img niet meteen aan het lijstje met medereizigers toegevoegd. Dit nam wat weg van de gebruikerservaring. Deze feedback was fijn, hier kunnen we aanpassingen mee maken in het ontwerp voor een volgende keer!
 
 ## 5. Samen ontwerpen
 Samen werken aan een opdracht is ingewikkeld en dat merk je heel erg als je je code wil mergen. Hier heb ik wel een aantal keer een frustratie van gekregen, maar als je hier samen even naar kijkt dan is alles best snel opgelost.
