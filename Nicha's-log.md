@@ -44,6 +44,45 @@ Web socket hoeft maar 1 keer een connection te maken.
 
 <img width="676" height="819" alt="image" src="https://github.com/user-attachments/assets/6fd3ef07-a75e-4f85-94bc-84ee33fb539a" />
 
+Voor het ontwikkel van de chat component heb ik een aantal tools geanalyseerd. Deze heb ik gekozen op basis van de gebruikerseisen De chatfunctie moest gebruikers in staat stellen om privé met elkaar te communiceren, waarbij berichten direct zichtbaar zijn, gesprekken alleen toegankelijk zijn voor de juiste personen en gegevens blijvend opgeslagen worden. Er is gekozen voor een combinatie van Express Session, Socket.IO en MongoDB.
+
+Sessies bewaren (Express Session)
+Voor het herkennen van ingelogde gebruikers is gekozen voor Session. De chatfunctie kan alleen correct functioneren wanneer de server weet welke gebruiker actief is. Door gebruikersgegevens op te slaan in req.session.user blijft deze informatie beschikbaar voor volgende requests. 
+
+Keuze redenering:
+Alternatieven voor express-session zijn onder andere cookie-session en token-based authenticatie met JWT. cookie-session bewaart sessiegegevens aan de clientzijde in een cookie, terwijl express-session alleen een sessie-id in de cookie opslaat en de sessiedata server-side bewaart. JWT werkt weer anders, omdat daarbij geen server-side sessie nodig is maar een ondertekend token wordt gebruikt om de gebruiker te herkennen. 
+
+Daar kan je bijvoorbeeld connect-mongo of jwp gebruiken. Ik heb gekozen voor connect-mongo omdat jwp express zou vervangen en mongo speciaal voor mongodb is ontwikkelt. Daarnaast werkt de applicatie met server-side rendering, loginstatus, toegangscontrole en koppeling met Socket.IO. 
+
+Blijkbaar gebruikt express uit zichzelf MemoryStore, het nadeel is dan als je de site ververst, herstart je de server. Dat betekent dat het geheugen ook wordt schoon gemaakt. Met het gebruikt van connect-mongo hoef je niet steeds uit de server de sessie op te halen.
+
+Ik vroeg me af of dit vooral voor lokaal testen handig is of dat er live ook voordelen zijn. Toch is het wel belangrijker dan ik dacht, er wordt zelfs in de documentatie van MemoryStore gewaarschuwt dat die niet bedoeld is voor productie, omdat geheugen regelmatig lekt.
+
+Chatten (Socket.io)
+Voor de realtime communicatie is gekozen voor Socket.IO. Een traditionele request-response aanpak via Express is voor een chattoepassing minder geschikt, omdat nieuwe berichten dan pas zichtbaar worden na een handmatige refresh of herhaald opvragen van de server. De gebruikersbelangen eisen dat de chat realtime moet functioneren. Socket.IO ondersteunt een blijvende verbinding tussen client en server, waardoor berichten onmiddellijk kunnen worden verstuurd en ontvangen. Daarnaast biedt Socket.IO ondersteuning voor events en rooms, waardoor communicatie gericht kan plaatsvinden binnen één specifiek gesprek.
+
+Binnen de chatfunctie is daarom gekozen voor het gebruik van rooms op basis van een conversationId. Deze keuze zorgt ervoor dat twee gebruikers in één afgeschermde gespreksomgeving communiceren. Dit is een bewust ontwerpbesluit, omdat privéberichten niet zichtbaar mogen zijn voor andere gebruikers van het systeem. Het gebruik van rooms is daarmee niet alleen technisch efficiënt, maar draagt ook bij aan privacy, overzicht en een correcte afhandeling van berichtenverkeer.
+
+Keuze redenering:
+Alternatieven voor Socket.IO zijn onder andere gewone WebSockets en polling. Polling houdt in dat de browser steeds opnieuw bij de server controleert of er nieuwe berichten zijn. Dat is minder efficiënt en minder prettig voor de gebruiker, omdat het minder direct aanvoelt en onnodige requests veroorzaakt. Gewone WebSockets liggen technisch dichter bij Socket.IO, maar Socket.IO biedt extra functionaliteiten die voor deze applicatie handig zijn, zoals events, rooms en automatische afhandeling van verbindingen en herverbindingen. Daardoor is Socket.IO niet alleen geschikt voor realtime communicatie, maar ook praktisch in gebruik tijdens ontwikkeling en testen.
+
+
+
+Opslag (MongoDB)
+Voor de opslag van chatgegevens en gebruikersinformatie is gekozen voor MongoDB. Binnen de applicatie was blijvende opslag noodzakelijk voor onder andere berichten, gebruikersgegevens en likes. Sessies alleen waren hiervoor onvoldoende, omdat deze tijdelijk zijn en niet bedoeld zijn voor structurele gegevensopslag. MongoDB biedt de mogelijkheid om deze gegevens duurzaam op te slaan en later opnieuw op te halen.
+
+Security
+Binnen het ontwerp is daarnaast rekening gehouden met veiligheid en onderhoudbaarheid. Omdat een chatfunctie direct invoer van gebruikers verwerkt, is het noodzakelijk om input te valideren en op te schonen. 
+ De documentatie van nodejs zelf werd een aantal “best practices” voor security gedeeld. 
+Een daarvan was Helmet. Ik heb geleerd over de verschillende “headers” ofwel regels, en hoe je tijdelijk bepaalde header uit kan zetten. Dit was belangrijk om te doen zodat ik nog wel makkelijk kon testen zonder dat het problemen oplevert. 
+
+Maar Helmet voorkomt niet alles zelfstandig. Vooral de header CSP kan veel helpen tegen XSS, maar inputvalidatie en sanitizing blijven ook nodig. Hiervoor hebben we XSS-sanitizing middleware erbij geinstalleerd, waarbij kwaadaardige code via invoervelden of URL’s in de applicatie terecht kan komen. 
+
+Voor gevoelige routes zoals login en wachtwoordherstel is rate limiting belangrijk om brute-force aanvallen en misbruik te beperken. Deze maatregel is zeker relevant  voor de beveiliging van de applicatie,  maar voor ons project is het overbodig om te implementeren.
+
+
+
+
 Week 5,
 ik heb geleerd wat een session precies is.
 Na inloggen wordt de gebruiker opgeslagen in
