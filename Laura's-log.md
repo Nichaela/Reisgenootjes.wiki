@@ -62,16 +62,14 @@ Je moet in je html enctype="multipart/form-data" toevoegen aan je form om een of
 |Single img |
 |------------------------|
 |<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />|
-|1. upload.single() + req.file
-- const profileImg = req.file ? req.file.filename : null
-  Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.|
+|1. upload.single() + req.file|
+|const profileImg = req.file ? req.file.filename : null. Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.|
 
 |Multiple img |
 |------------------------|
 |<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />|
-|2. upload.array() / upload.fields() + req.files
-- const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
-  Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.|
+|2. upload.array() / upload.fields() + req.files|
+|const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null. Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.|
 
 In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
 Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverfoto toevoegen en een optionele route foto. 
