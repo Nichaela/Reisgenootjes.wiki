@@ -126,6 +126,8 @@ Week 4: Roos was deze week bezig met het registreren van een user, hier liepen w
 | Je kan de reis alleen maar joinen als je voldoet aan de eisen van de reismaker. Dit is opgeslagen in de database dus met het joinen moest dit gechecked worden. Je gender en age moet voldoen aan wat in de database staat. Dit was redelijk makkelijk om te doen met vergelijkingen van de user.gender en de post.gender die opgeslagen zijn. | 
 | <img width="464" height="157" alt="image" src="https://github.com/user-attachments/assets/bbf007d9-6453-42b1-99a3-5e13b562cbde" />| Als je niet voldoet aan de eisen krijg je een melding|
 
+Na het maken van deze functie kreeg ik tijdens de gebruikerstest nog wat feedback dat het nog niet helemaal fijn werk. "Als ik op join klik dan moet ik de pagina refreshen omdat de user niet meteen word toegevoegd aan het rijtje van medereizigers.' Dit zou ik willen uitzoeken als ik wat meer tijd had want ik denk dat het niet zo heel ingewikkeld zou moeten zijn om op te lossen en het neemt toch wel een beetje van de gebruikerservaring weg
+
 Tijdens het maken van de detailpagina had ik een stukje toegevoegd voor de medereizigers en een card van de post maker, het leek me dan ook leuk en handig dat je naar het profiel van deze personen kan. Deze pagina was nog niet uitgewerkt dus die heb ik op me genomen. Ik dacht dat dit wel makkelijk ging omdat ik inprincipe hetzelfde moest doen als dat ik al gedaan had met post/:id maar ik liep toch tegen een paar problemen aan tijdens het schrijven van de code.
 - Je werd alsnog gestuurd naar je eigen profiel
 - De gebruikers id werd wel goed opgehaald maar de content van de pagina werd ingevuld als de ingelogde user
