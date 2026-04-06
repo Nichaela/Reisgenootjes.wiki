@@ -394,8 +394,8 @@ user interface principes
 2. Hoe branch je
 3. Branch setup tutorial maken voor team
 
+Ik heb een setup gemaakt voor mijn team met express sessies, login, registreer en foutafhandeling routes, compleet met een simpele tutorial hoe ze een branch maken van de repo en hoe ze het moeten opstarten. Deze kan je terugvinden in de readMe.
 
-Huisstijl toegevoegd aan de CSS.
 Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
 <img width="853" height="252" alt="image" src="https://github.com/user-attachments/assets/6014a0ad-3961-4456-a3e2-ea37fc8c4bae" />
 <img width="626" height="687" alt="image" src="https://github.com/user-attachments/assets/3bd14077-efae-4516-9fe6-629fd17965d4" />
@@ -409,6 +409,10 @@ Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaa
 3. Iconen toevoegen
 4. Display veranderen
 
+Inmiddels had de rest van de groep al een mooi ontwerp gemaakt, terwijl zij dit verder uitbreidden heb ik:
+* De huisstijl naar CSS vertaalt, hiervoor heb ik custom variables gebruikt. 
+* Een streepje gemaakt voor onder de headings zoals in het ontwerp, ik heb hiervoor een vriend om hulp gevraagd. Die leerde mij dat ik in after moest werken
+* Het menu onderaan geïmplementeerd. 
 
 Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te krijgen, met behulp van order -1 in flex lukte wat ik wilde.
 
