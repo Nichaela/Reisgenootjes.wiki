@@ -98,7 +98,7 @@ Ik vind dit een van de fijnste manieren om duidelijk te krijgen wat nou de eisen
 
 
 ## 3. Prototypen & uitwerken
-Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. 
+Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. Hier heb ik een aantal pagina's voor gemaakt
 |**discovery pagina** ||
 |------------|------|
 |<img width="557" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | <img width="495" height="305" alt="image" src="https://github.com/user-attachments/assets/f872a525-5f91-4d27-b247-1ec0533deb8d" />|
@@ -112,6 +112,8 @@ Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilte
 <img width="356" height="16" alt="image" src="https://github.com/user-attachments/assets/bd6706a5-5d8a-4d06-9eb8-89aa658ae828" />|
 |<img width="555" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
 
+Week 4: Roos was deze week bezig met het registreren van een user, hier liepen we beide tegen hetzelfde probleem aan met ons ontwerp. We wilden beide een form dat over meerdere pagina's loopt. Dit konden we op meerdere manieren oplossen maar door de feedback van ivo kwamen we tot de conclusie dat we een multi-step form konden gebruiken. Omdat we dit beide nodig hadden hebben we een form.css en form.js aangemaakt zodat we het allebei kunnen gebruiken. Ik heb het uitgewerkt met de hulp van ai code omdat ik zelf echt niet wist hoe dit opgelost kon worden. Hoe het inelkaar zit is doormiddel van steps, de volgende word getoond als je op de 'volgende' knop klikt en je kan weer terug met 'vorige' de data word opgeslagen en pas verstuurd naar de database als je op de input send klikt.
+
 |**Detailpagina**||
 |------------|------|
 | <img width="363" height="820" alt="image" src="https://github.com/user-attachments/assets/302c89b0-7fba-46c4-a7eb-33ae694f4d32" /> | <img width="410" height="404" alt="image" src="https://github.com/user-attachments/assets/faa8c567-f4e5-4f1c-871a-ee1ddf38b2bf" /> |
@@ -123,6 +125,14 @@ Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilte
 | <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="454" height="808" alt="image" src="https://github.com/user-attachments/assets/082249fa-aa0b-4ca8-b135-963c47acf52b" /> |
 | Je kan de reis alleen maar joinen als je voldoet aan de eisen van de reismaker. Dit is opgeslagen in de database dus met het joinen moest dit gechecked worden. Je gender en age moet voldoen aan wat in de database staat. Dit was redelijk makkelijk om te doen met vergelijkingen van de user.gender en de post.gender die opgeslagen zijn. | 
 | <img width="464" height="157" alt="image" src="https://github.com/user-attachments/assets/bbf007d9-6453-42b1-99a3-5e13b562cbde" />| Als je niet voldoet aan de eisen krijg je een melding|
+
+Tijdens het maken van de detailpagina had ik een stukje toegevoegd voor de medereizigers en een card van de post maker, het leek me dan ook leuk en handig dat je naar het profiel van deze personen kan. Deze pagina was nog niet uitgewerkt dus die heb ik op me genomen. Ik dacht dat dit wel makkelijk ging omdat ik inprincipe hetzelfde moest doen als dat ik al gedaan had met post/:id maar ik liep toch tegen een paar problemen aan tijdens het schrijven van de code.
+- Je werd alsnog gestuurd naar je eigen profiel
+- De gebruikers id werd wel goed opgehaald maar de content van de pagina werd ingevuld als de ingelogde user
+- Je eigen profiel werd niet meer gevonden
+- Door andere namen in de database werd het moeilijk met koppelen
+
+Maar na flink struggelen met de code heb ik het toch kunnen oplossen. De   app.get('/profile/:id' heb ik boven de app.get('/profile' gezet zodat de :id als eerst werd ingeladen ipv je eigen pagina. De goede gebruiker ophalen door const profileUser = await users.findOne({ _id: toObjectId(req.params.id) }). <%= profile.name %> algemeen maken ipv <%= user.name %>. Hierdoor kon de juiste content inladen met de opgebragede profile id in de database. Door deze extra pagina nog te maken heb ik toch nog behoorlijk veel geleerd omdat ik veel verschillende dingen heb geprobeerd!
 
 
 ## 4. Evalueren
