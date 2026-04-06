@@ -38,6 +38,81 @@ Web socket hoeft maar 1 keer een connection te maken.
 
 <img width="676" height="819" alt="image" src="https://github.com/user-attachments/assets/6fd3ef07-a75e-4f85-94bc-84ee33fb539a" />
 
+Week 5,
+ik heb geleerd wat een session precies is.
+Na inloggen wordt de gebruiker opgeslagen in
+req.session.user, zodat de server weet wie dit is
+bij volgende requests.
+
+Ik heb geleerd hoe Express en Socket.IO
+aan elkaar gekoppeld worden via
+session middleware en io.engine.use(sessionMiddleware).
+
+Ik heb uitgezocht hoe messaging logica werkt:
+client stuurt event naar server,
+server ontvangt dat event,
+server stuurt het door naar de room van de ander,
+ontvanger luistert op dat event en toont het bericht.
+
+Ik heb de verschillen onderzocht tussen
+socket.emit(...),
+io.emit(...),
+en io.to(room).emit(...).
+
+In week 6 heb ik uitgezocht waarom berichten
+niet zichtbaar waren voor de afzender.
+Daarbij leerde ik het verschil tussen
+socket.broadcast.emit() en socket.to(roomName).emit().
+
+Ik heb onderzocht waarom await alleen werkt
+binnen een async functie.
+
+Ik heb geleerd waarom MongoDB zoekt op
+new ObjectId(...)
+en niet op een gewone string.
+
+In week 7 heb ik eerst de logica van matchen
+en liken uitgezocht voordat ik verder ging
+met de chatroom.
+
+Ik heb aan Stiene gevraagd hoe matchen werkt
+en dit ook stap voor stap laten uitleggen.
+
+Ik heb uitgezocht dat req.session.gezien
+de bekeken of gelikete gebruikers opslaat,
+zodat dezelfde match niet opnieuw verschijnt.
+
+Ik heb onderzocht dat bij het wissen van de sessie
+de gezien-lijst leeg raakt,
+maar de likes in de database blijven staan.
+Daardoor begreep ik beter wat tijdelijk is
+en wat permanent wordt opgeslagen.
+
+Ik heb uitgezocht waarom profielen
+niet meer zichtbaar waren op de matchen-pagina
+nadat alle posts uit de database waren verwijderd.
+
+Ik ontdekte dat de route eerst een post ophaalde
+en pas daarna een user koppelde.
+Daardoor werd geen gebruiker getoond
+als er geen post bestond.
+
+Ik heb onderzocht waarom interests fouten gaf in EJS.
+Daarbij ontdekte ik dat interests
+soms als string en soms als array was opgeslagen.
+
+Ik heb geleerd hoe een array er in MongoDB Atlas uitziet
+en waarom oude en nieuwe data verschillend waren.
+
+Ik heb onderzocht hoe uploads werken,
+namelijk dat de bestandsnaam uit de database komt,
+maar dat het pad naar /uploads/ lokaal opgebouwd moet worden.
+
+Ik heb gekeken naar herhaalde code,
+zoals new ObjectId(req.session.user._id),
+en onderzocht of dit met helpers of variabelen
+netter opgelost kon worden.
+
 
 ### Express
 Een webframework voor routing en middleware.
@@ -362,11 +437,17 @@ Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om
 - socket.join(user._id.toString()) zet een ingelogde gebruiker in zijn eigen room
 - client stuurt een event naar de server > server ontvangt dat event > server stuurt het door naar de room van de andere gebruiker > de client van de ontvanger luistert op dat event en toont het bericht
 
+Ik leerde het verschil tussen socket.emit, io.emit en
+io.to(room).emit en begreep daardoor beter wanneer je een bericht
+naar één socket, naar alle gebruikers of naar een specifieke room
+stuurt. Ook heb ik onderzocht waarom berichten eerst niet goed
+zichtbaar waren voor de afzender en waarom broadcasten naar
+iedereen onbedoeld gebeurde.
+
 socket.emit(...) = naar 1 socket
-
 io.emit(...) = naar iedereen
-
 io.to(room).emit(...) = naar een specifieke room
+
 
 # Week 6
 ## Plan 
