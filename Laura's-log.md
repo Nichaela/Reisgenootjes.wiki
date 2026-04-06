@@ -54,6 +54,7 @@ In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, d
 upload.single() + req.file
 - const profileImg = req.file ? req.file.filename : null
   Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.
+
 |Single img |
 |------------------------|
 |<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />|
@@ -62,6 +63,7 @@ upload.single() + req.file
 upload.array() / upload.fields() + req.files
 - const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
   Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.
+
 |Multiple img |
 |------------------------|
 |<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />|
