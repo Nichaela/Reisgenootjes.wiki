@@ -101,7 +101,8 @@ Ik vind dit een van de fijnste manieren om duidelijk te krijgen wat nou de eisen
 Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. 
 |**discovery pagina** ||
 |------------|------|
-|<img width="557" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
+|<img width="557" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | <img width="495" height="305" alt="image" src="https://github.com/user-attachments/assets/f872a525-5f91-4d27-b247-1ec0533deb8d" />|
+Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
 
 
 |**Reis aanmaken**||
@@ -111,10 +112,14 @@ Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis a
 <img width="356" height="16" alt="image" src="https://github.com/user-attachments/assets/bd6706a5-5d8a-4d06-9eb8-89aa658ae828" />|
 |<img width="555" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
 
+|**Detailpagina**||
+| <img width="359" height="821" alt="image" src="https://github.com/user-attachments/assets/d037b4b8-b5f6-490b-9e5d-66017708404b" /> | <img width="410" height="404" alt="image" src="https://github.com/user-attachments/assets/faa8c567-f4e5-4f1c-871a-ee1ddf38b2bf" /> |
+| Als je op een reis klikt word de /post/:id pagina ingeladen. Hier word alle data ingvuld die bij de id horen! |
+
 |**Join reis** ||
 |------------|------|
-| <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="454" height="808" alt="image" src="https://github.com/user-attachments/assets/082249fa-aa0b-4ca8-b135-963c47acf52b" /> |
 |Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan. |
+| <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="454" height="808" alt="image" src="https://github.com/user-attachments/assets/082249fa-aa0b-4ca8-b135-963c47acf52b" /> |
 | Je kan de reis alleen maar joinen als je voldoet aan de eisen van de reismaker. Dit is opgeslagen in de database dus met het joinen moest dit gechecked worden. Je gender en age moet voldoen aan wat in de database staat. Dit was redelijk makkelijk om te doen met vergelijkingen van de user.gender en de post.gender die opgeslagen zijn. | 
 | <img width="464" height="157" alt="image" src="https://github.com/user-attachments/assets/bbf007d9-6453-42b1-99a3-5e13b562cbde" />| Als je niet voldoet aan de eisen krijg je een melding|
 
