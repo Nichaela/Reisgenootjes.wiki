@@ -100,9 +100,8 @@ Ik vind dit een van de fijnste manieren om duidelijk te krijgen wat nou de eisen
 ## 3. Prototypen & uitwerken
 Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. 
 |**discovery pagina** ||
-|--------|-------------|
-|<img width="357" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" />|
-Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
+|------------|-------------|
+|<img width="357" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
 
 
 |**Reis aanmaken**|
