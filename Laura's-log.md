@@ -113,8 +113,7 @@ Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis a
 
 |**Join reis** ||
 |------------|------|
-| <img width="222" height="95" alt="image" src="https://github.com/user-attachments/assets/c066d646-ee30-42df-ad3d-dfb67ba0cdee" /> | <img width="464" height="807" alt="image" src="https://github.com/user-attachments/assets/c7be8027-090f-4b5f-b7a6-f7ff7e518b4c" /> | 
-<img width="267" height="135" alt="image" src="https://github.com/user-attachments/assets/c852c38b-8896-461f-bc68-704cc8c6fa37" /> |
+| <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="267" height="135" alt="image" src="https://github.com/user-attachments/assets/c852c38b-8896-461f-bc68-704cc8c6fa37" /> |
 |Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan. |
 
 
