@@ -36,6 +36,9 @@ Filmpje gekeken: https://www.youtube.com/watch?v=ZKEqqIO7n-k
 **Wat ik heb geleerd van deze video:** Wat socket.io doet: Maakt een blijvende connectie tussen de client en server. Fetch > server > client, and repeat is niet meer nodig.
 Web socket hoeft maar 1 keer een connection te maken.
 
+<img width="676" height="819" alt="image" src="https://github.com/user-attachments/assets/6fd3ef07-a75e-4f85-94bc-84ee33fb539a" />
+
+
 ### Express
 Een webframework voor routing en middleware.
 Routing is 
