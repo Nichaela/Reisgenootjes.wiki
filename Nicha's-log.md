@@ -542,3 +542,9 @@ ik heb doorgegeven aan de groep dat uit mn test komt dat discover en chat omgedr
 
 chatgpt prompt: Zie je iets wat de code kan breken.
 <img width="645" height="343" alt="image" src="https://github.com/user-attachments/assets/387f5252-9a53-4477-8973-901fc6f31cba" />
+
+
+Achtergrond van verzonden berichten omgedraaid met de aangekomen berichten, omdat het input veld blauw is leek het verwarrend dat de berichten die niet van jou zijn blauw zijn. 
+<img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/801af1be-a14b-43f0-9bc9-e1d942040f11" />
+
+<img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/e84d599d-f63b-4fad-940f-ff5c4c49b256" />
