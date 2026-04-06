@@ -168,9 +168,9 @@ Let op deze dingen als je reviewt:
 Dit zijn nu wel goede afspraken omdat het project echt complex word met zo veel code van verschillende personen! 
 | Comments en reviews op PullRequests |
 | --- | ---| --- |
-|<img width="922" height="750" alt="image" src="https://github.com/user-attachments/assets/490ff847-32c1-4701-9249-5651cc64cceb" /> | 
+| <img width="922" height="750" alt="image" src="https://github.com/user-attachments/assets/490ff847-32c1-4701-9249-5651cc64cceb" /> | 
 <img width="918" height="719" alt="image" src="https://github.com/user-attachments/assets/19406760-5b6a-4546-99b4-41aacd120523" />
- | <img width="906" height="576" alt="image" src="https://github.com/user-attachments/assets/804cc7c4-73e4-4a90-8ead-4f7be3792e67" />|
+ | <img width="906" height="576" alt="image" src="https://github.com/user-attachments/assets/804cc7c4-73e4-4a90-8ead-4f7be3792e67" /> |
 
 We hebben elkaar allemaal een tip en top gegeven in de laatste week van het project, dit is wat ik heb ontvangen van mijn teamgenoten:
 | Teamlid |tip | Top|
