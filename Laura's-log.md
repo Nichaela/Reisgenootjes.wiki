@@ -106,8 +106,8 @@ Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis a
 
 |**Reis aanmaken**||
 |------------|------|
-|<img width="755" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" />|
-<img width="475" height="775" alt="image" src="https://github.com/user-attachments/assets/5511a53c-4bf3-4df9-8034-88307b4400bc" />|
+|<img width="755" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" /> | <img width="475" height="775" alt="image" src="https://github.com/user-attachments/assets/5511a53c-4bf3-4df9-8034-88307b4400bc" />|
+
 |Klik op de plus knop en je maakt een nieuwe post. Hier kan een user een reis toevoegen als die ingelogd is, dit word gechecked in de code. 
 <img width="356" height="16" alt="image" src="https://github.com/user-attachments/assets/bd6706a5-5d8a-4d06-9eb8-89aa658ae828" />|
 
