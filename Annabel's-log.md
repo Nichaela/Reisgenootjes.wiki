@@ -568,7 +568,11 @@ Vandaag heb ik een lijstje gemaakt van de dingen die ik nog moet doen en de midd
 - Powerpoint aanvullen;
 - Readme aanvullen.
 
-Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om bezig te gaan met het schrijven van mijn design rationale. Gelukkig heb ik mijn wiki de laatste weken goed bijgehouden, en moet dit dus prima te doen zijn. 
+Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om bezig te gaan met het schrijven van mijn design rationale. Gelukkig heb ik mijn wiki de laatste weken goed bijgehouden, en moet dit dus prima te doen zijn.
+
+## Maandag
+
+Morgen dient alles ingeleverd te worden, daarom worden vandaag de laatste puntjes op de i gezet. Ik heb vandaag bijvoorbeeld een deel van de presentatie gemaakt, mijn design rationale afgemaakt, mijn wiki nog bijgewerkt en de laatste merge foutjes opgelost. 
 
 ## Zelfreflectie
 
