@@ -2,7 +2,8 @@
 
 ## 1. Oriënteren en begrijpen
 ### Producteisen & Oplossingen
-Week 4: Samen met het team hebben we nog een keer gekeken naar het programma van eisen omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken. Iedereen heeft 1 van de must-haves feature gekozen om te gaan uitwerken en de rest hebben we 
+Week 4: Samen met het team hebben we nog een keer gekeken naar het programma van eisen omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken. Iedereen heeft 1 van de must-haves feature gekozen om te gaan uitwerken en de rest hebben we later nog opgenomen als er tijd was. 
+De rest is toegelicht in het volgende hoofdstuk
 
 ### Technische analyse 
 #### **Pull Requests:** 
