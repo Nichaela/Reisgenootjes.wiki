@@ -114,7 +114,7 @@ Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilte
 
 |**Detailpagina**||
 |------------|------|
-| <img width="359" height="821" alt="image" src="https://github.com/user-attachments/assets/d037b4b8-b5f6-490b-9e5d-66017708404b" /> | <img width="410" height="404" alt="image" src="https://github.com/user-attachments/assets/faa8c567-f4e5-4f1c-871a-ee1ddf38b2bf" /> |
+| <img width="363" height="820" alt="image" src="https://github.com/user-attachments/assets/302c89b0-7fba-46c4-a7eb-33ae694f4d32" /> | <img width="410" height="404" alt="image" src="https://github.com/user-attachments/assets/faa8c567-f4e5-4f1c-871a-ee1ddf38b2bf" /> |
 | Als je op een reis klikt word de /post/:id pagina ingeladen. Hier word alle data ingvuld die bij de id horen! |
 
 |**Join reis** ||
