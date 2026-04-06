@@ -169,11 +169,11 @@ Dit zijn nu wel goede afspraken omdat het project echt complex word met zo veel 
 
 We hebben elkaar allemaal een tip en top gegeven in de laatste week van het project, dit is wat ik heb ontvangen van mijn teamgenoten:
 | Teamlid |tip | Top|
-|----|------|--------|------|
-| Roos|Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking|Lekker veel opgepakt, je gaat makkelijk en snel aan het werk en doet goed je onderdelen. Als je iets niet begrijpt zoek je het gelijk op!|
-|Annabel|Het is fijn als je bij de les bent als er een afspraak staat. |Jij stond dit project altijd voor iedereen klaar als iemand een vraag had. Ook als we niet op school waren dan kon ik je altijd appen. Of wanneer je zelf ergens druk mee bezig was dan wilde je nog steeds helpen.|
-| Stiene| Miss iets meer zeggen waar je mee bezig bent|e zoekt veel uit en werkt lekker door. Je doet je taakjes en alles is op tijd en goed.|
-| Nicha | ?|? | 
+|----------|--------|------|
+| Roos | Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking | Lekker veel opgepakt, je gaat makkelijk en snel aan het werk en doet goed je onderdelen. Als je iets niet begrijpt zoek je het gelijk op! |
+| Annabel | Het is fijn als je bij de les bent als er een afspraak staat. | Jij stond dit project altijd voor iedereen klaar als iemand een vraag had. Ook als we niet op school waren dan kon ik je altijd appen. Of wanneer je zelf ergens druk mee bezig was dan wilde je nog steeds helpen. |
+| Stiene | Miss iets meer zeggen waar je mee bezig bent|e zoekt veel uit en werkt lekker door. Je doet je taakjes en alles is op tijd en goed. |
+| Nicha | ? | ? | 
 
 
 ## 5. Samen ontwerpen
