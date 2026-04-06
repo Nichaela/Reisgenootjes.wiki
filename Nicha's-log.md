@@ -24,7 +24,7 @@ Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe b
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
 Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
 
-Socket pusht messages naar alle connected clients. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze connectie begin je zo:
+Socket pusht messages naar de connected client. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze connectie begin je zo:
 <img width="393" height="88" alt="image" src="https://github.com/user-attachments/assets/61ce7d1e-ffb5-40b0-8145-0251ffb7968e" />
 
 Filmpje gekeken: https://www.youtube.com/watch?v=5u7X4F2H3NU
@@ -143,7 +143,7 @@ Ik vroeg me af of dit vooral voor lokaal testen handig is of dat er live ook voo
 Technisch gezien is connect-mongo bij dit project niet nodig maar omdat we willen leren hoe we het goed doen is het belangrijk om een goede vervanger voor MemoryStore te gebruiken.
 
 ### JWT - jsonwebtoken
-Een alternatief voor MemoryStore en connect-mongo. Je werkt dan met tokens in plaats van geheugen of sessions. 
+Een alternatief voor session-based authenticatie, MemoryStore en connect-mongo. Je werkt dan met tokens in plaats van geheugen of sessions. 
 
 ### Security
 Source: https://nodejs.org/en/learn/getting-started/security-best-practices
