@@ -53,7 +53,8 @@ In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, d
 Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverfoto toevoegen en een optionele route foto. 
 |voorbeeld|
 |------------------------|
-|<img width="537" height="42" alt="image" src="https://github.com/user-attachments/assets/fcad31cd-aa2b-435c-b745-a996512d8c9d" /> | <img width="337" height="74" alt="coverimg" src="https://github.com/user-attachments/assets/9db59eb6-0016-46c3-9eaf-6e1878759ef8" />|
+|<img width="537" height="42" alt="image" src="https://github.com/user-attachments/assets/fcad31cd-aa2b-435c-b745-a996512d8c9d" />| 
+|<img width="337" height="74" alt="coverimg" src="https://github.com/user-attachments/assets/9db59eb6-0016-46c3-9eaf-6e1878759ef8" />|
 
 
 1. upload.single() + req.file
