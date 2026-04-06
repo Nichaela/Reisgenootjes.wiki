@@ -113,6 +113,7 @@ Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilte
 |<img width="555" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
 
 |**Detailpagina**||
+|------------|------|
 | <img width="359" height="821" alt="image" src="https://github.com/user-attachments/assets/d037b4b8-b5f6-490b-9e5d-66017708404b" /> | <img width="410" height="404" alt="image" src="https://github.com/user-attachments/assets/faa8c567-f4e5-4f1c-871a-ee1ddf38b2bf" /> |
 | Als je op een reis klikt word de /post/:id pagina ingeladen. Hier word alle data ingvuld die bij de id horen! |
 
