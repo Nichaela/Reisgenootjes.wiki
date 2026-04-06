@@ -187,6 +187,9 @@ Wat hebben we hier van geleerd? Dat het fijn is als er duidelijker gewerkt word,
 ###**Gebruikerstest**
 Ik heb met een vriendin een gebruikerstest gedaan met onze site, ik heb gevraagd of ze een account wilde maken en daar een reisoproep op wilde doen. Dit verliep soepel, ze vond alles duidelijk omdat alle titels een goede context gaven, ze had wel als feedback dat er subtitels toegvoegd konden worden die net wat meer uitleg gaven of voorbeelden gaven, bijvoorbeeld bij de coverfoto en routefoto. Na het maken van een reis vroeg ik of ze een bestaande reis wilde joinen. Dit ging goed maar ze had wel commentaar dat de eisen voor de reis wat duidelijker op de detailpagina konden staan. Ook werd haar img niet meteen aan het lijstje met medereizigers toegevoegd. Dit nam wat weg van de gebruikerservaring. Deze feedback was fijn, hier kunnen we aanpassingen mee maken in het ontwerp voor een volgende keer!
 
+**Pull requests en code reviews**
+Wat we gemerkt hebben richting het einde van het project was hoe belangrijk het was om de code reviews en comments te doen met je teamleden. Ook is het fijn om samen te kijken tijdens het mergen zodat alle code erin blijft. Soms bleek er stukken van mijn code weg te zijn omdat een merge niet goed ging. Hier ga ik volgend project zeker wat meer op letten zodat het meer gestructureerd is.
+
 ## 5. Samen ontwerpen
 Samen werken aan een opdracht is ingewikkeld en dat merk je heel erg als je je code wil mergen. Hier heb ik wel een aantal keer een frustratie van gekregen, maar als je hier samen even naar kijkt dan is alles best snel opgelost.
 Pull requests: Dit is een handige manier om gezamelijk aan een project te werken, de code in de main is de complete goedgekeurde code door iedereen. Hierdoor voorkom je fouten of slechte stukken code in de main.  
