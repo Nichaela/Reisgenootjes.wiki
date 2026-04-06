@@ -3,6 +3,12 @@ hihi
 ## 1. Oriënteren en Begrijpen
 Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 
+
+Gebruikersbelangen
+<img width="778" height="282" alt="image" src="https://github.com/user-attachments/assets/2d3d9f1a-270d-4bf6-96b8-7c6f52b17e74" />
+<img width="888" height="447" alt="image" src="https://github.com/user-attachments/assets/f773d54a-ec2c-4098-bf0b-99dda254187c" />
+
+
 **Technische analyse**
 * Git/GitHub voor samenwerking
 * Express session voor ingelogde gebruiker onthouden
