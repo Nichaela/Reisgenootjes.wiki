@@ -535,7 +535,10 @@ Cookie dingen toegevoegd in de sessionMiddleware
 Ik zag als laatste commit staan dat de mongoStore conflicten had en verwijderd was, maar bij het mergen stond de mongostore er nog in. Ik had de groep gevraagd wat daarmee aan de hand was en of het klopt dat het er weer in staat. Blijkbaar klopt dit en kwam ik er achter dat ik niet bovenaan moet kijken voor de meest recente commits maar onderaan.
 
 Afgesproken om 2 april te gaan zitten over de presentatie en wat de voortgang is.
-
+ik heb doorgegeven aan de groep dat uit mn test komt dat discover en chat omgedraait mss beter uit pakt. roos heeft dat voor mij omgedraait
 
 
 <img width="1242" height="649" alt="image" src="https://github.com/user-attachments/assets/7b221f80-5276-4b09-9f2c-89f365733f05" />
+
+chatgpt prompt: Zie je iets wat de code kan breken.
+<img width="645" height="343" alt="image" src="https://github.com/user-attachments/assets/387f5252-9a53-4477-8973-901fc6f31cba" />
