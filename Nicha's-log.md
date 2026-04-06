@@ -633,3 +633,9 @@ Achtergrond van verzonden berichten omgedraaid met de aangekomen berichten, omda
 <img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/801af1be-a14b-43f0-9bc9-e1d942040f11" />
 
 <img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/e84d599d-f63b-4fad-940f-ff5c4c49b256" />
+
+Door de code gegaan, alts toegevoegd, alles wat nog Nederlandstalig was vertaalt naar Engels. Er voor gezorgd dat alle afspraken zijn gevolgd en met ESLint extra nagekeken. Ook heb ik een checklist opgesteld in Notion waar het team kon afvinken wat ze al nagekeken hebben.
+
+Vervolgens afgesproken dat zaterdag de laatste dag is dat we mogen werken aan de code zodat ik zondag alles na kon kijken en testen. https://www.notion.so/Reisgenootjes-checklist-33362685f1c380d9b2bdd1805408c67a?source=copy_link
+
+<img width="469" height="876" alt="image" src="https://github.com/user-attachments/assets/ea5bbd46-380a-4a41-a6a2-442ad75ef75b" />
