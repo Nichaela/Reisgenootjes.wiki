@@ -113,9 +113,10 @@ Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis a
 
 |**Join reis** ||
 |------------|------|
-| <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="267" height="135" alt="image" src="https://github.com/user-attachments/assets/c852c38b-8896-461f-bc68-704cc8c6fa37" /> |
+| <img width="818" height="440" alt="image" src="https://github.com/user-attachments/assets/8bbed1e2-f306-4adf-b444-238fc75821f2" /> | <img width="454" height="808" alt="image" src="https://github.com/user-attachments/assets/082249fa-aa0b-4ca8-b135-963c47acf52b" /> |
 |Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan. |
-
+| Je kan de reis alleen maar joinen als je voldoet aan de eisen van de reismaker. Dit is opgeslagen in de database dus met het joinen moest dit gechecked worden. Je gender en age moet voldoen aan wat in de database staat. Dit was redelijk makkelijk om te doen met vergelijkingen van de user.gender en de post.gender die opgeslagen zijn. | 
+| <img width="464" height="157" alt="image" src="https://github.com/user-attachments/assets/bbf007d9-6453-42b1-99a3-5e13b562cbde" />| Als je niet voldoet aan de eisen krijg je een melding|
 
 
 ## 4. Evalueren
