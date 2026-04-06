@@ -5,11 +5,62 @@ In dit logboek lees je wat ik elke week geleerd heb en gedaan heb.
 
 ## Week 1 & 2
 
-In week 1 & 2 lag de focus vooral op nieuwe back-end stof leren, en heb ik nog weinig aandacht besteed aan mijn wiki. Pas vanaf week 3 begon ik met het bijhouden van de wiki. Ik heb deze weken dingen geleerd als: server opzet, JSON, Node en Express, CLI en templating. 
+In week 1 & 2 lag de focus vooral op nieuwe back-end stof leren, en heb ik nog weinig aandacht besteed aan mijn wiki. Pas vanaf week 3 begon ik met het bijhouden van de wiki. Ik heb deze weken dingen geleerd als: 
+- Server;
+- JSON;
+- Node en Express;
+- Commandline;
+- EJS;
+- MongoDB;
+- ESLint;
+- Gitignore;
+- Github.
 
+## Server
+
+De server is waar de browser mee communiceert om data op te vragen. Ik heb met de opdrachten van het lesmateriaal geleerd hoe je een server opzet en welke modules je nodig hebt, zoals express. Ook werd er uitgelegd hoe je routes maakt en wat je hier allemaal mee kan. Ik vind het nog best ingewikkeld en ik snap het eigenlijk nog niet helemaal.
+
+## JSON
+
+JSON (JavaScript Object Notation) is een manier van data leesbaar op te slaan. Het lijkt op Javascript objecten dus dit kwam me gelukkig wel bekend voor. 
+
+## Node en express
+
+Met node.js kan je javascript code buiten de browser gebruiken, zoals in de server. Express is een module waarmee je routes kan schrijven in je server.
+
+## Commandline
+
+Dit is een manier van het besturen van je laptop. Je kan bijvoorbeeld documenten aanmaken, verwijderen, modules installeren. Ik gebruikte eerst de terminal van mijn laptop, maar ik ben later overgestapt naar de terminal van VS code. 
+
+## EJS
+
+EJS is een templating Engine die je gebruikt om stukken html te schrijven en javascript bij in te voegen. In je server moet je dan wel declareren dat je EJS Engine gebruikt.
+
+## MongoDB
+
+MongoDB is een database die data opslaat in een JSON formaat en makkelijk is in gebruik. Het was even goed zoeken waar alles stond en hoe het werkte, maar het bleek uiteindelijk niet heel lastig te zijn. 
+
+## ESLint
+
+Eslint is een tool die je gebruikt om fouten in je code te vinden en het geeft je waarschuwingen.
+
+## Gitignore
+
+Gitignore is een bestand waar je andere bestanden kan zetten die niet belangrijk zijn, of juist zo belangrijk zijn dat ze niet geüpload kunnen worden. De bestanden die hierin staan worden niet naar de GitHub repository gestuurd.
+
+## Github
+
+En dan tenslotte Github. Hier was ik al een beetje mee bekend door programmeren en internetstandaarden. We zijn er de afgelopen weken dieper op ingegaan. Ik heb meer geleerd over:
+- Pull requests;
+- Mergen en merge conflicts;
+- Push en pull;
+- Een eigen branch gebruiken.
+ 
 ### Competentie van de week
 
 *Oriënteren en begrijpen*
+
+Ik heb deze eerste weken veel nieuwe dingen geleerd, wat best wel overweldigend was, en ik niet alles heb onthouden. Ik hoop dat alles met de loop van de tijd duidelijker wordt terwijl ik het doe.
 
 Samen met Roos en Nicha heb ik de belangen opgesteld. We hebben nagedacht over de behoeften van de gebruiker, de behoeften vanuit de ontwerper (wij) en de technische belangen. Om het nog overzichtelijker te maken hebben we deze belangen in een programma van eisen gezet en ze opgedeeld op basis van de MoSCoW methode. Door dit te doen hadden we meteen een scherp beeld van wat we moesten maken, wat we wilden maken en wat we beter niet konden maken. Wanneer we klaar zijn met wat we 'moeten' maken, kunnen we namelijk verder met de 'wants'.
 
