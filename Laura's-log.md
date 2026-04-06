@@ -58,26 +58,24 @@ Ik heb multer gekoppeld op deze manier. Ik probeerde het eerst met de code van d
 
 Je moet in je html enctype="multipart/form-data" toevoegen aan je form om een of meerdere img te kunnen uploaden.
 
-1. upload.single() + req.file
-- const profileImg = req.file ? req.file.filename : null
-  Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.
 
 |Single img |
 |------------------------|
 |<img width="772" height="140" alt="image" src="https://github.com/user-attachments/assets/74aec183-f39e-4b25-902a-ed73dbcce39c" />|
-
-
-2. upload.array() / upload.fields() + req.files
-- const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
-  Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.
+|1. upload.single() + req.file
+- const profileImg = req.file ? req.file.filename : null
+  Alle variabelen krijgen dan hetzelfde bestand, dit werkt voor een image.|
 
 |Multiple img |
 |------------------------|
 |<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />|
+|2. upload.array() / upload.fields() + req.files
+- const profileImg = req.files['profileImg'] ? req.files['profileImg'][0].filename : null
+  Elk veld heeft zijn eigen bestand, dit werkt voor meerdere images.|
+
 In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
 Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverfoto toevoegen en een optionele route foto. 
 |voorbeeld|
-|------------------------|
 |<img width="537" height="42" alt="image" src="https://github.com/user-attachments/assets/fcad31cd-aa2b-435c-b745-a996512d8c9d" />| 
 |<img width="337" height="74" alt="coverimg" src="https://github.com/user-attachments/assets/9db59eb6-0016-46c3-9eaf-6e1878759ef8" />|
 
@@ -90,8 +88,8 @@ Vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept ver
 |------------------------|
 |<img width="1002" height="705" alt="image" src="https://github.com/user-attachments/assets/f91284f7-4d4e-4e50-a41c-7d804c03d335" />|
 |programma van Eisen |
-|------------------------|
 |<img width="305" height="405" alt="Programma van eisen" src="https://github.com/user-attachments/assets/62f3021c-ca27-4ed8-8ce9-980a9ccdd1b2" />|
+
 Omdat je tijdens het brainstormen enorm veel ideeen hebt en je niet alle tijd van de wereld hebt om het volledig uit te werken hebt is het belangrijk dat je deze organiseerd op belangrijkheid. 
 Daarom hebben we de moscowmethode toegepast op ons programma van eisen. We nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
 
