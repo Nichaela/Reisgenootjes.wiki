@@ -358,8 +358,21 @@ Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit
 De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
 <img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
 
+Tips en tops
+**Laura:**
+- tip- Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen
+- top- veel kennis en wil graag helpen als er een probleem is
+**Roos:**
+- Tip Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking
+- Top Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden
 
+**Annabel:**
+- Tip: Probeer iets meer te communiceren over of je aanwezig bent of niet.
+- Top: Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code  konden we allemaal bij jou terecht. 
 
+**Stiene:**
+- top je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. 
+- Tip: je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
 
 
 # 6. Professioneel & georganiseerd ontwerpen
