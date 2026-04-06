@@ -535,3 +535,4 @@ Afgesproken om 2 april te gaan zitten over de presentatie en wat de voortgang is
 
 
 
+<img width="1242" height="649" alt="image" src="https://github.com/user-attachments/assets/7b221f80-5276-4b09-9f2c-89f365733f05" />
