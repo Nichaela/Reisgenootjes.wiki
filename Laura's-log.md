@@ -177,7 +177,7 @@ We hebben elkaar allemaal een tip en top gegeven in de laatste week van het proj
 | Roos | Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking | Lekker veel opgepakt, je gaat makkelijk en snel aan het werk en doet goed je onderdelen. Als je iets niet begrijpt zoek je het gelijk op! |
 | Annabel | Het is fijn als je bij de les bent. | Jij stond dit project altijd voor iedereen klaar als iemand een vraag had. Ook als we niet op school waren dan kon ik je altijd appen. Of wanneer je zelf ergens druk mee bezig was dan wilde je nog steeds helpen. |
 | Stiene | Miss iets meer zeggen waar je mee bezig bent|e zoekt veel uit en werkt lekker door. Je doet je taakjes en alles is op tijd en goed. |
-| Nicha | ? | ? | 
+| Nicha | Aanwezigheid | Je deelt altijd heel goed met de groep ideeën vraagt ook om advies erover. | 
 
 Wat hebben we hier van geleerd? Dat het fijn is als er duidelijker gewerkt word, duidelijke datums waarop iedereen aanwezig is en we samen aan iets werken, feedback geven of overleggen. Op deze datums kan iedereen dan bijvoorbeeld vertellen waaraan gewerkt is en wat af is. 
 
