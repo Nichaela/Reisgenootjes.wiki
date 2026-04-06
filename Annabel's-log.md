@@ -572,6 +572,7 @@ Nu dat ik de laatste dingen af heb en hierover heb geëvalueerd, is het tijd om 
 
 ## Zelfreflectie
 
+### Feedback van docenten
 Dit blok heb ik weer gewerkt in een team, en dat is altijd anders dan dat je alleen werkt. In de afgelopen weken hebben we een hoop feedback ontvangen en dit benoem ik hier nog een laatste keer. De eerste feedback over ons concept was toen ik het concept in mijn eentje ging presenteren. We hebben goede feedback gehad wat ik met het team heb gedeeld:
 - onze andere ideeen in de wiki zetten (tot en met waarom);
 - ⁠we hebben heel veel ambities, houd het haalbaar;
@@ -584,6 +585,7 @@ Later in het project kregen we nog meer feedback van de docenten. Kort samengeva
 - Op het einde duiken in o.a. coding standards toegankelijkheid etc.;
 - Voortaan elkaars pull requests reviewen.
 
+### Feedback van teamgenoten
 Ik heb van mijn teamgenoten in de laatste week feedback ontvangen hoe zij vonden dat de samenwerking verliep. Ik kreeg als tips te horen dat ik:
 - Niet zo hoef te stressen als iets niet lukt;
 - Minder snel aan het team moet vragen, maar eerst zelf op zoek gaan naar een antwoord;
@@ -595,13 +597,18 @@ Als tops kreeg ik te horen dat ik:
 
 Ik kan mij wel vinden in deze feedback. Ik ben het er mee eens dat ik soms gauw naar mijn teamgenoten stap als ik iets niet begrijp, dit kan fijn zijn, maar ook bezwarend voor mijn teamgenoten, aangezien zij ook gewoon bezig zijn. 
 
+### Feedback aan mijzelf
 Als ik mijzelf nog tips en tops mocht geven dan had ik dit gezegd:
 - Kijk meer Youtube video's als je iets niet snapt, ik leer namelijk veel beter als ik het visueel zie, dan dat ik het lees. Zo had ik nog meer kunnen leren over bepaalde modules en had ik misschien nog meer kunnen leveren aan dit project, al was het alleen kennis.
 - Verdiep je meer in wat anderen aan het doen zijn, ik kan nu bijvoorbeeld niet uitleggen hoe Nicha haar code werkt.
 - Verwacht meer van jezelf, ik had echt verwacht dat ik zou gaan vastlopen en ik er echt niet uit zou komen. Uiteindelijk snap ik best goed wat ik aan het doen ben.
 - Vertrouw meer op jezelf en minder op ChatGPT, het is makkelijk om AI te gebruiken omdat je snel een antwoord hebt, maar ik zou sommige dingen ook zelf kunnen, ook al kost dat dan meer tijd.
 
-Verder vind ik dat ik erg geluk had met mijn team. We wilden er allemaal iets moois van maken en hebben veel energie en tijd in dit project gestoken. Het initiatief kwam dus vanuit iedereen en dit was erg prettig. De ene persoon was dan misschien beter in het coderen, en de ander was meer aanwezig in de les. Zo hadden we allemaal sterke kanten maar ook minder sterke kanten. Ik ben ook erg trots op wat wij hebben neergezet: een echt werkende website waar je een reisgenootje kan zoeken voor je volgende reis. Er zijn nog een hoop dingen die we zouden willen toevoegen of aanpassen als we meer tijd hadden, zoals:
+### Algemeen over mijn team
+Verder vind ik dat ik erg geluk had met mijn team. We wilden er allemaal iets moois van maken en hebben veel energie en tijd in dit project gestoken. Het initiatief kwam dus vanuit iedereen en dit was erg prettig. De ene persoon was dan misschien beter in het coderen, en de ander was meer aanwezig in de les. Zo hadden we allemaal sterke kanten maar ook minder sterke kanten. 
+
+### Algemeen over het eindresultaat
+Ik ben ook erg trots op wat wij hebben neergezet: een echt werkende website waar je een reisgenootje kan zoeken voor je volgende reis. We hadden een hoop ideeën voor de website, wat niet allemaal haalbaar was, maar we hebben ook een groot deel wel kunnen waarmaken. Als we meer tijd hadden dan hadden we graag nagedacht over: 
 - Profiel aan kunnen passen: Meerdere testers misten de mogelijkheid om hun profiel aan te passen. Een bewerkknop of iets potloodje is wel essentieel en wordt verwacht.
 - Sterker reiselement verwerken:  De app lijkt te veel op een dating app. Door reisgeschiedenis, mijlpalen of een reislogboekje toe te voegen wordt het idee van reisapp duidelijker.
 - Reviews en ratings systeem: Testers willen graag weten wat ze van een reisgenootje kunnen verwachten. 
