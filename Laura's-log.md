@@ -5,16 +5,12 @@
 Week 4: Samen met het team hebben we nog een keer gekeken naar het programma van eisen omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken. Iedereen heeft 1 van de must-haves feature gekozen om te gaan uitwerken en de rest hebben we 
 
 ### Technische analyse 
-**Pull Requests:** Een samenwerkingsomgeving waar je aanpassingen in van branch kan beoordelen.  
+#### **Pull Requests:** Een samenwerkingsomgeving waar je aanpassingen in van branch kan beoordelen.  
 Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
-**Branches**
+#### **Branches**
 Het maken van branches met een specifieke naam om aan een bepaald onderdeel te werken is erg belangrijk, zo raak je niet de weg kwijt als je bijvoorbeeld na het weekend weer terug komt naar je code. Ook is dit heel fijn voor je teamleden zodat ze goed kunnen zien wat er toegevoegd is aan de main. Op het begin heb ik wel nog even gestruggeld met de branches. Bijvoorbeeld na het mergen dat ik vergeet om weer een nieuwe te maken waardoor ik aanpassingen in de main aan het maken ben, dit is een aantal keer gebeurd maar gelukkig was er toen niks aan de hand omdat ik het al snel zag. Ook is het even wennen dat iedereen in een andere branche versie werkt, als een teamgenootje hulp nodig heeft met een ondedeel en in een oudere branche werkt dan jij dan heb je soms niet door dat je teamgenootje stukjes code mist waardoor het bijvoorbeeld niet werkt bij hun. 
 
-**NodeJS**
-
-UITLEGGEN ? ?
-
-**MongoDB en .env**
+#### **MongoDB en .env**
 We hebben een MongoDB en een .env gemaakt. 
 MongoDB is een database waar je makkelijk gegevens kan opslaan. Dit word op deze manier ingevuld: { field: 'value' }
 We hebben dit gebruikt voor onze users en posts van de users.
@@ -30,7 +26,9 @@ Als een gebruiker een post maakt word deze automatisch gekoppeld. Dit heb ik ged
  
 In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
 
-**API**
+#### **Connect Mongo**
+
+#### **API**
 Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
 - async function --> maakt de functie asynchroon
 - await fetch(...) --> wacht tot de API reageert
@@ -41,7 +39,7 @@ Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een w
 |<img width="784" height="451" alt="API" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />|
 
 
-**Multer**
+#### **Multer**
 2 belangrijke dingen die je moet toevoegen aan je form waarin je een img wilt uploaden zijn: enctype="multipart/form-data" en type="file"
 In de server sla een file op met upload.single('naam') & multer vult in req.file(filename). In de database sla je alleen de bestandsnaam op. 
 Ik heb multer gekoppeld op deze manier. Ik probeerde het eerst met de code van de slides op dlo maar dit werkte niet, de bestanden werden opgeslagen als tekst en niet als een file. Dit heb ik opgelost met een simpele vraag aan ai hoe ik het wel goed kon koppelen. 
@@ -49,13 +47,7 @@ Ik heb multer gekoppeld op deze manier. Ik probeerde het eerst met de code van d
 |------------------------|
 |<img width="369" height="194" alt="image" src="https://github.com/user-attachments/assets/c1cd3feb-968b-4f93-892d-79b477e16cd7" />|
 
-In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
-Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverfoto toevoegen en een optionele route foto. 
-|voorbeeld|
-|------------------------|
-|<img width="537" height="42" alt="image" src="https://github.com/user-attachments/assets/fcad31cd-aa2b-435c-b745-a996512d8c9d" />| 
-|<img width="337" height="74" alt="coverimg" src="https://github.com/user-attachments/assets/9db59eb6-0016-46c3-9eaf-6e1878759ef8" />|
-
+Je moet in je html enctype="multipart/form-data" toevoegen aan je form om een of meerdere img te kunnen uploaden.
 
 1. upload.single() + req.file
 - const profileImg = req.file ? req.file.filename : null
@@ -73,15 +65,13 @@ Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverf
 |Multiple img |
 |------------------------|
 |<img width="663" height="282" alt="image" src="https://github.com/user-attachments/assets/bf53e591-7f51-48e4-9381-bbc43a3eba01" />|
+In onze forms hebben we meerdere img's nodig, dit doe je op een andere manier, dit was uitzoeken maar nu weet ik het verschil:
+Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverfoto toevoegen en een optionele route foto. 
+|voorbeeld|
+|------------------------|
+|<img width="537" height="42" alt="image" src="https://github.com/user-attachments/assets/fcad31cd-aa2b-435c-b745-a996512d8c9d" />| 
+|<img width="337" height="74" alt="coverimg" src="https://github.com/user-attachments/assets/9db59eb6-0016-46c3-9eaf-6e1878759ef8" />|
 
-
-
-
-UITLEGGEN ? ?
-
-**Templates**
-**Libraries**
-**License**
 
 ## 2. Conceptualiseren & verbeelden
 Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. We hebben nagedacht over wat het doel is van de user en welke functies hiervoor nodig zijn om bij het doel te komen. Deze hebben we nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
