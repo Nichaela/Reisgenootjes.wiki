@@ -35,9 +35,10 @@ Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een w
 - async function --> maakt de functie asynchroon
 - await fetch(...) --> wacht tot de API reageert
 - await response.json() --> wacht tot de data is omgezet
+
 |API voorbeeld |
 |------------------------|
-|<img width="784" height="451" alt="image" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />|
+|<img width="784" height="451" alt="API" src="https://github.com/user-attachments/assets/f6d232c7-c51a-41a5-b0e6-56c91cbfbf9c" />|
 
 
 **Multer**
