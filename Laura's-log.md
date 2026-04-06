@@ -1,11 +1,12 @@
-![alt](url)# Reisgenootjes 
+# Reisgenootjes 
 
 ## 1. Oriënteren en begrijpen
 ### Producteisen & Oplossingen
 Week 4: Samen met het team hebben we nog een keer gekeken naar het programma van eisen omdat we als feedback kregen dat we het iets haalbaarder voor ons zelf moesten maken. Iedereen heeft 1 van de must-haves feature gekozen om te gaan uitwerken en de rest hebben we 
 
 ### Technische analyse 
-#### **Pull Requests:** Een samenwerkingsomgeving waar je aanpassingen in van branch kan beoordelen.  
+#### **Pull Requests:** 
+Een samenwerkingsomgeving waar je aanpassingen in van branch kan beoordelen.  
 Feedback geven kan op 3 manieren: Comment, Approve of Request Changes
 #### **Branches**
 Het maken van branches met een specifieke naam om aan een bepaald onderdeel te werken is erg belangrijk, zo raak je niet de weg kwijt als je bijvoorbeeld na het weekend weer terug komt naar je code. Ook is dit heel fijn voor je teamleden zodat ze goed kunnen zien wat er toegevoegd is aan de main. Op het begin heb ik wel nog even gestruggeld met de branches. Bijvoorbeeld na het mergen dat ik vergeet om weer een nieuwe te maken waardoor ik aanpassingen in de main aan het maken ben, dit is een aantal keer gebeurd maar gelukkig was er toen niks aan de hand omdat ik het al snel zag. Ook is het even wennen dat iedereen in een andere branche versie werkt, als een teamgenootje hulp nodig heeft met een ondedeel en in een oudere branche werkt dan jij dan heb je soms niet door dat je teamgenootje stukjes code mist waardoor het bijvoorbeeld niet werkt bij hun. 
@@ -26,10 +27,18 @@ Als een gebruiker een post maakt word deze automatisch gekoppeld. Dit heb ik ged
  
 In het .env bestand staan alle gegevens in die nodig zijn om de database te laten werken, maar niet gepubliceerd mogen worden op Github zodat buitenstaanders niet belangrijke info hier uit kunnen halen. Zo word onze creatie niet gehacked!
 
-#### **Connect Mongo**
+#### **express-session**
+Express zelf kan sessies beheren via express-session. Dessies worden dan in het RAM-geheugen van je server opgeslagen. Hier zitten een paar nadelen aan: Als je server herstart zijn alle users uitgelogd, Geheugen raakt vol bij veel gebruikers, Minder geschikt voor productie. Dit kan je dus gebruiken als je meer in de testfase zit voor een kleine site en geen echte gebruikers hebt.
+
+#### **Mongostore**
+Dit is een npm package je samen met Express gebruikt om gebruikerssessies in MongoDB op te slaan. We hadden wat problemen met het testen van onze app na het maken van accounts met sessions. Het probleem was dat als we te lang op een pagina bleven en daarna naar een andere pagina wilde gaan of als de server herstart werd we elke keer opnieuw moesten inloggen. Ik heb onderzoek gedaan of er iets was wat dit oploste. Ik kwam op connect mongo, dit slaat de sessions op in onze database waardoor de sessie blijft bestaan als je door de site heengaat. Hierdoor hoef je niet steeds uit de server de sessie op tehalen. Normaal gesproken bewaart Express sessies in tijdelijk geheugen. Met MongoStore blijven sessies bestaan na server restart waardoor je je gebruikers ingelogd kan houden.
+|Mongostore |
+|------------------------|
+|<img width="381" height="214" alt="image" src="https://github.com/user-attachments/assets/67b88e05-e03e-4eac-a709-e162b11736f1" />|
+
 
 #### **API**
-Wij hebben in ons programma geen API gebruikt. Maar wat is een AIP? Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
+Wij hebben in ons programma geen API gebruikt. Maar ik was wle benieuwd hoe dit werkt. Daarom heb ik simpel onderzoek gedaan naar een weer api. Het werkt als volgt: Als ik een weer api gebruik dan vraagt de app via een API: “Wat is het weer in Amsterdam?” De server stuurt data terug (temperatuur, regen, etc.) De app laat dat zien. Het haalt dus informatie uit een bestaande database van een ander die dit aanbied. Dit is handig als je veel data nodig hebt en iemand anders al een database hiervoor heeft gemaakt. Dit scheelt veel werk. Hoe werkt dit met code: Fetch roept een web-api aan. Omdat het vaak traag is gebruik je een asynchrone functie. 
 - async function --> maakt de functie asynchroon
 - await fetch(...) --> wacht tot de API reageert
 - await response.json() --> wacht tot de data is omgezet
@@ -74,14 +83,29 @@ Ik heb dit gebruikt bij het maken van een reis post, de gebruiker kan een coverf
 
 
 ## 2. Conceptualiseren & verbeelden
-Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. We zijn op het onderwerp reizen uitgekomen en vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. We hebben nagedacht over wat het doel is van de user en welke functies hiervoor nodig zijn om bij het doel te komen. Deze hebben we nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
+Samen met ons hele team hebben we flink zitten brainstormen over wat voor concept we wilden gaan uitwerken. 
+We hadden 3 onderwerpen die ons allemaal wel aanspraken, reizen, gamen en sport. Voor elk van deze onderwerpen hadden we een simpel concept bedacht. Na wat overleg waren we er al snel mee eens dat we voor onze eerste keuze van reizen gingen omdat dit ons allemaal het leukste leek.
+Vanaf daar kwamen we al snel op het reisgenootje idee. We hebben ons concept verduidelijkt en definitief gemaakt doormiddel van Job stories en Programma van Eisen. We hebben nagedacht over wat het doel is van de user en welke functies hiervoor nodig zijn om bij het doel te komen. 
+|Jobstories |
+|------------------------|
+|<img width="1002" height="705" alt="image" src="https://github.com/user-attachments/assets/f91284f7-4d4e-4e50-a41c-7d804c03d335" />|
 |programma van Eisen |
 |------------------------|
 |<img width="305" height="405" alt="Programma van eisen" src="https://github.com/user-attachments/assets/62f3021c-ca27-4ed8-8ce9-980a9ccdd1b2" />|
+Omdat je tijdens het brainstormen enorm veel ideeen hebt en je niet alle tijd van de wereld hebt om het volledig uit te werken hebt is het belangrijk dat je deze organiseerd op belangrijkheid. 
+Daarom hebben we de moscowmethode toegepast op ons programma van eisen. We nog onderverdeeld in Musthave, Shouldhave en Couldhave. Hierdoor hebben we de schermen die we nodig hebben voor de belangrijkste punten duidelijk om uit te gaan werken. 
+
+Ik vind dit een van de fijnste manieren om duidelijk te krijgen wat nou de eisen voor het product zijn. Hierdoor kom je snel tot een concreet concept met belangrijke en minder belangrijke functies. Dit is een goede manier om het begin van de productie soepel te laten verlopen. Deze manier van jobstories, programma van eisen en moscow methode hebben we eerder tijdens de studie geleerd en gebruik ik nu ook voor mijn eigen projecten dus dit is zeker iets van ik voortaan blijf doen. 
 
 
 ## 3. Prototypen & uitwerken
-Mijn taak voor ons project is het uitwerken van de discovery pagina. 
+Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. 
+|**discovery pagina** |
+|------------------------|
+|<img width="357" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" />|
+|Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
+
+
 **Reis aanmaken**
 Hier kan een user een reis toevoegen als die ingelogd is, deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word. y
 
