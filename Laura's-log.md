@@ -101,14 +101,14 @@ Ik vind dit een van de fijnste manieren om duidelijk te krijgen wat nou de eisen
 Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis aanmaken. 
 |**discovery pagina** ||
 |------------|------|
-|<img width="457" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
+|<img width="557" height="821" alt="discoverypagina" src="https://github.com/user-attachments/assets/e6b14463-f14c-47f0-b967-1ff6984e6901" /> | Hier zie je alle reizen die zijn aangemaakt door gebruikers. Deze kunnen gefilterd worden via Annabel's filter functie. Als je op een reis klikt kom je op de detailpagina.|
 
 
 |**Reis aanmaken**||
 |------------|------|
-|<img width="355" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" />|Klik op de plus knop en je maakt een nieuwe post. Hier kan een user een reis toevoegen als die ingelogd is, dit word gechecked in de code. 
+|<img width="555" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" />|Klik op de plus knop en je maakt een nieuwe post. Hier kan een user een reis toevoegen als die ingelogd is, dit word gechecked in de code. 
 <img width="356" height="16" alt="image" src="https://github.com/user-attachments/assets/bd6706a5-5d8a-4d06-9eb8-89aa658ae828" />|
-|<img width="355" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
+|<img width="555" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
 
 **Join reis**
 Een gebruiker kan zich aanmelden voor een reis via een "Join reis" knop op de postpagina. De knop is alleen zichtbaar als de gebruiker is ingelogd en niet de maker van de reis is. Ook verdwijnt de knop als de reis al vol zit. Dit word berekend met de gegevens die de maker in het form heeft bepaald zoals de aantal personen toegestaan. 
