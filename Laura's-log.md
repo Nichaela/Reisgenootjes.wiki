@@ -106,8 +106,11 @@ Mijn taak voor ons project is het uitwerken van de discovery pagina en de reis a
 
 |**Reis aanmaken**||
 |------------|------|
-|<img width="755" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" />|Klik op de plus knop en je maakt een nieuwe post. Hier kan een user een reis toevoegen als die ingelogd is, dit word gechecked in de code. 
+|<img width="755" height="822" alt="image" src="https://github.com/user-attachments/assets/4889a0a8-dd75-4a1c-8941-f980c202d0a6" />|
+<img width="475" height="775" alt="image" src="https://github.com/user-attachments/assets/5511a53c-4bf3-4df9-8034-88307b4400bc" />|
+|Klik op de plus knop en je maakt een nieuwe post. Hier kan een user een reis toevoegen als die ingelogd is, dit word gechecked in de code. 
 <img width="356" height="16" alt="image" src="https://github.com/user-attachments/assets/bd6706a5-5d8a-4d06-9eb8-89aa658ae828" />|
+
 |<img width="755" height="336" alt="image" src="https://github.com/user-attachments/assets/6bcf6784-648c-48e2-8102-ddce5f267561" /> |Deze reis word aangemaakt met een form. De data word opgeslagen in de database samen met de userID van de gebruiker die op dat moment is ingelogd. Hierdoor kunnen we de reizen koppelen aan de profielen. Dit was wel leuk om uit te zoeken omdat hier het gebruik van sessions belangrijk was. Eerder bij 1. MongoDB heb ik uitgelegd hoe de user aan de post gekoppeld word.|
 
 **Join reis**
