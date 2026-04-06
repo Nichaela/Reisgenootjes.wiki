@@ -504,6 +504,18 @@ Vandaag is de laatste les voordat we alles moeten gaan inleveren. In deze les he
 
 Ik heb vandaag ook gekeken naar de ESLint errors, samen met Nicha en Roos. De error die uit Roos haar code kwam, kwam door javascript die in de html stond, wat makkelijk op te lossen was. De error die uit Nicha haar code kwam, lag iets anders. In haar javascript stond een variabele die undefined was. Wat ik over het hoofd zag, was dat hij defined werd in haar html code. Het grappige is, is dat Eslint alleen kijkt naar Javascript, niet naar html, daarom gaf hij steeds aan dat de variabele undefined was. Wat ik heb toegevoegd is: // eslint-disable-next-line no-undef. Met deze zin kijkt de Eslint niet meer naar de variabele en is de error nu weg. Probleem opgelost en weer iets nieuws geleerd.
 
+Tenslotte heb ik met mijn groepje wat aandacht besteed aan feedback geven aan elkaar, d.m.v tips en tops. Wat ik heb teruggekregen was:
+
+*Tips:*
+1. Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het  beter, maar alsnog fijn voor een volgende samenwerking.
+2. Jezelf niet helemaal stressen als iets niet lukt.
+3. Je kan misschien iets meer zelf zoeken voordat je het in het groepje vraagt of meestal heb je zelf het antwoord namelijk gevonden.
+
+*Tops:*
+1. Lekker gewerkt, goed gefocust op de filters en deze ook echt goed werkend te maken. Als je iets niet snapt of wilt weten vraag je dit gelijk en ben je opzoek naar een oplossing, dit is er prettig.
+2. Vraagt goed om hulp als iets niet goed gaat. vragen om checks en merge reviews.
+3. Je bent echt lekker bezig geweest en het is leuk dat je je er zo in vast bijt en echt wil begrijpen. Je werkt zorgvuldig en communiceert goed.
+
 ```
 // eslint-disable-next-line no-undef
 const socket = io()
