@@ -252,7 +252,7 @@ Hiervoor heb ik onderzocht hoe sessies binnen realtime communicatie beschikbaar 
 
 Ik heb onderzocht hoe socket.join() werkt en hoe gebruikers in een eigen room geplaatst kunnen worden. Daarnaast heb ik aparte rooms gebruikt voor privégesprekken tussen twee gebruikers. Daardoor kwamen berichten alleen terecht bij de juiste personen. 
 
-**Chat overzicht*
+*Chat overzicht*
 In het chat overzicht worden alleen wederzijdse matches opgehaald en weergegeven. Ook is er onderscheid gemaakt tussen nieuwe matches en al bestaande gesprekken. Daarvoor heb ik logica toegepast waarbij contacten zonder berichten apart worden getoond als nieuwe match, terwijl gesprekken met bestaande conversatiegeschiedenis in een aparte lijst met recente gesprekken verschijnen. Ook heb ik de logica toegevoegd waar je alleen de recentste chatbericht ziet.
 
 Om de logica te schrijven om alleen gematchte users te tonen moest ik weten hoe Likes werkten. Hiervoor heb ik Stiene en Laura ingelicht en gevraagd om uitleg over hun componenten. 
