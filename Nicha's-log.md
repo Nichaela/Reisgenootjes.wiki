@@ -645,6 +645,8 @@ Plan
 5. App testen met doelgroep
 6. Chat en profiel componenten nakijken op afspraken
 
+<img width="672" height="290" alt="image" src="https://github.com/user-attachments/assets/6bc599a0-770b-4cf2-ae03-7ca7aa514cc0" />
+
 
 # 7. Onderzoekend en vakkundig ontwerpen
 * Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
@@ -655,7 +657,7 @@ Plan
 Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
 | Checklist      |
 |----------------|
-|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
+|<img width="233" height="441" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
 
 
 Bewijslast
