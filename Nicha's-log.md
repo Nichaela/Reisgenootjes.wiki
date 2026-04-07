@@ -329,6 +329,12 @@ Niet { _id: "69b7f3987d98307299cc148b" }, maar { _id: new ObjectId("69b7f3987d98
 - middleware socket was kapoet
 
 
+De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
+
+|Fouten|Oplossing|
+|-----|-----|
+|<img width="381" height="194" alt="image" src="https://github.com/user-attachments/assets/d1393266-fd6a-40eb-b2e2-158c2d1d5731" />|<img width="361" height="331" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
+
 # Week 7
 
 ## Plan 
@@ -586,10 +592,7 @@ Dit leerde mij hoe belangrijk het is om elkaar te vragen om reviews. Ik had same
 
 De ontstaande fouten die je hieronder op de screencap ziet bestaan vooral uit niet correct afgesloten routes-functies. Maar ook dubbele routes. Hier moet men mee op passen wanneer er accept both changes wordt gekozen.
 Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit was zaterdag gelukt. Maar ik heb toen vervolgens niet in de teamchat gezegd dat het is gefixt en dat het veilig is om de code op te halen. De dag erna had een teamgenootje ook dingen gefixt bij hun lokaal waardoor de merge daarna weer voor nieuwe fouten zorgden. Toen ik mijn lokale code opnieuw mergde was het weer goed. Dit heeft mij geleerd dat ik altijd moet communiceren wat ik doe zodat er niet alleen onnodig werk wordt verricht maar dat er ook geen nieuwe fouten ontstaan. Ook weet ik nu dat als ik een pull request maak met een comment dat er geen notificaties worden verzonden naar teamgenoten, pas als je ze bv. assignt voor review.
-<img width="978" height="1032" alt="Schermafbeelding 2026-03-21 160633" src="https://github.com/user-attachments/assets/6990b0e1-1eee-4d52-a539-cbffd89aa098" />
 
-De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
-<img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
 
 | Teamlid | TIP | TOP |
 |---------|-----|-----|
