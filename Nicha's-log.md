@@ -213,31 +213,20 @@ Ik was een beetje onzeker over hoe je professioneel reviews moet aanpakken op gi
 <img width="200" height="200" src="https://camo.githubusercontent.com/2b9b8e734b5e4a6f03b7022012287624fb9719755be0137b1ea0dced50a3b1d2/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f77656c636f6d65746f6361742e706e67"/>
 
 ## 2. Conceptualiseren & Verbeelden
-Beroepstaken en -activiteiten
-Ontwikkelt vanuit opgedane inzichten passende ideeën, maakt abstracte visies concreet, en legt verbanden waar die nog niet bestonden. Creëert meerdere opties door een experimentele houdingen en divergente aanpak.
-* Welke belangen van de eindgebruiker heb je verwerkt in het concept?
-* Hoe heb je ze gevalideerd?
-* Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
+We zijn begonnen met drie concepten: Reisgenootje, Game genootje en Gym buddy. De keuze voor Reisgenootje was gebaseerd op gedeelde interesse binnen het team, de herkenbaarheid van het probleem voor de doelgroep en de uniekheid van het concept. Er bestaat namelijk niet veel aanbod voor het koppelen van mensen die op reis willen maar niemand hebben om mee te gaan.
 
-3 keuzes, gekozen voor reisgenootjes
-Met Roos en Annabel job stories bedacht. Om deze lijst overzichtelijk te maken hebben we een programma van eise gemaakt. Daar kwamen aardig wat componenten uit. 
+We hebben de methode job stories gebruikt om ons te verplaatsen in de doelgroep. Ik vond het belangrijk om hiervan een programma van eisen te maken omdat we een beetje overdonderd waren met hoeveel functies er mogelijk zijn. We hebben de keuze verder uitgedund door de MoSCoW methode toe te passen. Hieruit kwamen de belangrijkste eisen zodat we de componenten gemakkelijker konden verdelen.
 
-Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. Ik vond het een fijn idee om de MoSCoW methode te gebruiken om er achter te komen welke componenten het belangrijkst zijn.
-<img width="405" height="420" alt="image" src="https://github.com/user-attachments/assets/366ae2ca-c127-46bf-9a6d-24a271439fff" />
-<img width="1920" height="1080" alt="Schermafbeelding 2026-02-19 131442" src="https://github.com/user-attachments/assets/f464e972-a4b1-4ecc-8460-1b25b45c7aab" />
+Er is ook bewust gekozen voor een mobiele app omdat het ontwerp bedoeld is voor gebruik onderweg.  Uit de job stories kwam naar voren dat chatten een groot onderdeel moet zijn van het ontwerp, het snel kunnen reageren op andere gebruikers past beter bij een mobiele omgeving. 
 
-vertalen van ontwerp naar werkende interactie.
-Wanneer een bericht wordt verstuurd, wil ik dat deze direct zichtbaar is, zodat het aanvoelt als een echt gesprek.
+We hebben echter geen tijd genomen om deze keuzes te valideren, hier zou ik volgende keer wel rekening mee willen houden.
+
+Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. 
+<img width="251" height="195" alt="Group 6" src="https://github.com/user-attachments/assets/707d9be0-f75e-4437-815f-9540d2870c2a" />
+<img width="264" height="195" alt="Group 7" src="https://github.com/user-attachments/assets/8635877a-8c32-47cd-a2df-f4d79741e028" />
+
 
 ## 3. Prototypen & Uitwerken
-* Hoe heb je de gekozen oplossingen verwerkt in het prototype? Welke code heb je daarvoor geschreven? Welk onderzoek heb je daarvoor gedaan?
-* Welke teamafspraken, technieken, methoden en activiteiten (best-practices) heb je hierbij toegepast?
-* Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te verbeteren?
-* Welke methoden en technologieën heb je gebruikt om de kwaliteit van de code te verbeteren? 
-Wireframe
-Ontwerp
-Wiki
-CSS/stijlblad
 
 - Het stijlblad vertaalt naar de CSS.
 - De navigatie gebouwd
@@ -246,167 +235,6 @@ CSS/stijlblad
 
 
 <img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
-
-
-## 4. Evalueren
-Beroepstaken en -activiteiten
-Organiseert gestructureerde gebruikerstests en evaluaties met belanghebbenden, verzamelt waardevolle feedback op het product en verwerkt deze op een effectieve manier in het ontwerpproces. Reflecteert kritisch op eigen ontwerpkeuzes.
-
-Bewijslast
-
-Verslag van gestructureerde evaluatiemethode
-* Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie)
-* Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
-* Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren
-
-Test met Tareq (26, cyber-security student)
-* Login pagina: Tester zegt dat het logischer zou zijn als de login button hoger zit, in de duim regio/dichter bij de input velden.
-* Ontdek pagina: "Are these destinations Are they ads?" Tester zegt dat hij wel graag zou willen zien wie de eigenaren zijn van de posts. Zoals "Gepost door:" en een profielfoto icoontje, zodat het wat persoonlijker wordt. Dit zorgt er ook voor dat mensen niet per se naar de pagina moeten om belangrijke info te zien. Merkt op dat er hier geen terug knop is.
-"A user's own post should be shown differently, or not at all in the discover page."
-"The filter on the Discover page is client side, not server side, this can give problems on the long run when there's multiple pages for example."
-Misschien beetje ruimte onder search bar want bro klikt meerdere keren mis.
-Type reis > age range is kinda weird
-
-* Post: Omschrijving en De route staat in de post, maar er zijn geen input velden in de post form, hij is ook op zoek naar een optie om zijn post te verwijderen.
-* chat-channel: "When a message is long, you should be able to see the whole message. And for the aesthetic, I would show the green messages on the right.
-* navigation bar: "Chat should make more sense when swapped with Ontdek." De tekst is niet heel makkelijk leesbaar.
-Matchen pagina: "Nice that the dislile like function is at the end so you encourage users to look through profiles."
-
-### Belangrijkste bevindingen
-- **Loginpagina**
-  - De tester gaf aan dat de loginknop hoger op de pagina zou moeten staan, dichter bij de inputvelden en meer binnen de duimregio.
-
-- **Ontdekpagina**
-  - De tester gaf aan dat niet meteen duidelijk was wat hij precies zag en vroeg zich af of de bestemmingen advertenties waren.
-  - Hij zou graag direct willen zien wie de eigenaar van een post is, bijvoorbeeld met **“Gepost door:”** en een kleine profielfoto, zodat de pagina persoonlijker aanvoelt en belangrijke informatie al zichtbaar is zonder eerst op een post te klikken.
-  - De tester merkte op dat er geen terugknop aanwezig is.
-  - Volgens de tester zouden eigen posts anders weergegeven moeten worden, of helemaal niet op de Ontdekpagina moeten verschijnen.
-  - De tester merkte op dat de filter client-side werkt in plaats van server-side, wat volgens hem later problemen kan geven, bijvoorbeeld wanneer er met meerdere pagina’s gewerkt wordt.
-  - Er zou iets meer ruimte onder de zoekbalk mogen komen, omdat hij daar meerdere keren mis klikte.
-  - De combinatie van **type reis** en **age range** voelde volgens de tester niet logisch aan.
-
-- **Postpagina / postformulier**
-  - De tester zag in de post wel onderdelen zoals **Omschrijving** en **De route**, maar merkte op dat deze niet als inputvelden terugkomen in het postformulier.
-  - Daarnaast gaf hij aan dat hij een optie mist om zijn eigen post te verwijderen.
-
-- **Chat-channel**
-  - De tester gaf aan dat lange geschreven berichten in de input veld volledig zichtbaar moeten zijn.
-  - Voor de vormgeving zou het volgens hem logischer zijn als de groene berichten aan de rechterkant worden getoond.
-
-- **Navigatiebalk**
-  - De tester gaf aan dat de link naar **Chat** logischer aanvoelt als deze wordt gewisseld met **Ontdek**.
-  - Ook merkte hij op dat de tekst in de navigatiebalk moeilijk leesbaar kan zijn voor sommigen.
-
-- **Matchenpagina**
-  - De tester vond het positief dat de dislike- en likefunctie pas aan het einde van een profiel komt, omdat dit gebruikers stimuleert om eerst het profiel te bekijken.
-
-
-Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
-
-Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
-
-# 5. Samen ontwerpen
-_Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning._
-Bewijslast
-
-Zelfreflectie in wiki
-Quotes/verslag van
-feedbacksessies
-Hulp vragen aan teamleden
-Presentatie feedbacksessies en eindpresentatie
-
-_Tijdens de feedbacksessie_
-
-_* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent._
-_* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag._
-_* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype._
-_* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?_
-
-### Feedback Ivo, 
-
-### Feedback Ivo, 19 maart
-* Wiki ziet er goed uit, ziet dat het bijgehouden wordt.
-* Meer met screenshots werken om bewijslast te tonen.
-* Meer onderbouwen. voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
-* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
-* Voor een hoger cijfer meer technische analyse
-
-Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de leraren dat wat me werd geleerd dat ik daar genoeg aan had. In plaats daarvan werd ik bij de feedback sessie gemotiveerd om ook voor mezelf te denken en te oordelen of iets goed bij ons project werkt of niet. Ik wil hier extra aandacht aan geven volgende week.
-
-### Feedback Ivo, 30 Maart
-- Ivo vertelde dat code standaarden belangrijk waren
-- Dat je met ESlint regels makkelijk dit kan nakijken
-- Vertelde dat hij een rgeel op teams heeft gestuurd
-
-
-Feedback op mn wiki:
-- Dat de reflectie stukjes belangrijk zijn
-- Dat ontwerp niet bij mij moet staan
-- Dat ontwerp vertalen naar code bij prototypen moet
-- Keuzes nog even onderbouwen
-
-
-
-### Standup, 23 Maart 
-**Punten:**
-* Algemene styling naar style.css, denk aan main en side margins
-* Dubbele styling ook naar style.css
-* Alle javascript in 1 map
-* Word er nog ergens pixels gebruikt?
-* Werken alle componenten nog zoals voor de foute server merge?
-
-Vorige week waren er op donderdag onwijs veel conflicten met het mergen van chatroom naar main. Het was heel onduidelijk waar code stukjes begonnen en eindigden en of ze wel op de juiste plek nog stonden.
-Dit leerde mij hoe belangrijk het is om elkaar te vragen om reviews. Ik had samen met Roos hier naar gekeken en hebben ook oude codes er naast gezet om te vergelijken of we wel goed bezig waren. 
-
-De ontstaande fouten die je hieronder op de screencap ziet bestaan vooral uit niet correct afgesloten routes-functies. Maar ook dubbele routes. Hier moet men mee op passen wanneer er accept both changes wordt gekozen.
-Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit was zaterdag gelukt. Maar ik heb toen vervolgens niet in de teamchat gezegd dat het is gefixt en dat het veilig is om de code op te halen. De dag erna had een teamgenootje ook dingen gefixt bij hun lokaal waardoor de merge daarna weer voor nieuwe fouten zorgden. Toen ik mijn lokale code opnieuw mergde was het weer goed. Dit heeft mij geleerd dat ik altijd moet communiceren wat ik doe zodat er niet alleen onnodig werk wordt verricht maar dat er ook geen nieuwe fouten ontstaan. Ook weet ik nu dat als ik een pull request maak met een comment dat er geen notificaties worden verzonden naar teamgenoten, pas als je ze bv. assignt voor review.
-<img width="978" height="1032" alt="Schermafbeelding 2026-03-21 160633" src="https://github.com/user-attachments/assets/6990b0e1-1eee-4d52-a539-cbffd89aa098" />
-
-De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
-<img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
-
-Tips en tops
-**Laura:**
-- tip- Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen
-- top- veel kennis en wil graag helpen als er een probleem is
-**Roos:**
-- Tip Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking
-- Top Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden
-
-**Annabel:**
-- Tip: Probeer iets meer te communiceren over of je aanwezig bent of niet.
-- Top: Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code  konden we allemaal bij jou terecht. 
-
-**Stiene:**
-- top je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. 
-- Tip: je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
-
-
-# 6. Professioneel & georganiseerd ontwerpen
-* Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
-* Wordt deze planning door elk teamlid bijgewerkt en nageleefd?
-* Is er een zorgvuldig gedocumenteerd verslag van de fasen van het ontwerpproces? 
-* Zijn de belangrijkste opbrengsten en beslissingen vastgelegd?
-
-# 7. Onderzoekend en vakkundig ontwerpen
-* Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
-* Worden input velden opgeschoond alvorens ze worden verwerkt?
-* Gebruikt het team linters om de codekwaliteit te waarborgen?
-* Is de website consistent en gebruiksvriendelijk vormgegeven?
-
-Beroepstaken en -activiteiten
-Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
-
-Bewijslast
-
-standaarden
-performance
-security
-toegankelijkheid
-coding standards, linters, 
-visuele hiërarchie en consistentie,
-user interface principes
-
 
 # Week 3
 ## Plan
@@ -659,3 +487,202 @@ Door de code gegaan, alts toegevoegd, alles wat nog Nederlandstalig was vertaalt
 Vervolgens afgesproken dat zaterdag de laatste dag is dat we mogen werken aan de code zodat ik zondag alles na kon kijken en testen. https://www.notion.so/Reisgenootjes-checklist-33362685f1c380d9b2bdd1805408c67a?source=copy_link
 
 <img width="469" height="876" alt="image" src="https://github.com/user-attachments/assets/ea5bbd46-380a-4a41-a6a2-442ad75ef75b" />
+
+
+## 4. Evalueren
+Tijdens het ontwikkelen van de app hebben we elkaar voortdurend om hulp gevraagd en elkaar ondersteunt als er problemen ontstonden. Een belangrijke situatie deed zich halverwege het project voor, toen er veel fouten in het project zaten. Ik had aangegeven dat ik dit zou oplossen, maar ik heb daarna niet teruggekoppeld dat dit ook daadwerkelijk gelukt was. Daardoor bleef er onduidelijkheid binnen het team bestaan, ontstonden extra fouten en werd onnodig extra werk veroorzaakt. Naar aanleiding hiervan kreeg ik als feedback dat ik meer moest communiceren over mijn voortgang. Ik heb sindsdien waar ik aan werkte en wat al afgerond was gedeeld. Ook heb ik dat weekend een lijstje met nieuwe afspraken met de groep gedeeld om fouten in het vervolg preventief te voorkomen.
+
+Om te beoordelen of het prototype voldeed aan de belangrijkste randvoorwaarden, heb ik een gebruikerstest uitgevoerd met Tareq, een 26-jarige Cyber Security student . Tijdens de test liet ik hem zelfstandig door de app navigeren en hardop vertellen wat hij dacht, zodat duidelijk werd waar verwarring of onduidelijkheid ontstond.
+Uit de test bleek dat het prototype in de basis goed werkte. De gebruiker kan inloggen, door posts bladeren, matches bekijken en een chat openen. Ook werkte niet alles al optimaal. Zo gaf de tester aan dat de loginknop dichter bij de invoervelden moest staan, dat lange berichten in de chat beter zichtbaar moesten zijn en dat de groene berichten logischer rechts konden staan. Deze punten zijn vervolgens verbeterd.
+
+
+Test met Tareq (26, cyber-security student)
+* Login pagina: Tester zegt dat het logischer zou zijn als de login button hoger zit, in de duim regio/dichter bij de input velden.
+* Ontdek pagina: "Are these destinations Are they ads?" Tester zegt dat hij wel graag zou willen zien wie de eigenaren zijn van de posts. Zoals "Gepost door:" en een profielfoto icoontje, zodat het wat persoonlijker wordt. Dit zorgt er ook voor dat mensen niet per se naar de pagina moeten om belangrijke info te zien. Merkt op dat er hier geen terug knop is.
+"A user's own post should be shown differently, or not at all in the discover page."
+"The filter on the Discover page is client side, not server side, this can give problems on the long run when there's multiple pages for example."
+Misschien beetje ruimte onder search bar want bro klikt meerdere keren mis.
+Type reis > age range is kinda weird
+
+* Post: Omschrijving en De route staat in de post, maar er zijn geen input velden in de post form, hij is ook op zoek naar een optie om zijn post te verwijderen.
+* chat-channel: "When a message is long, you should be able to see the whole message. And for the aesthetic, I would show the green messages on the right.
+* navigation bar: "Chat should make more sense when swapped with Ontdek." De tekst is niet heel makkelijk leesbaar.
+Matchen pagina: "Nice that the dislile like function is at the end so you encourage users to look through profiles."
+
+### Belangrijkste bevindingen
+- **Loginpagina**
+  - De tester gaf aan dat de loginknop hoger op de pagina zou moeten staan, dichter bij de inputvelden en meer binnen de duimregio.
+
+- **Ontdekpagina**
+  - De tester gaf aan dat niet meteen duidelijk was wat hij precies zag en vroeg zich af of de bestemmingen advertenties waren.
+  - Hij zou graag direct willen zien wie de eigenaar van een post is, bijvoorbeeld met **“Gepost door:”** en een kleine profielfoto, zodat de pagina persoonlijker aanvoelt en belangrijke informatie al zichtbaar is zonder eerst op een post te klikken.
+  - De tester merkte op dat er geen terugknop aanwezig is.
+  - Volgens de tester zouden eigen posts anders weergegeven moeten worden, of helemaal niet op de Ontdekpagina moeten verschijnen.
+  - De tester merkte op dat de filter client-side werkt in plaats van server-side, wat volgens hem later problemen kan geven, bijvoorbeeld wanneer er met meerdere pagina’s gewerkt wordt.
+  - Er zou iets meer ruimte onder de zoekbalk mogen komen, omdat hij daar meerdere keren mis klikte.
+  - De combinatie van **type reis** en **age range** voelde volgens de tester niet logisch aan.
+
+- **Postpagina / postformulier**
+  - De tester zag in de post wel onderdelen zoals **Omschrijving** en **De route**, maar merkte op dat deze niet als inputvelden terugkomen in het postformulier.
+  - Daarnaast gaf hij aan dat hij een optie mist om zijn eigen post te verwijderen.
+
+- **Chat-channel**
+  - De tester gaf aan dat lange geschreven berichten in de input veld volledig zichtbaar moeten zijn.
+  - Voor de vormgeving zou het volgens hem logischer zijn als de groene berichten aan de rechterkant worden getoond.
+
+- **Navigatiebalk**
+  - De tester gaf aan dat de link naar **Chat** logischer aanvoelt als deze wordt gewisseld met **Ontdek**.
+  - Ook merkte hij op dat de tekst in de navigatiebalk moeilijk leesbaar kan zijn voor sommigen.
+
+- **Matchenpagina**
+  - De tester vond het positief dat de dislike- en likefunctie pas aan het einde van een profiel komt, omdat dit gebruikers stimuleert om eerst het profiel te bekijken.
+
+
+Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benaming van chat-channel en chatroom anders moet omdat het logischer is als de chat-channel juist chatroom heet.
+
+Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
+
+# 5. Samen ontwerpen
+_Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning._
+Bewijslast
+
+Zelfreflectie in wiki
+Quotes/verslag van
+feedbacksessies
+Hulp vragen aan teamleden
+Presentatie feedbacksessies en eindpresentatie
+
+_Tijdens de feedbacksessie_
+
+_* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent._
+_* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag._
+_* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype._
+_* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?_
+
+### Feedback Ivo, 
+
+### Feedback Ivo, 19 maart
+* Wiki ziet er goed uit, ziet dat het bijgehouden wordt.
+* Meer met screenshots werken om bewijslast te tonen.
+* Meer onderbouwen. voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
+* Onderzoek doen naar wat je doet, vertel over socket bv. Als je een filmpje hebt gekeken vertel dan erover. 
+* Voor een hoger cijfer meer technische analyse
+
+Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de leraren dat wat me werd geleerd dat ik daar genoeg aan had. In plaats daarvan werd ik bij de feedback sessie gemotiveerd om ook voor mezelf te denken en te oordelen of iets goed bij ons project werkt of niet. Ik wil hier extra aandacht aan geven volgende week.
+
+### Feedback Ivo, 30 Maart
+- Ivo vertelde dat code standaarden belangrijk waren
+- Dat je met ESlint regels makkelijk dit kan nakijken
+- Vertelde dat hij een rgeel op teams heeft gestuurd
+
+
+Feedback op mn wiki:
+- Dat de reflectie stukjes belangrijk zijn
+- Dat ontwerp niet bij mij moet staan
+- Dat ontwerp vertalen naar code bij prototypen moet
+- Keuzes nog even onderbouwen
+
+
+
+### Standup, 23 Maart 
+**Punten:**
+* Algemene styling naar style.css, denk aan main en side margins
+* Dubbele styling ook naar style.css
+* Alle javascript in 1 map
+* Word er nog ergens pixels gebruikt?
+* Werken alle componenten nog zoals voor de foute server merge?
+
+Vorige week waren er op donderdag onwijs veel conflicten met het mergen van chatroom naar main. Het was heel onduidelijk waar code stukjes begonnen en eindigden en of ze wel op de juiste plek nog stonden.
+Dit leerde mij hoe belangrijk het is om elkaar te vragen om reviews. Ik had samen met Roos hier naar gekeken en hebben ook oude codes er naast gezet om te vergelijken of we wel goed bezig waren. 
+
+De ontstaande fouten die je hieronder op de screencap ziet bestaan vooral uit niet correct afgesloten routes-functies. Maar ook dubbele routes. Hier moet men mee op passen wanneer er accept both changes wordt gekozen.
+Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit was zaterdag gelukt. Maar ik heb toen vervolgens niet in de teamchat gezegd dat het is gefixt en dat het veilig is om de code op te halen. De dag erna had een teamgenootje ook dingen gefixt bij hun lokaal waardoor de merge daarna weer voor nieuwe fouten zorgden. Toen ik mijn lokale code opnieuw mergde was het weer goed. Dit heeft mij geleerd dat ik altijd moet communiceren wat ik doe zodat er niet alleen onnodig werk wordt verricht maar dat er ook geen nieuwe fouten ontstaan. Ook weet ik nu dat als ik een pull request maak met een comment dat er geen notificaties worden verzonden naar teamgenoten, pas als je ze bv. assignt voor review.
+<img width="978" height="1032" alt="Schermafbeelding 2026-03-21 160633" src="https://github.com/user-attachments/assets/6990b0e1-1eee-4d52-a539-cbffd89aa098" />
+
+De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
+<img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
+
+Tips en tops
+**Laura:**
+- tip- Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen
+- top- veel kennis en wil graag helpen als er een probleem is
+**Roos:**
+- Tip Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking
+- Top Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden
+
+**Annabel:**
+- Tip: Probeer iets meer te communiceren over of je aanwezig bent of niet.
+- Top: Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code  konden we allemaal bij jou terecht. 
+
+**Stiene:**
+- top je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. 
+- Tip: je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
+
+
+# 6. Professioneel & georganiseerd ontwerpen
+* Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
+* Wordt deze planning door elk teamlid bijgewerkt en nageleefd?
+* Is er een zorgvuldig gedocumenteerd verslag van de fasen van het ontwerpproces? 
+* Zijn de belangrijkste opbrengsten en beslissingen vastgelegd?
+
+**Plan Week 3**
+Plan
+1. Server klaar zetten voor team
+2. Hoe branch je
+3. Branch setup tutorial maken voor team
+
+**Plan Week 4**
+1. Waar moet de bottom nav komen
+2.. Navigatie met lijst maken 
+3. Iconen toevoegen
+4. Display veranderen
+
+**Plan Week 5**
+1. eerst login laten werken
+2. session laten werken
+3. Socket.IO koppelen
+4. room per user
+5. testbericht
+6. privé rooms maken
+7. dynamisch maken via klik op een gebruiker
+
+**Plan Week 6**
+1. Inventariseren waar ik was gebleven
+2. Users dynamisch maken 
+3. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
+
+**Plan Week 7**
+1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
+2. Styling van chatroom
+3. Code nagaan, kijken wat nog mist
+4. Foutjes fixen
+
+**Plan Week 8**
+1. Profielfoto's in chatroom
+2. Styling chat
+3. alleen matches in chat laten zien
+4. Checklist afmaken
+5. App testen met doelgroep
+6. Chat en profiel componenten nakijken op afspraken
+
+
+# 7. Onderzoekend en vakkundig ontwerpen
+* Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
+* Worden input velden opgeschoond alvorens ze worden verwerkt?
+* Gebruikt het team linters om de codekwaliteit te waarborgen?
+* Is de website consistent en gebruiksvriendelijk vormgegeven?
+
+Beroepstaken en -activiteiten
+Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
+
+Bewijslast
+
+standaarden
+performance
+security
+toegankelijkheid
+coding standards, linters, 
+visuele hiërarchie en consistentie,
+user interface principes
+
+
