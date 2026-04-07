@@ -236,11 +236,7 @@ Op basis van advies van de leraren hebben we ieder maar 1 component gekozen.
 
 <img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
 
-# Week 3
-## Plan
-1. Server klaar zetten voor team
-2. Hoe branch je
-3. Branch setup tutorial maken voor team
+**Week 3**
 
 Ik heb een setup gemaakt voor mijn team met express sessies, login, registreer en foutafhandeling routes, compleet met een simpele tutorial hoe ze een branch maken van de repo en hoe ze het moeten opstarten. Deze kan je terugvinden in de readMe.
 
@@ -249,13 +245,7 @@ Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaa
 <img width="626" height="687" alt="image" src="https://github.com/user-attachments/assets/3bd14077-efae-4516-9fe6-629fd17965d4" />
 
 
-# Week 4
-## Plan
-
-1. Waar moet de bottom nav komen
-2.. Navigatie met lijst maken 
-3. Iconen toevoegen
-4. Display veranderen
+**Week 4**
 
 Inmiddels had de rest van de groep al een mooi ontwerp gemaakt, terwijl zij dit verder uitbreidden heb ik:
 * De huisstijl naar CSS vertaalt, hiervoor heb ik custom variables gebruikt. 
@@ -266,23 +256,15 @@ Ik had er moeite mee om binnenin de bottom nav knoppen de tekst en svg's goed te
 
 Beetje geleerd hoe git werkt samen.
 
-## Chatroom setup
+Chatroom setup
 Voordat ik verder ga werken wil ik de branch up to date hebben. Ik moet dan chatroom als base instellen bij pull request. Ik kreeg toen de alert `Can’t automatically merge.` Dit betekent dat er conflicts zijn die ik handmatig moet afhandelen.
 Github zegt blijkbaar altijd dat je merged naar de main, ookal kies je ervoor om het te mergen naar chatroom, ondanks chatroom je base is. Dat is verwarrend.
 <img width="996" height="152" alt="Schermafbeelding 2026-03-04 171642" src="https://github.com/user-attachments/assets/fefdbcbe-43b3-4f0e-a558-6cedb159ab9f" />
 
 
-# Week 5
-## Plan
-1. eerst login laten werken
-2. session laten werken
-3. Socket.IO koppelen
-4. room per user
-5. testbericht
-6. privé rooms maken
-7. dynamisch maken via klik op een gebruiker
+**Week 5**
 
-## Geleerd
+**Geleerd:**
 - frontend noem je ook wel client-side code.
 - Geleerd over wat session precies is. Na inloggen wordt deze gebruiken opgeslagen in de req.session.user waardoor de server weet wie dit is bij volgende requests.
 - Door middel van session middleware en io.engine.use(sessionMiddleware) koppel je express aan socket.io waardoor een socket verbinding ontstaat bij de sessies.
@@ -301,11 +283,7 @@ io.emit(...) = naar iedereen
 io.to(room).emit(...) = naar een specifieke room
 
 
-# Week 6
-## Plan 
-1. Inventariseren waar ik was gebleven
-2. Users dynamisch maken 
-3. Maak in chatroom.ejs elke gebruiker klikbaar met een link naar die route
+**Week 6**
 
 ## Fout 1: Berichten sturen niet
 Volgens chat als ik een bericht stuur naar een andere user wordt het prive bericht alleen naar de ontvanger verstuurt. Door een bool te maken kan ik nakijken of een bericht van die persoon zelf is zodat ik die nog zie.
@@ -335,13 +313,7 @@ De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte om
 |-----|-----|
 |<img width="381" height="194" alt="image" src="https://github.com/user-attachments/assets/d1393266-fd6a-40eb-b2e2-158c2d1d5731" />|<img width="361" height="331" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
 
-# Week 7
-
-## Plan 
-1. Er voor zorgen dat de chatroom alleen de users laat zien waar een match mee is ontstaan.
-2. Styling van chatroom
-3. Code nagaan, kijken wat nog mist
-4. Foutjes fixen
+**Week 7**
 
 Ik was vergeten te vertellen aan m'n team dat ik de server heb gemaakt. Door die foute communicatie gingen er dingen mis. Ik had ze moeten vertellen dat ze bij alles incoming moeten kiezen. Maar ook hadden ze eerst reviews aan moeten vragen. We hebben besproken dat we voortaan deze richtlijnen bijhouden:
 
@@ -377,8 +349,6 @@ Fout 3:
 Laura had vanochtend connect-mango toegevoegd en vervolgens in main gemerged. Alleen dat vond de code niet zo leuk omdat er een unieke key werd verwacht met de naam user_id_1. Omdat deze nooit wordt opgehaald/niet bestaat werd deze altijd null. Wanneer er nog een sessie wordt opgeslagen als null, dan komt er een fout. 
 
 <img width="1820" height="526" alt="image" src="https://github.com/user-attachments/assets/76f14098-e001-434c-a3f4-045e76f892e2" />
-
-
 
 **Geleerd**
 * Over Stiene's code geleerd dat de bekeken gebruiker wordt toegevoegd aan req.session.gezien, zodat dezelfde match niet opnieuw verschijnt.
@@ -425,15 +395,7 @@ Styling
 terug knop toegevoegd aan de chat-channel. Em en custom vars gemaakt. Ik had wat geprobeerd om de input container onderaan te krijgen, om een of andere manier moest dat recht boven de navigatie menu komen zonder dat er gescrolt moet worden en dat het onder de navigatie verdwijnt. Simpelweg heights geven en position absolute geven hielp niet. Chatgpt vertelde me vervolgens dat
 
 
-# Week 8
-
-## Plan 
-1. Profielfoto's in chatroom
-2. Styling chat
-3. alleen matches in chat laten zien
-4. Checklist afmaken
-5. App testen met doelgroep
-6. Chat en profiel componenten nakijken op afspraken
+*Week 8*
 
 Checklist:
 * [  ] Beveiligde routes maken > url niet id laten zien
@@ -447,9 +409,7 @@ Helper functions toegevoegd, zodat herhaalde code wordt verminderd
 <img width="486" height="422" alt="image" src="https://github.com/user-attachments/assets/97114a14-9853-4bc0-8a82-81950c6163f6" />
 <img width="862" height="271" alt="image" src="https://github.com/user-attachments/assets/e1f06ae3-e54f-48ec-a90f-63c99696ccd6" />
 
-
-
-Geleerd
+**Geleerd**
 dat je nog zelf het pad naar uploads moet schrijven, het is niet direct een link naar de database. Ik weet soms even niet wat rechtstreeks uit de database komt en wat lokaal. Als ik de foto van een user wil moet het wel lokaal maar ga je wel via de database na welke foto opgehaald moet worden.
 "/uploads/<%= otherUser.profileImg %>"
 
@@ -460,7 +420,6 @@ Nu gematchte users ophalen. Om dat te kunnen doen moet ik de logica begrijpen va
 In matchen.ejs wordt er gepost van een formulier naar likes. Waar er wordt opgeslagen wie er gezien is en wie er geliket is. 
 
 In chatroom route ophalen wie de ingelogde user is en met wie deze user matches heeft d.m.v. nagaan of ze allebei elkaar een like hebben gegeven. 
-
 
 
 **Geleerd**
@@ -474,25 +433,20 @@ Cookie dingen toegevoegd in de sessionMiddleware
 Ik zag als laatste commit staan dat de mongoStore conflicten had en verwijderd was, maar bij het mergen stond de mongostore er nog in. Ik had de groep gevraagd wat daarmee aan de hand was en of het klopt dat het er weer in staat. Blijkbaar klopt dit en kwam ik er achter dat ik niet bovenaan moet kijken voor de meest recente commits maar onderaan.
 
 Afgesproken om 2 april te gaan zitten over de presentatie en wat de voortgang is.
-ik heb doorgegeven aan de groep dat uit mn test komt dat discover en chat omgedraait mss beter uit pakt. roos heeft dat voor mij omgedraait
+ik heb doorgegeven aan de groep dat uit m'n test komt dat discover en chat andersom mss beter uit pakt. Roos heeft dat vervolgens voor mij omgedraaid.
 
 
-<img width="1242" height="649" alt="image" src="https://github.com/user-attachments/assets/7b221f80-5276-4b09-9f2c-89f365733f05" />
+<img width="621" height="325" alt="image" src="https://github.com/user-attachments/assets/7b221f80-5276-4b09-9f2c-89f365733f05" />
 
 chatgpt prompt: Zie je iets wat de code kan breken.
 <img width="645" height="343" alt="image" src="https://github.com/user-attachments/assets/387f5252-9a53-4477-8973-901fc6f31cba" />
 
 
 Achtergrond van verzonden berichten omgedraaid met de aangekomen berichten, omdat het input veld blauw is leek het verwarrend dat de berichten die niet van jou zijn blauw zijn. 
-<img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/801af1be-a14b-43f0-9bc9-e1d942040f11" />
-
-<img width="379" height="857" alt="image" src="https://github.com/user-attachments/assets/e84d599d-f63b-4fad-940f-ff5c4c49b256" />
 
 Door de code gegaan, alts toegevoegd, alles wat nog Nederlandstalig was vertaalt naar Engels. Er voor gezorgd dat alle afspraken zijn gevolgd en met ESLint extra nagekeken. Ook heb ik een checklist opgesteld in Notion waar het team kon afvinken wat ze al nagekeken hebben.
 
 Vervolgens afgesproken dat zaterdag de laatste dag is dat we mogen werken aan de code zodat ik zondag alles na kon kijken en testen. https://www.notion.so/Reisgenootjes-checklist-33362685f1c380d9b2bdd1805408c67a?source=copy_link
-
-<img width="469" height="876" alt="image" src="https://github.com/user-attachments/assets/ea5bbd46-380a-4a41-a6a2-442ad75ef75b" />
 
 
 ## 4. Evalueren
