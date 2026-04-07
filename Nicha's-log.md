@@ -228,21 +228,46 @@ Op basis van advies van de leraren hebben we ieder maar 1 component gekozen.
 
 ## 3. Prototypen & Uitwerken
 
-- Het stijlblad vertaalt naar de CSS.
-- De navigatie gebouwd
-<img width="210" height="191" alt="image" src="https://github.com/user-attachments/assets/badc469a-020f-4f6e-8878-8ab505430f96" />
-<img width="168" height="200" alt="Schermafbeelding 2026-04-01 221757" src="https://github.com/user-attachments/assets/f1563fbc-40bf-4d0d-9944-68b689fa32da" />
+In deze fase heb ik het concept verder uitgewerkt tot een werkend prototype, waarin content, beeld en code samenkomen tot één geheel. Mijn bijdrage lag vooral bij de technische en visuele uitwerking van de chatfunctie.  Bij het ontwikkelen van deze functionaliteit heb ik rekening gehouden met teamafspraken over samenwerken in GitHub, werken met branches en het overzichtelijk houden van de code. Nieuwe functionaliteiten werden eerst apart ontwikkeld en getest voordat ze in de gezamenlijke codebase werden samengevoegd. Ook heb ik stapsgewijs getest, eerst op basisniveau en daarna in realistische gebruikssituaties, bijvoorbeeld door te controleren of berichten echt alleen in het juiste gesprek terechtkwamen. Deze werkwijze hielp om fouten sneller te vinden en gerichter te verbeteren. Door middel van ESLint kon ik sneller fouten, onduidelijkheden en inconsistente code signaleren en teamafspraken makkelijk nakijken of deze wel werden nageleefd.
 
 
-<img width="746" height="448" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
+
+
+**Week 2**
+<img width="373" height="224" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
 
 **Week 3**
 
-Ik heb een setup gemaakt voor mijn team met express sessies, login, registreer en foutafhandeling routes, compleet met een simpele tutorial hoe ze een branch maken van de repo en hoe ze het moeten opstarten. Deze kan je terugvinden in de readMe.
+**Code setup**
+De main op github gezet met express sessies, login, registreer en foutafhandeling routes. Een simpele tutorial hoe je een branch moet maken van de repo en hoe het team het moet opstarten. Deze kan je terugvinden in de readMe. 
+- De huisstijl naar CSS vertaalt, hiervoor heb ik custom variables gebruikt. 
+- Een streepje gemaakt voor onder de headings zoals in het ontwerp, ik heb hiervoor een vriend om hulp gevraagd. Die leerde mij dat ik in after moest werken
+- De navigatie, ofwel het menu, geïmplementeerd. 
 
-Bottom navigatie route gemaakt en iconen overgenomen van het ontwerp. Grid gemaakt. 
-<img width="853" height="252" alt="image" src="https://github.com/user-attachments/assets/6014a0ad-3961-4456-a3e2-ea37fc8c4bae" />
-<img width="626" height="687" alt="image" src="https://github.com/user-attachments/assets/3bd14077-efae-4516-9fe6-629fd17965d4" />
+<img width="210" height="191" alt="image" src="https://github.com/user-attachments/assets/badc469a-020f-4f6e-8878-8ab505430f96" />
+<img width="168" height="200" alt="Schermafbeelding 2026-04-01 221757" src="https://github.com/user-attachments/assets/f1563fbc-40bf-4d0d-9944-68b689fa32da" />
+
+**Socket setup**
+Hiervoor heb ik onderzocht hoe sessies binnen realtime communicatie beschikbaar gemaakt kunnen worden. Deze koppeling was belangrijk, omdat de chatfunctie niet alleen live moest werken, maar ook moest weten welke gebruiker actief was. Hiermee heb ik backendlogica en gebruikersfunctionaliteit direct met elkaar verbonden.
+
+Ik heb onderzocht hoe socket.join() werkt en hoe gebruikers in een eigen room geplaatst kunnen worden. Daarnaast heb ik aparte rooms gebruikt voor privégesprekken tussen twee gebruikers. Daardoor kwamen berichten alleen terecht bij de juiste personen. 
+
+**Chat overzicht*
+In het chat overzicht worden alleen wederzijdse matches opgehaald en weergegeven. Ook is er onderscheid gemaakt tussen nieuwe matches en al bestaande gesprekken. Daarvoor heb ik logica toegepast waarbij contacten zonder berichten apart worden getoond als nieuwe match, terwijl gesprekken met bestaande conversatiegeschiedenis in een aparte lijst met recente gesprekken verschijnen. Ook heb ik de logica toegevoegd waar je alleen de recentste chatbericht ziet.
+
+Om de logica te schrijven om alleen gematchte users te tonen moest ik weten hoe Likes werkten. Hiervoor heb ik Stiene en Laura ingelicht en gevraagd om uitleg over hun componenten. 
+
+**Privé chatroom** 
+D.m.v. een tutorial had ik al een mooie setup staan maar dit kon lang nog niet alles wat in mijn producteisen lijst staat. Zoals private rooms per gebruiker om prive notificaties naar te sturen, private room per match met dynamische url, conversatie geschiedenis, foutafhandeling, enzovoort.
+
+Hiervoor heb ik onderzocht wat het verschil is tussen socket.emit, io.emit en io.to(room).emit. Met deze code heb ik ervoor gezorgd dat een bericht alleen zichtbaar wordt binnen het juiste gesprek.   Ik heb onderzocht hoe socket.join() werkt en hoe gebruikers in een eigen room geplaatst kunnen worden.Daardoor kwamen berichten alleen terecht bij de juiste personen. 
+
+Foutafhandeling ingebouwd voor situaties waarin een gebruiker of chatpartner niet bestaat, of wanneer er geen geldige match is.
+
+Rechts is te zien hoe ik berichten heb opgeslagen in de database. Voor deze stap heb ik onderzocht hoe async en await correct worden toegepast en wanneer ObjectId nodig is in MongoDB-queries. 
+|Opslag van berichten|
+|---------|
+|<img width="129" height="91" alt="Schermafbeelding 2026-04-06 213735" src="https://github.com/user-attachments/assets/b37ff9db-185b-461c-b750-ede77bcf4b5a" />|
 
 
 **Week 4**
