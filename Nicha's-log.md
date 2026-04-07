@@ -1,14 +1,15 @@
 hihi
 # Competenties
 ## 1. Oriënteren en Begrijpen
-Requirement list, MoSCoW methode, Lijst van gebruikersbelangen
 
-
-Gebruikersbelangen
-
+Mijn component voor dit project is het programmeren van de chatroom component. Om het mezelf overzichtelijker te maken heb ik bepaald wat belangrijke functies zouden zijn. Dit heb ik opgeschreven als gebruikersbelangen. Ik heb deze lijst vervolgens vertaalt naar gebruikerseisen. Deze eisen heb ik geordend met de MoSCoW-methode, zodat duidelijk werd wat noodzakelijk was voor een werkende en bruikbare privéchat.
 
 <img width="346" height="129" alt="gebruikersbelangen" src="https://github.com/user-attachments/assets/503adaef-c714-4fba-a938-264175cb98fc" />
+
+
 <img width="499" height="276" alt="producteisen" src="https://github.com/user-attachments/assets/205169c2-2772-4539-baf3-5032347fd9d9" />
+
+Voor het ontwikkelen van de chat component heb ik een aantal tools geanalyseerd. Deze heb ik gekozen op basis van de gebruikerseisen De chatfunctie moest gebruikers in staat stellen om privé met elkaar te communiceren, waarbij berichten direct zichtbaar zijn, gesprekken alleen toegankelijk zijn voor de juiste personen en gegevens blijvend opgeslagen worden. Er is gekozen voor een combinatie van Express Session, Socket.IO en MongoDB.
 
 **Technische analyse**
 * Git/GitHub voor samenwerking
@@ -28,11 +29,17 @@ Bij oefening 3 miste er type="search" in de input. Op die manier leerde ik hoe b
 
 
 ### Socket.io
+Voor de realtime communicatie is gekozen voor Socket.IO. Een traditionele request-response aanpak via Express is voor een chattoepassing minder geschikt, omdat nieuwe berichten dan pas zichtbaar worden na een handmatige refresh of herhaald opvragen van de server. De gebruikersbelangen eisen dat de chat realtime moet functioneren. Socket.IO ondersteunt een blijvende verbinding tussen client en server, waardoor berichten onmiddellijk kunnen worden verstuurd en ontvangen. Daarnaast biedt Socket.IO ondersteuning voor events en rooms, waardoor communicatie gericht kan plaatsvinden binnen één specifiek gesprek.
+
+Binnen de chatfunctie is daarom gekozen voor het gebruik van rooms op basis van een conversationId. Deze keuze zorgt ervoor dat twee gebruikers in één afgeschermde gespreksomgeving communiceren. Dit is een bewust ontwerpbesluit, omdat privéberichten niet zichtbaar mogen zijn voor andere gebruikers van het systeem. Het gebruik van rooms is daarmee niet alleen technisch efficiënt, maar draagt ook bij aan privacy, overzicht en een correcte afhandeling van berichtenverkeer.
+
+Keuze redenering:
+Alternatieven voor Socket.IO zijn onder andere gewone WebSockets en polling. Polling houdt in dat de browser steeds opnieuw bij de server controleert of er nieuwe berichten zijn. Dat is minder efficiënt en minder prettig voor de gebruiker, omdat het minder direct aanvoelt en onnodige requests veroorzaakt. Gewone WebSockets liggen technisch dichter bij Socket.IO, maar Socket.IO biedt extra functionaliteiten die voor deze applicatie handig zijn, zoals events, rooms en automatische afhandeling van verbindingen en herverbindingen. Daardoor is Socket.IO niet alleen geschikt voor realtime communicatie, maar ook praktisch in gebruik tijdens ontwikkeling en testen.
 Van Sonja heb ik een link gekregen waar ik vrij weinig hulp bij nodig had. (https://medium.com/@basukori8463/build-a-real-time-chat-app-from-scratch-with-node-js-and-socket-io-9714b7076372)
 Maar ik vond dat best saai en aangezien ik voor mijn component vooral Socket.io nodig heb ben ik gaan zoeken naar wat Socket nou echt kan en wat ik zelf moet doen. Hoe ik Socket gebruik. Door Socket beter te begrijpen voordat ik het diepe in ging begreep ik de logica beter en kon ik ook beter errors handlen. Alles werd ook gelijk een stuk minder heftig.
 
 Socket pusht messages naar de connected client. Je hebt nodejs nodig en werkt met de socket.io in node_modules. Deze connectie begin je zo:
-<img width="393" height="88" alt="image" src="https://github.com/user-attachments/assets/61ce7d1e-ffb5-40b0-8145-0251ffb7968e" />
+<img width="200" height="44" alt="image" src="https://github.com/user-attachments/assets/61ce7d1e-ffb5-40b0-8145-0251ffb7968e" />
 
 Filmpje gekeken: https://www.youtube.com/watch?v=5u7X4F2H3NU
 
@@ -43,29 +50,9 @@ Filmpje gekeken: https://www.youtube.com/watch?v=ZKEqqIO7n-k
 **Wat ik heb geleerd van deze video:** Wat socket.io doet: Maakt een blijvende connectie tussen de client en server. Fetch > server > client, and repeat is niet meer nodig.
 Web socket hoeft maar 1 keer een connection te maken.
 
-<img width="676" height="819" alt="image" src="https://github.com/user-attachments/assets/6fd3ef07-a75e-4f85-94bc-84ee33fb539a" />
+<img width="338" height="410" alt="image" src="https://github.com/user-attachments/assets/6fd3ef07-a75e-4f85-94bc-84ee33fb539a" />
 
-Voor het ontwikkel van de chat component heb ik een aantal tools geanalyseerd. Deze heb ik gekozen op basis van de gebruikerseisen De chatfunctie moest gebruikers in staat stellen om privé met elkaar te communiceren, waarbij berichten direct zichtbaar zijn, gesprekken alleen toegankelijk zijn voor de juiste personen en gegevens blijvend opgeslagen worden. Er is gekozen voor een combinatie van Express Session, Socket.IO en MongoDB.
 
-Sessies bewaren (Express Session)
-Voor het herkennen van ingelogde gebruikers is gekozen voor Session. De chatfunctie kan alleen correct functioneren wanneer de server weet welke gebruiker actief is. Door gebruikersgegevens op te slaan in req.session.user blijft deze informatie beschikbaar voor volgende requests. 
-
-Keuze redenering:
-Alternatieven voor express-session zijn onder andere cookie-session en token-based authenticatie met JWT. cookie-session bewaart sessiegegevens aan de clientzijde in een cookie, terwijl express-session alleen een sessie-id in de cookie opslaat en de sessiedata server-side bewaart. JWT werkt weer anders, omdat daarbij geen server-side sessie nodig is maar een ondertekend token wordt gebruikt om de gebruiker te herkennen. 
-
-Daar kan je bijvoorbeeld connect-mongo of jwp gebruiken. Ik heb gekozen voor connect-mongo omdat jwp express zou vervangen en mongo speciaal voor mongodb is ontwikkelt. Daarnaast werkt de applicatie met server-side rendering, loginstatus, toegangscontrole en koppeling met Socket.IO. 
-
-Blijkbaar gebruikt express uit zichzelf MemoryStore, het nadeel is dan als je de site ververst, herstart je de server. Dat betekent dat het geheugen ook wordt schoon gemaakt. Met het gebruikt van connect-mongo hoef je niet steeds uit de server de sessie op te halen.
-
-Ik vroeg me af of dit vooral voor lokaal testen handig is of dat er live ook voordelen zijn. Toch is het wel belangrijker dan ik dacht, er wordt zelfs in de documentatie van MemoryStore gewaarschuwt dat die niet bedoeld is voor productie, omdat geheugen regelmatig lekt.
-
-Chatten (Socket.io)
-Voor de realtime communicatie is gekozen voor Socket.IO. Een traditionele request-response aanpak via Express is voor een chattoepassing minder geschikt, omdat nieuwe berichten dan pas zichtbaar worden na een handmatige refresh of herhaald opvragen van de server. De gebruikersbelangen eisen dat de chat realtime moet functioneren. Socket.IO ondersteunt een blijvende verbinding tussen client en server, waardoor berichten onmiddellijk kunnen worden verstuurd en ontvangen. Daarnaast biedt Socket.IO ondersteuning voor events en rooms, waardoor communicatie gericht kan plaatsvinden binnen één specifiek gesprek.
-
-Binnen de chatfunctie is daarom gekozen voor het gebruik van rooms op basis van een conversationId. Deze keuze zorgt ervoor dat twee gebruikers in één afgeschermde gespreksomgeving communiceren. Dit is een bewust ontwerpbesluit, omdat privéberichten niet zichtbaar mogen zijn voor andere gebruikers van het systeem. Het gebruik van rooms is daarmee niet alleen technisch efficiënt, maar draagt ook bij aan privacy, overzicht en een correcte afhandeling van berichtenverkeer.
-
-Keuze redenering:
-Alternatieven voor Socket.IO zijn onder andere gewone WebSockets en polling. Polling houdt in dat de browser steeds opnieuw bij de server controleert of er nieuwe berichten zijn. Dat is minder efficiënt en minder prettig voor de gebruiker, omdat het minder direct aanvoelt en onnodige requests veroorzaakt. Gewone WebSockets liggen technisch dichter bij Socket.IO, maar Socket.IO biedt extra functionaliteiten die voor deze applicatie handig zijn, zoals events, rooms en automatische afhandeling van verbindingen en herverbindingen. Daardoor is Socket.IO niet alleen geschikt voor realtime communicatie, maar ook praktisch in gebruik tijdens ontwikkeling en testen.
 
 
 
@@ -86,78 +73,36 @@ Voor gevoelige routes zoals login en wachtwoordherstel is rate limiting belangri
 
 Week 5,
 ik heb geleerd wat een session precies is.
-Na inloggen wordt de gebruiker opgeslagen in
-req.session.user, zodat de server weet wie dit is
-bij volgende requests.
+Na inloggen wordt de gebruiker opgeslagen in req.session.user, zodat de server weet wie dit is bij volgende requests.
 
-Ik heb geleerd hoe Express en Socket.IO
-aan elkaar gekoppeld worden via
-session middleware en io.engine.use(sessionMiddleware).
+Ik heb geleerd hoe Express en Socket.IO aan elkaar gekoppeld worden via session middleware en io.engine.use(sessionMiddleware).
 
-Ik heb uitgezocht hoe messaging logica werkt:
-client stuurt event naar server,
-server ontvangt dat event,
-server stuurt het door naar de room van de ander,
-ontvanger luistert op dat event en toont het bericht.
+Ik heb uitgezocht hoe messaging logica werkt: client stuurt event naar server, server ontvangt dat event, server stuurt het door naar de room van de ander, ontvanger luistert op dat event en toont het bericht.
 
-Ik heb de verschillen onderzocht tussen
-socket.emit(...),
-io.emit(...),
-en io.to(room).emit(...).
+Ik heb de verschillen onderzocht tussen socket.emit(...), io.emit(...), en io.to(room).emit(...).
 
-In week 6 heb ik uitgezocht waarom berichten
-niet zichtbaar waren voor de afzender.
-Daarbij leerde ik het verschil tussen
-socket.broadcast.emit() en socket.to(roomName).emit().
+In week 6 heb ik uitgezocht waarom berichten niet zichtbaar waren voor de afzender. Daarbij leerde ik het verschil tussen socket.broadcast.emit() en socket.to(roomName).emit(). 
+Ik heb onderzocht waarom await alleen werkt binnen een async functie.
 
-Ik heb onderzocht waarom await alleen werkt
-binnen een async functie.
+Ik heb geleerd waarom MongoDB zoekt op new ObjectId(...) en niet op een gewone string.
 
-Ik heb geleerd waarom MongoDB zoekt op
-new ObjectId(...)
-en niet op een gewone string.
+In week 7 heb ik eerst de logica van matchen en liken uitgezocht voordat ik verder ging met de chatroom. Ik heb aan Laura gevraagd hoe matchen werkt en dit ook stap voor stap laten uitleggen.
 
-In week 7 heb ik eerst de logica van matchen
-en liken uitgezocht voordat ik verder ging
-met de chatroom.
+Ik heb uitgezocht dat req.session.gezien de bekeken of gelikete gebruikers opslaat, zodat dezelfde match niet opnieuw verschijnt.
 
-Ik heb aan Stiene gevraagd hoe matchen werkt
-en dit ook stap voor stap laten uitleggen.
+Ik heb onderzocht dat bij het wissen van de sessie de gezien-lijst leeg raakt, maar de likes in de database blijven staan. Daardoor begreep ik beter wat tijdelijk is en wat permanent wordt opgeslagen.
 
-Ik heb uitgezocht dat req.session.gezien
-de bekeken of gelikete gebruikers opslaat,
-zodat dezelfde match niet opnieuw verschijnt.
+Ik heb uitgezocht waarom profielen niet meer zichtbaar waren op de matchen-pagina nadat alle posts uit de database waren verwijderd.
 
-Ik heb onderzocht dat bij het wissen van de sessie
-de gezien-lijst leeg raakt,
-maar de likes in de database blijven staan.
-Daardoor begreep ik beter wat tijdelijk is
-en wat permanent wordt opgeslagen.
+Ik ontdekte dat de route eerst een post ophaalde en pas daarna een user koppelde. Daardoor werd geen gebruiker getoond als er geen post bestond.
 
-Ik heb uitgezocht waarom profielen
-niet meer zichtbaar waren op de matchen-pagina
-nadat alle posts uit de database waren verwijderd.
+Ik heb onderzocht waarom interests fouten gaf in EJS. Daarbij ontdekte ik dat interests soms als string en soms als array was opgeslagen.
 
-Ik ontdekte dat de route eerst een post ophaalde
-en pas daarna een user koppelde.
-Daardoor werd geen gebruiker getoond
-als er geen post bestond.
+Ik heb geleerd hoe een array er in MongoDB Atlas uitziet en waarom oude en nieuwe data verschillend waren.
 
-Ik heb onderzocht waarom interests fouten gaf in EJS.
-Daarbij ontdekte ik dat interests
-soms als string en soms als array was opgeslagen.
+Ik heb onderzocht hoe uploads werken, namelijk dat de bestandsnaam uit de database komt, maar dat het pad naar /uploads/ lokaal opgebouwd moet worden.
 
-Ik heb geleerd hoe een array er in MongoDB Atlas uitziet
-en waarom oude en nieuwe data verschillend waren.
-
-Ik heb onderzocht hoe uploads werken,
-namelijk dat de bestandsnaam uit de database komt,
-maar dat het pad naar /uploads/ lokaal opgebouwd moet worden.
-
-Ik heb gekeken naar herhaalde code,
-zoals new ObjectId(req.session.user._id),
-en onderzocht of dit met helpers of variabelen
-netter opgelost kon worden.
+Ik heb gekeken naar herhaalde code, zoals new ObjectId(req.session.user._id), en onderzocht of dit met helpers of variabelen netter opgelost kon worden.
 
 
 ### Express
@@ -172,15 +117,14 @@ Alternatieven:
 * Hapi
 
 ### Express session
+Voor het herkennen van ingelogde gebruikers is gekozen voor Session. De chatfunctie kan alleen correct functioneren wanneer de server weet welke gebruiker actief is. Door gebruikersgegevens op te slaan in req.session.user blijft deze informatie beschikbaar voor volgende requests. 
+
 Ik dacht dat dit hetzelfde was als express. Blijkbaar is sessions een package voor express enkel als je sessies wilt maken.
-In plaats van dat persoonlijke informatie in de browser zichtbaar is, bewaard de server deze gegevens. Met een cookie kan je er naar verwijzen. Sessions worden standaard opgeslagen in de MemoryStore, deze is echter niet geschikt voor live servers omdat geheugen regelmatig lekt. Voor persoonlijke projectjes is het ok, voor productie niet.
-Daar kan je bijvoorbeeld connect-mongo of jwp gebruiken.
 
-### Multer
-Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
+Keuze redenering:
+Alternatieven voor express-session zijn onder andere cookie-session en token-based authenticatie met JWT. cookie-session bewaart sessiegegevens aan de clientzijde in een cookie, terwijl express-session alleen een sessie-id in de cookie opslaat en de sessiedata server-side bewaart. JWT werkt weer anders, omdat daarbij geen server-side sessie nodig is maar een ondertekend token wordt gebruikt om de gebruiker te herkennen. 
 
-### ESLint
-Controleert code op syntaxfouten, ongebruikte variabelen en stijlregels.
+Daar kan je bijvoorbeeld connect-mongo of jwp gebruiken. Ik heb gekozen voor connect-mongo omdat jwp express zou vervangen en mongo speciaal voor mongodb is ontwikkelt. Daarnaast werkt de applicatie met server-side rendering, loginstatus, toegangscontrole en koppeling met Socket.IO. 
 
 ### Connect-mongo
 Een npm package en store die express sessies koppelt met mongodb. Daardoor als je door de site klikt blijft de sessie bestaan. Blijkbaar gebruikt express uit zichzelf MemoryStore, het nadeel is dan als je de site ververst, herstart je de server. Dat betekent dat het geheugen ook wordt schoon gemaakt. Met connect hoef je niet steeds uit de server de sessie op te halen. 
@@ -191,7 +135,23 @@ Technisch gezien is connect-mongo bij dit project niet nodig maar omdat we wille
 ### JWT - jsonwebtoken
 Een alternatief voor session-based authenticatie, MemoryStore en connect-mongo. Je werkt dan met tokens in plaats van geheugen of sessions. 
 
+### Multer
+Multer is a node.js middleware. Handles multipart/form-data. Dit maakt het mogelijk voor een gebruiker een bestand te uploaden die in de backend terecht komt. Bijvoorbeeld een profielfoto.
+
+### ESLint
+Controleert code op syntaxfouten, ongebruikte variabelen en stijlregels.
+
 ### Security
+
+Binnen het ontwerp is rekening gehouden met veiligheid en onderhoudbaarheid. Omdat een chatfunctie direct invoer van gebruikers verwerkt, is het noodzakelijk om input te valideren en op te schonen. 
+ De documentatie van nodejs zelf werd een aantal “best practices” voor security gedeeld. 
+Een daarvan was Helmet. Ik heb geleerd over de verschillende “headers” ofwel regels, en hoe je tijdelijk bepaalde header uit kan zetten. Dit was belangrijk om te doen zodat ik nog wel makkelijk kon testen zonder dat het problemen oplevert. 
+
+Maar Helmet voorkomt niet alles zelfstandig. Vooral de header CSP kan veel helpen tegen XSS, maar inputvalidatie en sanitizing blijven ook nodig. Hiervoor hebben we XSS-sanitizing middleware erbij geinstalleerd, waarbij kwaadaardige code via invoervelden of URL’s in de applicatie terecht kan komen. 
+
+Voor gevoelige routes zoals login en wachtwoordherstel is rate limiting belangrijk om brute-force aanvallen en misbruik te beperken. Deze maatregel is zeker relevant  voor de beveiliging van de applicatie,  maar voor ons project is het overbodig om te implementeren.
+
+
 Source: https://nodejs.org/en/learn/getting-started/security-best-practices
 * hoe je server verzoeken verwerkt
 * hoe je sessies en cookies instelt
@@ -239,6 +199,7 @@ You typically have 3 options for managing a conflict:
 2. Accept the version from the compare branch.
 3. Manually combined the changes from both branches.
 
+Ik was een beetje onzeker over hoe je professioneel reviews moet aanpakken op github, ik heb hiervoor chat gevraagd om wat ideeën.
 **Review ideas** (Chatgpt)
 * Identify potential issues, risks, and limitations.
 * Suggest changes and improvements.
