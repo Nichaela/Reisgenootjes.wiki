@@ -4,12 +4,11 @@
 
 Mijn component voor dit project is het programmeren van de chatroom component. Om het mezelf overzichtelijker te maken heb ik bepaald wat belangrijke functies zouden zijn. Dit heb ik opgeschreven als gebruikersbelangen. Ik heb deze lijst vervolgens vertaalt naar gebruikerseisen. Deze eisen heb ik geordend met de MoSCoW-methode, zodat duidelijk werd wat noodzakelijk was voor een werkende en bruikbare privéchat.
 
-<img width="346" height="129" alt="gebruikersbelangen" src="https://github.com/user-attachments/assets/503adaef-c714-4fba-a938-264175cb98fc" />
+| Gebruikersbelangen | Producteisen |
+|--------------|------------|
+|<img width="346" height="129" alt="gebruikersbelangen" src="https://github.com/user-attachments/assets/503adaef-c714-4fba-a938-264175cb98fc" />|<img width="499" height="276" alt="producteisen" src="https://github.com/user-attachments/assets/205169c2-2772-4539-baf3-5032347fd9d9" />|
 
-
-<img width="499" height="276" alt="producteisen" src="https://github.com/user-attachments/assets/205169c2-2772-4539-baf3-5032347fd9d9" />
-
-Voor het ontwikkelen van de chat component heb ik een aantal tools geanalyseerd. Deze heb ik gekozen op basis van de gebruikerseisen De chatfunctie moest gebruikers in staat stellen om privé met elkaar te communiceren, waarbij berichten direct zichtbaar zijn, gesprekken alleen toegankelijk zijn voor de juiste personen en gegevens blijvend opgeslagen worden. Er is gekozen voor een combinatie van Express Session, Socket.IO en MongoDB.
+Voor het ontwikkelen van de chat component heb ik een aantal tools geanalyseerd. Deze heb ik gekozen op basis van de gebruikerseisen. De chatfunctie moest gebruikers in staat stellen om privé met elkaar te communiceren, waarbij berichten direct zichtbaar zijn, gesprekken alleen toegankelijk zijn voor de juiste personen en gegevens blijvend opgeslagen worden. Er is gekozen voor een combinatie van Express Session, Socket.IO en MongoDB.
 
 **Technische analyse**
 * Git/GitHub voor samenwerking
@@ -54,8 +53,6 @@ Web socket hoeft maar 1 keer een connection te maken.
 
 
 
-
-
 Opslag (MongoDB)
 Voor de opslag van chatgegevens en gebruikersinformatie is gekozen voor MongoDB. Binnen de applicatie was blijvende opslag noodzakelijk voor onder andere berichten, gebruikersgegevens en likes. Sessies alleen waren hiervoor onvoldoende, omdat deze tijdelijk zijn en niet bedoeld zijn voor structurele gegevensopslag. MongoDB biedt de mogelijkheid om deze gegevens duurzaam op te slaan en later opnieuw op te halen.
 
@@ -67,7 +64,6 @@ Een daarvan was Helmet. Ik heb geleerd over de verschillende “headers” ofwel
 Maar Helmet voorkomt niet alles zelfstandig. Vooral de header CSP kan veel helpen tegen XSS, maar inputvalidatie en sanitizing blijven ook nodig. Hiervoor hebben we XSS-sanitizing middleware erbij geinstalleerd, waarbij kwaadaardige code via invoervelden of URL’s in de applicatie terecht kan komen. 
 
 Voor gevoelige routes zoals login en wachtwoordherstel is rate limiting belangrijk om brute-force aanvallen en misbruik te beperken. Deze maatregel is zeker relevant  voor de beveiliging van de applicatie,  maar voor ons project is het overbodig om te implementeren.
-
 
 
 
@@ -222,8 +218,10 @@ Er is ook bewust gekozen voor een mobiele app omdat het ontwerp bedoeld is voor 
 We hebben echter geen tijd genomen om deze keuzes te valideren, hier zou ik volgende keer wel rekening mee willen houden.
 
 Op basis van advies van de leraren hebben we ieder maar 1 component gekozen. 
-<img width="251" height="195" alt="Group 6" src="https://github.com/user-attachments/assets/707d9be0-f75e-4437-815f-9540d2870c2a" />
-<img width="264" height="195" alt="Group 7" src="https://github.com/user-attachments/assets/8635877a-8c32-47cd-a2df-f4d79741e028" />
+
+| Job Stories | PvE |
+|--------------|------------|
+|<img width="251" height="195" alt="Group 6" src="https://github.com/user-attachments/assets/707d9be0-f75e-4437-815f-9540d2870c2a" />|<img width="264" height="195" alt="Group 7" src="https://github.com/user-attachments/assets/8635877a-8c32-47cd-a2df-f4d79741e028" />
 
 
 ## 3. Prototypen & Uitwerken
@@ -641,3 +639,12 @@ visuele hiërarchie en consistentie, user interface principes
 |<img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/1f1009b5-8e5a-498e-ac37-4ec23ff35319" />|<img width="642" height="192" alt="image" src="https://github.com/user-attachments/assets/85505c0c-e7c4-4815-8f52-490170a928b0" />|
 
 
+# Reflectie
+
+Waar ik het programmeren erg leuk vond, had ik vaak moeite met bepalen wat belangrijk was om op te schrijven in de wiki. Ook merkte ik dat ik moeite had met uitleggen waarom bepaalde keuzes gemaakt werden. Door hier samen stap voor stap naar te kijken, heb ik geleerd dat een goed verslag niet alleen beschrijft wat er in het project is gebeurd, maar vooral laat zien hoe ik heb onderzocht, afgewogen, gebouwd en verbeterd. In het begin moest ik erg wennen aan het idee dat ik mijn voortgang moest opschrijven. Daardoor heb ik niet veel van de eerste weken kunnen opleveren als bewijslast. Ik heb geleerd beter onderscheid te maken tussen verschillende onderdelen van mijn proces, zoals producteisen, gebruikersbelangen, ontwerpkeuzes, technische analyse en reflectie. Eerst liep dit voor mij nog door elkaar heen. Daardoor schreef ik soms te veel in een logboekstijl, terwijl er eigenlijk van mij werd verwacht dat ik keuzes onderbouwde en mijn ontwikkeling liet zien. Door hiermee te oefenen, begrijp ik nu beter hoe ik mijn werk op een meer professionele en inhoudelijke manier kan verwoorden.
+
+Daarnaast heb ik geleerd kritischer te kijken naar mijn communicatie binnen het team. Ik merkte dat ik soms wel werk uitvoerde, maar niet altijd duidelijk terugkoppelde wanneer iets af was of was aangepast. Daardoor besefte ik dat samenwerken niet alleen betekent dat je taken uitvoert, maar ook dat je je voortgang zichtbaar maakt voor anderen. Juist die communicatie is belangrijk om misverstanden, fouten en dubbel werk te voorkomen. Ik ben mij daar tijdens dit project bewuster van geworden en heb daarin ook verbetering laten zien door duidelijker te delen waar ik mee bezig was.
+
+Ook heb ik geleerd bewuster om te gaan met hulpmiddelen zoals AI. Tijdens het project merkte ik dat AI mij kon helpen bij het structureren van mijn gedachten en het verwoorden van mijn werk, maar ik merkte ook dat ik kritisch wil blijven op hoe ik zulke middelen inzet. Ik vind het belangrijk om zelf te blijven begrijpen waarom een oplossing werkt, in plaats van alleen een antwoord over te nemen. Daarom heb ik geleerd dat AI voor mij vooral een ondersteunend hulpmiddel moet zijn, en niet iets dat mijn eigen denkproces vervangt. In de toekomst wil ik daarom bewuster kiezen wanneer ik AI inzet en daarnaast ook zelf blijven zoeken in documentatie, tutorials en andere bronnen, zodat ik mijn technische kennis echt blijf ontwikkelen.
+
+Wat ik meeneem naar toekomstige projecten, is dat ik eerder moet beginnen met het vastleggen van mijn proces en niet pas achteraf moet proberen mijn keuzes te reconstrueren. Ik wil voortaan vanaf het begin gerichter bewijslast verzamelen, beter letten op welke screenshots passen bij welke tekst en mijn keuzes tussendoor al duidelijker onderbouwen. Dit project heeft mij laten zien dat professioneel werken niet alleen draait om technisch iets kunnen bouwen, maar ook om kunnen uitleggen wat je doet, waarom je dat doet en hoe je samenwerkt. Juist daarin heb ik dit project de meeste groei doorgemaakt.
