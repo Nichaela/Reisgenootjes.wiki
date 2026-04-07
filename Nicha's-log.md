@@ -668,9 +668,9 @@ coding standards, linters,
 visuele hiërarchie en consistentie,
 user interface principes
 
-| Checklist      | Helmet      | eslint |
-|----------------|----------------|---------------------------|
-|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|<img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/1f1009b5-8e5a-498e-ac37-4ec23ff35319" />|<img width="642" height="192" alt="image" src="https://github.com/user-attachments/assets/85505c0c-e7c4-4815-8f52-490170a928b0" />|
+| Helmet      | eslint |
+|----------------|---------------------------|
+|<img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/1f1009b5-8e5a-498e-ac37-4ec23ff35319" />|<img width="642" height="192" alt="image" src="https://github.com/user-attachments/assets/85505c0c-e7c4-4815-8f52-490170a928b0" />|
 
 | Checklist      |
 |----------------|
