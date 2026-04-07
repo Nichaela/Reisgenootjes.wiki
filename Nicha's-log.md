@@ -1,5 +1,5 @@
-hihi
-# Competenties
+
+
 ## 1. Oriënteren en Begrijpen
 
 Mijn component voor dit project is het programmeren van de chatroom component. Om het mezelf overzichtelijker te maken heb ik bepaald wat belangrijke functies zouden zijn. Dit heb ik opgeschreven als gebruikersbelangen. Ik heb deze lijst vervolgens vertaalt naar gebruikerseisen. Deze eisen heb ik geordend met de MoSCoW-methode, zodat duidelijk werd wat noodzakelijk was voor een werkende en bruikbare privéchat.
@@ -543,25 +543,13 @@ Roos wees me erop dat er een terug knop mist op de chat-channel en dat de benami
 Ik vroeg Ivo om hulp, die gaf me de feedback dat het klinkt alsof ik moeite heb met de logica. Ik ga goed bestuderen wat er gebeurd.
 
 # 5. Samen ontwerpen
-_Reflecteert kritisch op eigen rol en handelen binnen het team, vraagt hier regelmatig feedback op en verwerkt deze teneinde het teamproces te verbeteren en de persoonlijke ontwikkeling te sturen. Presenteert het ontwerpproces gestructureerd en overtuigend aan teamleden en andere belanghebbenden, met duidelijke argumentatie en visuele ondersteuning._
-Bewijslast
 
-Zelfreflectie in wiki
-Quotes/verslag van
-feedbacksessies
-Hulp vragen aan teamleden
-Presentatie feedbacksessies en eindpresentatie
+Standup 16 maart:
+| Annabel | Laura | Roos | Stiene | Nicha |To-do|
+|---------|-------|------|--------|-------|-----|
+|Filter op Discover page|Aan kunnen melden bij een andere user's reis|Dingetjes fixen|Match functie server side|Users dynamisch maken en gebruikers klikbaar maken in chatroom|
 
-_Tijdens de feedbacksessie_
-
-_* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent._
-_* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag._
-_* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype._
-_* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?_
-
-### Feedback Ivo, 
-
-### Feedback Ivo, 19 maart
+### Feedbacksessie 2 met Ivo 19/03/2026
 * Wiki ziet er goed uit, ziet dat het bijgehouden wordt.
 * Meer met screenshots werken om bewijslast te tonen.
 * Meer onderbouwen. voorbeeld: "Ik heb dit gedaan. > ik heb drie tools formulieren vergeleken. Zo kwam ik eruit dat Multer de beste match was. Vervolgens heb ik deze tutorial gevolgd. etc."
@@ -573,16 +561,17 @@ Ik heb nog niet veel onderzoek gedaan naar wat ik gebruik, ik nam aan van de ler
 ### Feedback Ivo, 30 Maart
 - Ivo vertelde dat code standaarden belangrijk waren
 - Dat je met ESlint regels makkelijk dit kan nakijken
-- Vertelde dat hij een rgeel op teams heeft gestuurd
+- Vertelde dat hij een regel op teams heeft gestuurd
 
+Op antwoord op Ivo's advies dat de codestandaarden zo belangrijk zijn heb ik  regels toegevoegd aan ESLint die aansluiten op onze afspraken. Ook heb ik een checklist gemaakt en met de groep gedeeld zodat we meer overzicht hadden bij het afronden van het project.
 
-Feedback op mn wiki:
+### Feedback op mn wiki:
 - Dat de reflectie stukjes belangrijk zijn
 - Dat ontwerp niet bij mij moet staan
 - Dat ontwerp vertalen naar code bij prototypen moet
-- Keuzes nog even onderbouwen
+- Keuzes moeten nog sterker onderbouwd worden
 
-
+Ik ben te werk gegaan aan mijn keuzes en heb beter gekeken naar het onderscheid van Ontwerp en concept.
 
 ### Standup, 23 Maart 
 **Punten:**
@@ -602,28 +591,19 @@ Ik had in onze team gezegd dat ik er naar zou kijken en de server zou fixen. Dit
 De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte omdat bij mij nieuwe code deze nodig is om opnieuw te gebruiken wanneer socket middleware wordt gegeven.
 <img width="722" height="662" alt="image" src="https://github.com/user-attachments/assets/2876e4f5-6af6-4c5b-adfc-ec4a69f7855e" />
 
-Tips en tops
-**Laura:**
-- tip- Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen
-- top- veel kennis en wil graag helpen als er een probleem is
-**Roos:**
-- Tip Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking
-- Top Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden
+| Teamlid | TIP | TOP |
+|---------|-----|-----|
+| Annabel | Probeer iets meer te communiceren over of je aanwezig bent of niet. | Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code konden we allemaal bij jou terecht. |
+| Laura   |  Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen | veel kennis en wil graag helpen als er een probleem is |
+| Stiene  | je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
+# Competenties | je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. |
+| Roos   | Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking | Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden |
 
-**Annabel:**
-- Tip: Probeer iets meer te communiceren over of je aanwezig bent of niet.
-- Top: Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code  konden we allemaal bij jou terecht. 
-
-**Stiene:**
-- top je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. 
-- Tip: je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
-
+Ik heb van m'n team feedback gehad, hieruit heb ik opgepakt meer te communiceren met mijn team. Sindsdien communiceer ik wat ik doe en wat ik afrond.
 
 # 6. Professioneel & georganiseerd ontwerpen
-* Is er een projectplanning waarin tijdlijnen, mijlpalen en de taken per teamlid zijn vastgelegd?
-* Wordt deze planning door elk teamlid bijgewerkt en nageleefd?
-* Is er een zorgvuldig gedocumenteerd verslag van de fasen van het ontwerpproces? 
-* Zijn de belangrijkste opbrengsten en beslissingen vastgelegd?
+
+Aan het beginnen hebben we samen afspraken gemaakt over de code. Deze zijn te zien op de afspraken page van deze wiki. Het was heel handig dat we deze van te voren hadden vastgelegd zodat er geen verwarring kon ontstaan achteraf. Natuurlijk hadden we allemaal op het einde dingen fout staan. Zoals dat sommige variabelen en file namen Nederlandstalig waren of dat er nog hier en daar een puntkomma stond. Op het eind hebben we daarvoor de code snel nagekeken met ESLint en een Checklist van vereisten.
 
 **Plan Week 3**
 Plan
@@ -672,8 +652,11 @@ Plan
 * Gebruikt het team linters om de codekwaliteit te waarborgen?
 * Is de website consistent en gebruiksvriendelijk vormgegeven?
 
-Beroepstaken en -activiteiten
 Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
+| Checklist      |
+|----------------|
+|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
+
 
 Bewijslast
 
@@ -685,4 +668,10 @@ coding standards, linters,
 visuele hiërarchie en consistentie,
 user interface principes
 
+| Checklist      | Helmet      | eslint |
+|----------------|----------------|---------------------------|
+|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|<img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/1f1009b5-8e5a-498e-ac37-4ec23ff35319" />|<img width="642" height="192" alt="image" src="https://github.com/user-attachments/assets/85505c0c-e7c4-4815-8f52-490170a928b0" />|
 
+| Checklist      |
+|----------------|
+|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
