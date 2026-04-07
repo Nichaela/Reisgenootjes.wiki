@@ -595,8 +595,7 @@ De variabele sessionMiddleware is er op de foute niet wat fouten veroorzaakte om
 |---------|-----|-----|
 | Annabel | Probeer iets meer te communiceren over of je aanwezig bent of niet. | Je bent echt een rots geweest in dit project, als er bijvoorbeeld iets mis was met onze code konden we allemaal bij jou terecht. |
 | Laura   |  Iets meer mededelen waar je mee bezig bent met je functies zodat we je proces ook mee kunnen volgen | veel kennis en wil graag helpen als er een probleem is |
-| Stiene  | je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten
-# Competenties | je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. |
+| Stiene  | je kan misschien wat meer communiceren, als je er niet bent of te laat is nie erg maar laat ff weten | je helpt echt goed en legt goed uit als we iets niet snappen of als er iets misgaat met github of de server. |
 | Roos   | Vertel wat je aan het doen bent, zo weten mensen waar je mee bezig bent, in het begin van het project was dit vooral het geval, nu gaat het beter, maar alsnog fijn voor een volgende samenwerking | Je bent lekker bezig geweest met de chatroom en hebt je daar ook helemaal op gefocust, ook heb je ons goed geholpen en de server netjes gehouden |
 
 Ik heb van m'n team feedback gehad, hieruit heb ik opgepakt meer te communiceren met mijn team. Sindsdien communiceer ik wat ik doe en wat ik afrond.
@@ -606,7 +605,6 @@ Ik heb van m'n team feedback gehad, hieruit heb ik opgepakt meer te communiceren
 Aan het beginnen hebben we samen afspraken gemaakt over de code. Deze zijn te zien op de afspraken page van deze wiki. Het was heel handig dat we deze van te voren hadden vastgelegd zodat er geen verwarring kon ontstaan achteraf. Natuurlijk hadden we allemaal op het einde dingen fout staan. Zoals dat sommige variabelen en file namen Nederlandstalig waren of dat er nog hier en daar een puntkomma stond. Op het eind hebben we daarvoor de code snel nagekeken met ESLint en een Checklist van vereisten.
 
 **Plan Week 3**
-Plan
 1. Server klaar zetten voor team
 2. Hoe branch je
 3. Branch setup tutorial maken voor team
@@ -649,31 +647,15 @@ Plan
 
 
 # 7. Onderzoekend en vakkundig ontwerpen
-* Passen jullie individueel en als team professionele standaarden toe zoals WCAG-richtlijnen voor toegankelijkheid?
-* Worden input velden opgeschoond alvorens ze worden verwerkt?
-* Gebruikt het team linters om de codekwaliteit te waarborgen?
-* Is de website consistent en gebruiksvriendelijk vormgegeven?
+Ik heb een deelbare checklist gemaakt in [Notion](https://www.notion.so/Reisgenootjes-checklist-33362685f1c380d9b2bdd1805408c67a?source=copy_link) die alle punten afgaan. Standaarden, performance, security, toegankelijkheid, coding standards, linters, 
+visuele hiërarchie en consistentie, user interface principes 
 
-Ontwerpt volgens professionele standaarden zoals WCAG-richtlijnen, technische specificaties en visuele hiërarchie en consistentie, en integreert deze correct in het eindproduct.
 | Checklist      |
 |----------------|
 |<img width="233" height="441" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
-
-
-Bewijslast
-
-standaarden
-performance
-security
-toegankelijkheid
-coding standards, linters, 
-visuele hiërarchie en consistentie,
-user interface principes
 
 | Helmet      | eslint |
 |----------------|---------------------------|
 |<img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/1f1009b5-8e5a-498e-ac37-4ec23ff35319" />|<img width="642" height="192" alt="image" src="https://github.com/user-attachments/assets/85505c0c-e7c4-4815-8f52-490170a928b0" />|
 
-| Checklist      |
-|----------------|
-|<img width="469" height="876" alt="Schermafbeelding 2026-04-06 222553" src="https://github.com/user-attachments/assets/fcf49e27-a10a-4fd0-9e86-0e9ce4a7270e" />|
+
