@@ -229,8 +229,6 @@ Op basis van advies van de leraren hebben we ieder maar 1 component gekozen.
 In deze fase heb ik het concept verder uitgewerkt tot een werkend prototype, waarin content, beeld en code samenkomen tot één geheel. Mijn bijdrage lag vooral bij de technische en visuele uitwerking van de chatfunctie.  Bij het ontwikkelen van deze functionaliteit heb ik rekening gehouden met teamafspraken over samenwerken in GitHub, werken met branches en het overzichtelijk houden van de code. Nieuwe functionaliteiten werden eerst apart ontwikkeld en getest voordat ze in de gezamenlijke codebase werden samengevoegd. Ook heb ik stapsgewijs getest, eerst op basisniveau en daarna in realistische gebruikssituaties, bijvoorbeeld door te controleren of berichten echt alleen in het juiste gesprek terechtkwamen. Deze werkwijze hielp om fouten sneller te vinden en gerichter te verbeteren. Door middel van ESLint kon ik sneller fouten, onduidelijkheden en inconsistente code signaleren en teamafspraken makkelijk nakijken of deze wel werden nageleefd.
 
 
-
-
 **Week 2**
 <img width="373" height="224" alt="Schermafbeelding 2026-02-09 134606" src="https://github.com/user-attachments/assets/17368f98-c2d0-46a9-b430-aa9ef0b3faab" />
 
@@ -406,6 +404,31 @@ Wat ik hieruit ophaal is dat als de sessie wordt gewist, dat de geziende lijst l
 **Notes:**
 - "new ObjectId(req.session.user._id)" wordt 6 keer gebruikt, kan dit in een globale variabele?
 -  if (!req.session.user) return res.redirect('/login') in 1 functie
+
+Met Roos door de code gegaan
+ **Welkom page:** motiverende tekst, bottom-nav uithalen
+- **Post maken:** Je kan een reis in het verleden maken die eindigd in het verdere verleden. Je kan alles leeg laten in de form, belangrijke input types wel moeten, niet met 0 personen een post kunnen maken.
+- **Filter:** Doet het goed, Annabel gaat nog de gender filter toevoegen
+- **Profiel:** Foto's uit de database doen het, logout optie mooier, logout route naar welkom ipv login
+- **Chatroom:** Naam routes veranderen naar chat. Goede profielfoto's toevoegen, niet alle gebruikers zien alleen waarmee je een gesprek hebt, en laatste bericht tonen, bij nieuwe match de nieuwe matches zien 
+- **Chat-channel:** Naam veranderen naar "chatroom", terug knop, styling, 
+- **Matchen:** Wanneer er een match is dan een popup geven dat er een match is! en dat je nu kan chatten.
+- **Login**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen
+- **Register**: Terug knop gaat naar welkom (bestaat niet meer), bottom-nav weghalen, herhaal wachtwoord error voor niet hetzelfde wachtwoord, wachtwoord voorwaarden inzetten, bij tweede stap gaat die terug naar welkom i.p.v. vorige stap
+
+Waar we naar hebben gekeken:
+- CSS samenvoegen die in overal gebruikt word in de style.css zetten (hoeven toch niet alle CSS in 1 bestand te hebben)
+- Hebben alle JS bestanden in 1 mapje gezet i.p.v. de 3 mapjes die bestonden
+- Pijltje terug naar de vorige stap in register
+- Nav-bar moet active states hebben
+- Header gemaakt zodat overal de h1 en eventuele knoppen het zelfde eruit zien
+- Standaard gap gebruiken in de main css!!
+- Voortaan in afspraken zetten of we alles in een css bestand zetten of per pagina -> wordt nu per pagina
+- Zijn erachter gekomen dat reisoproep css in de style.css moet omdat het op meerdere pagina's wordt gebruikt
+- Duidelijkere errors maken
+
+Wat al gedaan is: 
+- bottom-nav weg bij login, register etc.
 
 Samen een standup gedaan, geschreven in de main wiki wat we allemaal moeten doen en gedaan hebben.
 
